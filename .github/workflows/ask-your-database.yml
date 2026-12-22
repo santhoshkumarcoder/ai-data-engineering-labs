@@ -1,0 +1,41 @@
+name: Ask Your Database
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+    paths:
+      - "01-ask-your-database/**"
+      - "shared/online-store/**"
+      - ".github/workflows/ask-your-database.yml"
+
+permissions:
+  contents: read
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    services:
+      postgres:
+        image: postgres:17
+        env:
+          POSTGRES_PASSWORD: postgres
+          POSTGRES_DB: store
+        ports: ["5432:5432"]
+        options: >-
+          --health-cmd "pg_isready -U postgres -d store"
+          --health-interval 2s
+          --health-retries 20
+    defaults:
+      run:
+        working-directory: 01-ask-your-database
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.13"
+          cache: pip
+          cache-dependency-path: 01-ask-your-database/requirements.txt
+      - run: pip install -r requirements.txt
+      - run: python ../shared/online-store/load.py
+      - run: pytest

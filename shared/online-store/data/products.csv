@@ -1,0 +1,25 @@
+product_id,product_name,category,list_price,unit_cost
+1,Wireless Earbuds,Electronics,59.00,31.00
+2,Smart Watch,Electronics,149.00,92.00
+3,Bluetooth Speaker,Electronics,45.00,24.50
+4,Power Bank 20000mAh,Electronics,35.00,17.00
+5,Webcam HD,Electronics,52.00,29.00
+6,USB-C Hub,Electronics,39.00,18.00
+7,Espresso Machine,Home and Kitchen,229.00,151.00
+8,Air Fryer,Home and Kitchen,119.00,74.00
+9,Knife Set,Home and Kitchen,65.00,33.00
+10,Ceramic Dinner Set,Home and Kitchen,89.00,51.00
+11,Desk Lamp,Home and Kitchen,32.00,14.00
+12,Yoga Mat,Sports,28.00,11.00
+13,Adjustable Dumbbells,Sports,189.00,128.00
+14,Running Belt,Sports,18.00,6.50
+15,Insulated Water Bottle,Sports,24.00,9.00
+16,Resistance Bands,Sports,21.00,7.00
+17,Travel Backpack,Fashion,79.00,41.00
+18,Leather Wallet,Fashion,42.00,19.00
+19,Sunglasses,Fashion,55.00,21.00
+20,Cotton Hoodie,Fashion,48.00,22.00
+21,Face Serum,Beauty,34.00,11.00
+22,Hair Dryer,Beauty,69.00,38.00
+23,Perfume Gift Set,Beauty,95.00,47.00
+24,Sunscreen SPF50,Beauty,19.00,7.00
