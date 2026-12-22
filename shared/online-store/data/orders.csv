@@ -1,0 +1,3001 @@
+order_id,customer_id,ordered_at,status,channel,shipping_fee
+1,309,2025-01-01 20:06:00,delivered,web,7.50
+2,351,2025-01-01 21:01:00,delivered,web,0.00
+3,24,2025-01-02 19:08:00,delivered,web,0.00
+4,250,2025-01-02 08:44:00,delivered,web,7.50
+5,49,2025-01-03 09:00:00,delivered,marketplace,0.00
+6,170,2025-01-03 21:54:00,delivered,web,7.50
+7,250,2025-01-03 13:30:00,delivered,web,7.50
+8,29,2025-01-04 20:52:00,delivered,web,7.50
+9,236,2025-01-04 21:02:00,delivered,web,7.50
+10,309,2025-01-04 23:13:00,delivered,mobile app,7.50
+11,250,2025-01-05 11:17:00,delivered,mobile app,0.00
+12,220,2025-01-06 19:04:00,delivered,marketplace,0.00
+13,61,2025-01-06 14:06:00,delivered,web,0.00
+14,224,2025-01-06 13:12:00,delivered,web,7.50
+15,241,2025-01-06 13:02:00,delivered,marketplace,7.50
+16,351,2025-01-07 23:31:00,delivered,web,0.00
+17,214,2025-01-07 17:01:00,delivered,marketplace,0.00
+18,349,2025-01-07 15:41:00,delivered,web,0.00
+19,86,2025-01-07 08:15:00,delivered,mobile app,7.50
+20,130,2025-01-07 11:17:00,delivered,web,7.50
+21,262,2025-01-07 13:34:00,delivered,web,7.50
+22,220,2025-01-08 18:22:00,delivered,web,7.50
+23,385,2025-01-09 07:55:00,delivered,mobile app,0.00
+24,326,2025-01-09 16:08:00,delivered,web,7.50
+25,288,2025-01-09 14:28:00,delivered,marketplace,7.50
+26,27,2025-01-09 11:53:00,cancelled,web,0.00
+27,351,2025-01-09 07:31:00,delivered,web,7.50
+28,102,2025-01-09 20:34:00,delivered,web,0.00
+29,221,2025-01-10 20:50:00,delivered,mobile app,0.00
+30,349,2025-01-10 21:27:00,delivered,mobile app,0.00
+31,66,2025-01-10 16:21:00,delivered,web,7.50
+32,86,2025-01-10 15:54:00,delivered,web,7.50
+33,24,2025-01-10 09:17:00,delivered,mobile app,0.00
+34,220,2025-01-11 08:35:00,delivered,web,7.50
+35,22,2025-01-11 14:22:00,delivered,mobile app,7.50
+36,44,2025-01-12 17:38:00,delivered,web,7.50
+37,358,2025-01-12 07:06:00,delivered,mobile app,7.50
+38,390,2025-01-12 09:04:00,cancelled,marketplace,7.50
+39,229,2025-01-12 23:33:00,delivered,web,0.00
+40,344,2025-01-13 18:05:00,delivered,mobile app,7.50
+41,27,2025-01-13 20:32:00,cancelled,mobile app,0.00
+42,267,2025-01-13 11:55:00,delivered,web,7.50
+43,351,2025-01-13 17:37:00,delivered,web,0.00
+44,256,2025-01-14 23:05:00,delivered,web,7.50
+45,203,2025-01-15 23:37:00,delivered,marketplace,7.50
+46,256,2025-01-16 13:27:00,delivered,mobile app,0.00
+47,262,2025-01-17 14:42:00,delivered,web,7.50
+48,68,2025-01-17 20:46:00,delivered,web,7.50
+49,124,2025-01-17 15:05:00,delivered,marketplace,0.00
+50,250,2025-01-17 09:45:00,delivered,marketplace,0.00
+51,248,2025-01-17 08:40:00,delivered,web,7.50
+52,22,2025-01-17 23:54:00,delivered,web,7.50
+53,65,2025-01-17 19:40:00,delivered,mobile app,7.50
+54,250,2025-01-18 22:50:00,delivered,mobile app,0.00
+55,130,2025-01-19 17:42:00,delivered,mobile app,0.00
+56,279,2025-01-20 08:35:00,delivered,web,7.50
+57,253,2025-01-20 17:40:00,delivered,web,7.50
+58,364,2025-01-20 17:08:00,delivered,web,0.00
+59,115,2025-01-20 14:18:00,delivered,marketplace,7.50
+60,262,2025-01-20 23:06:00,delivered,mobile app,7.50
+61,102,2025-01-21 19:08:00,delivered,marketplace,0.00
+62,253,2025-01-21 16:17:00,delivered,web,0.00
+63,250,2025-01-22 21:14:00,delivered,web,0.00
+64,358,2025-01-22 14:05:00,delivered,mobile app,7.50
+65,83,2025-01-22 17:53:00,delivered,web,0.00
+66,138,2025-01-23 09:58:00,delivered,mobile app,7.50
+67,339,2025-01-23 10:02:00,delivered,mobile app,0.00
+68,221,2025-01-23 18:36:00,delivered,web,7.50
+69,250,2025-01-24 22:00:00,delivered,web,7.50
+70,170,2025-01-24 17:06:00,delivered,web,0.00
+71,309,2025-01-25 20:37:00,delivered,web,0.00
+72,27,2025-01-26 23:37:00,delivered,web,0.00
+73,22,2025-01-26 11:09:00,delivered,marketplace,7.50
+74,138,2025-01-26 16:32:00,delivered,web,7.50
+75,10,2025-01-27 13:10:00,cancelled,marketplace,7.50
+76,39,2025-01-27 18:54:00,delivered,mobile app,0.00
+77,160,2025-01-27 07:37:00,delivered,web,0.00
+78,236,2025-01-27 19:02:00,cancelled,mobile app,7.50
+79,390,2025-01-27 21:31:00,delivered,mobile app,0.00
+80,319,2025-01-28 08:28:00,delivered,web,7.50
+81,86,2025-01-29 17:57:00,delivered,marketplace,0.00
+82,127,2025-01-29 15:38:00,delivered,mobile app,0.00
+83,27,2025-01-30 21:36:00,delivered,web,0.00
+84,250,2025-01-30 13:47:00,delivered,web,7.50
+85,309,2025-01-30 15:56:00,delivered,marketplace,7.50
+86,236,2025-01-30 21:53:00,delivered,marketplace,7.50
+87,124,2025-01-30 16:13:00,delivered,marketplace,7.50
+88,29,2025-01-31 17:23:00,delivered,mobile app,0.00
+89,221,2025-01-31 20:46:00,delivered,marketplace,0.00
+90,351,2025-01-31 23:06:00,delivered,mobile app,0.00
+91,278,2025-01-31 18:29:00,delivered,web,0.00
+92,97,2025-01-31 22:10:00,delivered,web,0.00
+93,86,2025-01-31 16:52:00,delivered,marketplace,0.00
+94,149,2025-01-31 07:39:00,delivered,web,7.50
+95,86,2025-01-31 12:27:00,delivered,web,0.00
+96,253,2025-02-01 19:51:00,delivered,web,7.50
+97,115,2025-02-01 08:19:00,delivered,mobile app,7.50
+98,309,2025-02-02 18:07:00,delivered,marketplace,0.00
+99,138,2025-02-02 08:07:00,delivered,web,7.50
+100,9,2025-02-02 15:11:00,delivered,web,7.50
+101,115,2025-02-02 12:05:00,delivered,web,7.50
+102,61,2025-02-03 23:36:00,delivered,web,0.00
+103,378,2025-02-03 09:21:00,delivered,mobile app,0.00
+104,22,2025-02-03 20:07:00,delivered,mobile app,0.00
+105,73,2025-02-04 20:13:00,delivered,web,7.50
+106,54,2025-02-04 17:14:00,delivered,web,7.50
+107,130,2025-02-04 21:54:00,delivered,web,7.50
+108,190,2025-02-04 16:18:00,delivered,web,7.50
+109,390,2025-02-05 07:48:00,cancelled,mobile app,7.50
+110,358,2025-02-05 10:06:00,delivered,web,7.50
+111,97,2025-02-07 13:26:00,delivered,web,7.50
+112,138,2025-02-07 21:10:00,delivered,web,7.50
+113,27,2025-02-07 20:26:00,delivered,mobile app,0.00
+114,250,2025-02-08 18:01:00,delivered,marketplace,7.50
+115,78,2025-02-08 07:13:00,delivered,web,7.50
+116,253,2025-02-08 09:00:00,delivered,mobile app,0.00
+117,340,2025-02-08 10:45:00,delivered,mobile app,0.00
+118,190,2025-02-10 21:27:00,delivered,web,0.00
+119,272,2025-02-11 17:18:00,delivered,web,7.50
+120,78,2025-02-11 14:56:00,delivered,web,7.50
+121,250,2025-02-11 11:47:00,delivered,web,7.50
+122,390,2025-02-11 19:30:00,delivered,web,7.50
+123,358,2025-02-11 12:55:00,delivered,web,0.00
+124,309,2025-02-11 23:57:00,delivered,web,0.00
+125,9,2025-02-12 23:15:00,delivered,mobile app,0.00
+126,378,2025-02-12 15:35:00,delivered,mobile app,7.50
+127,224,2025-02-12 22:29:00,delivered,marketplace,7.50
+128,229,2025-02-12 22:19:00,delivered,mobile app,0.00
+129,78,2025-02-13 16:16:00,delivered,web,7.50
+130,86,2025-02-13 23:30:00,delivered,web,0.00
+131,166,2025-02-13 17:49:00,delivered,web,7.50
+132,124,2025-02-13 12:54:00,delivered,mobile app,0.00
+133,73,2025-02-14 15:30:00,cancelled,marketplace,7.50
+134,138,2025-02-14 20:36:00,delivered,web,7.50
+135,66,2025-02-14 18:01:00,delivered,mobile app,7.50
+136,78,2025-02-14 09:15:00,delivered,mobile app,7.50
+137,239,2025-02-14 15:34:00,delivered,marketplace,7.50
+138,336,2025-02-15 16:36:00,delivered,web,7.50
+139,250,2025-02-15 11:49:00,delivered,marketplace,7.50
+140,358,2025-02-16 15:16:00,delivered,marketplace,7.50
+141,9,2025-02-16 23:23:00,delivered,web,7.50
+142,102,2025-02-16 09:47:00,delivered,web,0.00
+143,138,2025-02-17 15:29:00,delivered,marketplace,0.00
+144,86,2025-02-17 19:01:00,delivered,web,7.50
+145,244,2025-02-18 18:57:00,delivered,marketplace,7.50
+146,358,2025-02-18 08:49:00,delivered,web,7.50
+147,138,2025-02-19 15:14:00,cancelled,web,7.50
+148,9,2025-02-19 13:24:00,delivered,web,7.50
+149,219,2025-02-20 23:07:00,delivered,web,0.00
+150,309,2025-02-21 18:23:00,cancelled,marketplace,7.50
+151,239,2025-02-22 19:56:00,delivered,marketplace,7.50
+152,2,2025-02-22 23:09:00,delivered,web,7.50
+153,130,2025-02-22 12:26:00,delivered,marketplace,0.00
+154,9,2025-02-22 11:58:00,delivered,mobile app,7.50
+155,309,2025-02-23 07:19:00,delivered,marketplace,0.00
+156,256,2025-02-23 13:08:00,delivered,web,0.00
+157,364,2025-02-23 23:33:00,delivered,marketplace,0.00
+158,5,2025-02-23 08:53:00,delivered,web,7.50
+159,358,2025-02-23 19:28:00,cancelled,web,7.50
+160,351,2025-02-24 17:57:00,delivered,web,0.00
+161,29,2025-02-24 18:19:00,delivered,mobile app,7.50
+162,256,2025-02-25 23:38:00,delivered,mobile app,7.50
+163,239,2025-02-25 11:34:00,cancelled,mobile app,7.50
+164,250,2025-02-25 16:00:00,delivered,mobile app,7.50
+165,39,2025-02-26 20:25:00,delivered,web,7.50
+166,253,2025-02-27 11:13:00,delivered,mobile app,0.00
+167,236,2025-02-27 11:04:00,delivered,mobile app,7.50
+168,61,2025-02-27 10:05:00,cancelled,mobile app,0.00
+169,303,2025-02-28 15:57:00,delivered,mobile app,7.50
+170,149,2025-02-28 22:14:00,delivered,mobile app,7.50
+171,190,2025-02-28 19:02:00,delivered,mobile app,7.50
+172,9,2025-03-01 21:54:00,delivered,marketplace,0.00
+173,9,2025-03-01 12:01:00,delivered,web,7.50
+174,248,2025-03-01 18:15:00,delivered,mobile app,7.50
+175,274,2025-03-02 17:47:00,delivered,web,0.00
+176,97,2025-03-03 22:40:00,delivered,web,7.50
+177,358,2025-03-03 17:01:00,delivered,mobile app,0.00
+178,351,2025-03-03 10:54:00,cancelled,mobile app,0.00
+179,75,2025-03-05 14:28:00,delivered,web,7.50
+180,203,2025-03-05 13:26:00,delivered,mobile app,7.50
+181,378,2025-03-05 15:27:00,delivered,marketplace,0.00
+182,115,2025-03-06 14:29:00,delivered,marketplace,7.50
+183,9,2025-03-06 18:30:00,delivered,web,7.50
+184,61,2025-03-06 21:19:00,delivered,mobile app,7.50
+185,364,2025-03-06 17:55:00,delivered,mobile app,0.00
+186,382,2025-03-06 12:01:00,delivered,mobile app,0.00
+187,127,2025-03-07 22:08:00,delivered,web,7.50
+188,130,2025-03-07 14:22:00,cancelled,mobile app,7.50
+189,10,2025-03-08 08:43:00,delivered,web,0.00
+190,250,2025-03-08 11:38:00,delivered,web,7.50
+191,9,2025-03-08 10:51:00,cancelled,marketplace,7.50
+192,160,2025-03-08 11:39:00,delivered,marketplace,7.50
+193,344,2025-03-08 10:54:00,delivered,mobile app,0.00
+194,239,2025-03-09 16:20:00,delivered,mobile app,7.50
+195,149,2025-03-09 19:19:00,delivered,mobile app,7.50
+196,96,2025-03-09 12:41:00,delivered,web,7.50
+197,301,2025-03-09 20:47:00,delivered,marketplace,0.00
+198,219,2025-03-10 07:02:00,delivered,web,0.00
+199,130,2025-03-11 11:09:00,delivered,mobile app,7.50
+200,358,2025-03-11 15:26:00,delivered,web,7.50
+201,5,2025-03-11 19:02:00,delivered,web,7.50
+202,86,2025-03-11 15:06:00,delivered,web,0.00
+203,127,2025-03-11 11:28:00,delivered,web,0.00
+204,340,2025-03-11 08:25:00,delivered,marketplace,7.50
+205,48,2025-03-11 17:03:00,delivered,web,0.00
+206,274,2025-03-12 10:54:00,delivered,mobile app,0.00
+207,234,2025-03-12 18:40:00,delivered,marketplace,7.50
+208,358,2025-03-13 19:16:00,delivered,web,7.50
+209,382,2025-03-14 11:53:00,delivered,web,7.50
+210,105,2025-03-15 19:08:00,delivered,web,7.50
+211,143,2025-03-15 20:23:00,delivered,web,0.00
+212,49,2025-03-15 17:35:00,delivered,mobile app,0.00
+213,143,2025-03-16 11:48:00,cancelled,web,7.50
+214,52,2025-03-16 11:13:00,delivered,web,0.00
+215,29,2025-03-16 20:10:00,delivered,mobile app,7.50
+216,143,2025-03-16 07:37:00,delivered,mobile app,0.00
+217,277,2025-03-16 13:40:00,delivered,mobile app,0.00
+218,44,2025-03-16 14:44:00,delivered,web,0.00
+219,97,2025-03-17 08:08:00,delivered,marketplace,7.50
+220,9,2025-03-17 15:44:00,delivered,web,7.50
+221,143,2025-03-17 09:51:00,delivered,web,0.00
+222,321,2025-03-17 07:46:00,delivered,mobile app,7.50
+223,256,2025-03-18 09:11:00,delivered,marketplace,7.50
+224,239,2025-03-18 13:30:00,delivered,mobile app,7.50
+225,13,2025-03-18 12:32:00,delivered,web,7.50
+226,22,2025-03-19 12:54:00,delivered,marketplace,7.50
+227,65,2025-03-20 15:52:00,delivered,web,7.50
+228,13,2025-03-20 18:57:00,delivered,mobile app,0.00
+229,253,2025-03-20 22:23:00,delivered,mobile app,7.50
+230,138,2025-03-20 21:20:00,delivered,marketplace,0.00
+231,295,2025-03-20 12:09:00,delivered,web,7.50
+232,39,2025-03-20 15:14:00,delivered,mobile app,7.50
+233,27,2025-03-20 17:45:00,delivered,web,7.50
+234,239,2025-03-21 17:40:00,delivered,mobile app,0.00
+235,75,2025-03-21 17:44:00,delivered,marketplace,0.00
+236,278,2025-03-21 13:57:00,delivered,web,7.50
+237,127,2025-03-22 11:39:00,delivered,mobile app,0.00
+238,275,2025-03-22 15:45:00,delivered,marketplace,7.50
+239,37,2025-03-22 15:20:00,delivered,web,0.00
+240,278,2025-03-22 20:44:00,delivered,web,7.50
+241,386,2025-03-23 21:40:00,delivered,web,0.00
+242,143,2025-03-23 12:37:00,delivered,marketplace,7.50
+243,127,2025-03-23 07:40:00,delivered,web,7.50
+244,207,2025-03-23 23:03:00,delivered,mobile app,7.50
+245,68,2025-03-24 18:22:00,delivered,web,7.50
+246,29,2025-03-24 15:14:00,delivered,mobile app,0.00
+247,97,2025-03-25 19:01:00,delivered,web,7.50
+248,58,2025-03-25 22:00:00,delivered,web,0.00
+249,105,2025-03-26 15:25:00,delivered,web,7.50
+250,29,2025-03-26 19:51:00,delivered,marketplace,0.00
+251,295,2025-03-26 18:29:00,delivered,mobile app,0.00
+252,143,2025-03-26 19:38:00,delivered,marketplace,7.50
+253,27,2025-03-26 07:54:00,delivered,web,7.50
+254,27,2025-03-27 18:13:00,delivered,marketplace,0.00
+255,239,2025-03-27 07:56:00,cancelled,web,0.00
+256,250,2025-03-27 15:17:00,delivered,mobile app,7.50
+257,143,2025-03-27 12:00:00,delivered,web,7.50
+258,86,2025-03-28 15:55:00,delivered,mobile app,0.00
+259,121,2025-03-28 18:46:00,delivered,web,0.00
+260,130,2025-03-28 20:05:00,delivered,marketplace,0.00
+261,118,2025-03-28 11:38:00,delivered,mobile app,0.00
+262,161,2025-03-29 07:16:00,cancelled,mobile app,7.50
+263,115,2025-03-29 18:35:00,cancelled,mobile app,0.00
+264,278,2025-03-29 22:09:00,delivered,mobile app,7.50
+265,9,2025-03-29 10:13:00,delivered,mobile app,0.00
+266,5,2025-03-29 16:21:00,delivered,web,7.50
+267,378,2025-03-29 22:20:00,delivered,web,7.50
+268,224,2025-03-29 18:43:00,delivered,web,7.50
+269,78,2025-03-29 10:29:00,delivered,web,0.00
+270,239,2025-03-29 07:59:00,delivered,web,7.50
+271,9,2025-03-30 10:44:00,delivered,web,7.50
+272,44,2025-03-31 09:12:00,delivered,web,7.50
+273,319,2025-03-31 22:14:00,delivered,mobile app,0.00
+274,339,2025-03-31 18:40:00,delivered,web,7.50
+275,358,2025-03-31 18:30:00,delivered,marketplace,0.00
+276,36,2025-03-31 19:00:00,delivered,mobile app,0.00
+277,36,2025-03-31 14:55:00,delivered,web,7.50
+278,38,2025-03-31 09:30:00,delivered,marketplace,0.00
+279,275,2025-03-31 07:12:00,delivered,marketplace,7.50
+280,358,2025-04-01 23:56:00,delivered,marketplace,0.00
+281,143,2025-04-01 17:19:00,delivered,mobile app,0.00
+282,118,2025-04-01 22:21:00,delivered,mobile app,7.50
+283,105,2025-04-02 17:58:00,delivered,web,0.00
+284,278,2025-04-02 23:11:00,delivered,mobile app,7.50
+285,239,2025-04-02 22:23:00,delivered,mobile app,7.50
+286,34,2025-04-02 19:52:00,delivered,web,7.50
+287,86,2025-04-02 20:12:00,delivered,marketplace,0.00
+288,190,2025-04-02 15:08:00,delivered,marketplace,7.50
+289,224,2025-04-03 15:59:00,delivered,marketplace,7.50
+290,223,2025-04-03 12:05:00,delivered,mobile app,0.00
+291,27,2025-04-03 09:26:00,delivered,web,7.50
+292,9,2025-04-03 23:39:00,delivered,web,7.50
+293,130,2025-04-03 13:20:00,delivered,web,0.00
+294,119,2025-04-03 19:01:00,delivered,mobile app,0.00
+295,262,2025-04-03 09:45:00,delivered,web,0.00
+296,139,2025-04-03 12:14:00,delivered,web,7.50
+297,143,2025-04-05 20:57:00,delivered,web,0.00
+298,48,2025-04-05 15:32:00,delivered,mobile app,0.00
+299,256,2025-04-05 09:24:00,delivered,web,7.50
+300,303,2025-04-05 19:48:00,delivered,marketplace,7.50
+301,121,2025-04-05 16:07:00,delivered,web,0.00
+302,274,2025-04-06 11:28:00,delivered,mobile app,7.50
+303,61,2025-04-06 11:26:00,cancelled,web,7.50
+304,143,2025-04-06 19:56:00,delivered,web,0.00
+305,386,2025-04-06 11:47:00,delivered,web,7.50
+306,221,2025-04-06 18:39:00,delivered,web,0.00
+307,234,2025-04-06 11:09:00,delivered,web,7.50
+308,197,2025-04-06 13:00:00,cancelled,web,7.50
+309,351,2025-04-06 22:07:00,delivered,web,0.00
+310,86,2025-04-06 14:14:00,delivered,web,7.50
+311,210,2025-04-06 15:06:00,delivered,mobile app,7.50
+312,239,2025-04-06 17:59:00,delivered,web,0.00
+313,279,2025-04-07 17:10:00,delivered,mobile app,0.00
+314,1,2025-04-09 12:02:00,delivered,marketplace,0.00
+315,115,2025-04-09 08:37:00,delivered,web,0.00
+316,210,2025-04-09 23:04:00,delivered,web,7.50
+317,220,2025-04-09 16:02:00,delivered,web,7.50
+318,250,2025-04-10 19:26:00,delivered,web,0.00
+319,141,2025-04-10 10:59:00,delivered,marketplace,7.50
+320,309,2025-04-10 15:24:00,delivered,mobile app,0.00
+321,52,2025-04-11 12:16:00,delivered,mobile app,0.00
+322,359,2025-04-11 13:13:00,delivered,mobile app,0.00
+323,143,2025-04-11 16:21:00,delivered,mobile app,0.00
+324,202,2025-04-11 19:16:00,delivered,web,7.50
+325,279,2025-04-11 15:34:00,delivered,mobile app,7.50
+326,274,2025-04-11 08:31:00,cancelled,web,0.00
+327,60,2025-04-11 20:05:00,delivered,web,0.00
+328,239,2025-04-11 20:10:00,delivered,web,0.00
+329,236,2025-04-12 09:09:00,delivered,marketplace,7.50
+330,31,2025-04-12 21:21:00,delivered,mobile app,0.00
+331,78,2025-04-12 07:58:00,delivered,mobile app,0.00
+332,141,2025-04-12 23:49:00,delivered,web,7.50
+333,253,2025-04-12 22:35:00,delivered,web,7.50
+334,27,2025-04-13 10:38:00,delivered,mobile app,7.50
+335,186,2025-04-13 20:18:00,delivered,web,0.00
+336,250,2025-04-13 11:59:00,delivered,mobile app,0.00
+337,52,2025-04-13 13:37:00,delivered,web,7.50
+338,186,2025-04-14 16:58:00,delivered,web,0.00
+339,207,2025-04-14 14:05:00,delivered,web,0.00
+340,250,2025-04-14 13:31:00,delivered,web,7.50
+341,364,2025-04-14 20:58:00,delivered,web,0.00
+342,197,2025-04-15 10:42:00,delivered,mobile app,7.50
+343,67,2025-04-15 10:36:00,delivered,web,7.50
+344,250,2025-04-15 10:55:00,delivered,marketplace,0.00
+345,129,2025-04-16 13:55:00,delivered,marketplace,7.50
+346,48,2025-04-16 08:47:00,delivered,web,7.50
+347,146,2025-04-16 23:04:00,delivered,web,0.00
+348,127,2025-04-16 23:41:00,cancelled,web,0.00
+349,358,2025-04-17 10:15:00,delivered,web,7.50
+350,172,2025-04-17 12:40:00,delivered,mobile app,0.00
+351,1,2025-04-17 13:11:00,delivered,web,7.50
+352,78,2025-04-18 08:54:00,delivered,web,7.50
+353,27,2025-04-18 11:14:00,delivered,web,7.50
+354,36,2025-04-18 13:13:00,delivered,web,7.50
+355,332,2025-04-18 09:21:00,delivered,mobile app,7.50
+356,239,2025-04-18 07:59:00,delivered,mobile app,7.50
+357,198,2025-04-18 07:27:00,delivered,marketplace,0.00
+358,60,2025-04-19 13:12:00,delivered,web,0.00
+359,13,2025-04-19 12:30:00,delivered,web,7.50
+360,66,2025-04-19 11:26:00,delivered,web,0.00
+361,143,2025-04-19 12:39:00,delivered,web,7.50
+362,97,2025-04-19 21:59:00,delivered,mobile app,0.00
+363,77,2025-04-19 11:15:00,delivered,mobile app,7.50
+364,65,2025-04-20 14:44:00,delivered,mobile app,7.50
+365,272,2025-04-20 07:55:00,delivered,web,0.00
+366,148,2025-04-20 10:28:00,delivered,mobile app,7.50
+367,115,2025-04-20 10:50:00,delivered,mobile app,0.00
+368,292,2025-04-20 16:32:00,delivered,web,7.50
+369,127,2025-04-20 17:05:00,delivered,mobile app,0.00
+370,288,2025-04-21 19:46:00,delivered,mobile app,7.50
+371,358,2025-04-21 23:11:00,delivered,web,0.00
+372,127,2025-04-21 13:33:00,delivered,web,7.50
+373,164,2025-04-22 16:26:00,delivered,web,0.00
+374,358,2025-04-22 18:48:00,delivered,marketplace,7.50
+375,97,2025-04-22 07:42:00,delivered,web,7.50
+376,344,2025-04-23 14:46:00,delivered,web,0.00
+377,97,2025-04-23 13:58:00,delivered,marketplace,0.00
+378,219,2025-04-23 13:15:00,delivered,mobile app,7.50
+379,250,2025-04-23 09:58:00,delivered,mobile app,7.50
+380,275,2025-04-24 23:57:00,delivered,marketplace,0.00
+381,31,2025-04-24 11:53:00,delivered,marketplace,0.00
+382,295,2025-04-24 10:46:00,delivered,marketplace,0.00
+383,138,2025-04-24 22:21:00,delivered,mobile app,0.00
+384,140,2025-04-24 09:16:00,cancelled,mobile app,0.00
+385,358,2025-04-25 08:33:00,delivered,web,7.50
+386,10,2025-04-26 13:23:00,delivered,marketplace,7.50
+387,358,2025-04-26 13:06:00,cancelled,mobile app,0.00
+388,54,2025-04-26 10:31:00,delivered,mobile app,0.00
+389,2,2025-04-26 23:28:00,delivered,web,7.50
+390,9,2025-04-26 14:41:00,delivered,mobile app,7.50
+391,164,2025-04-27 09:51:00,delivered,mobile app,0.00
+392,234,2025-04-27 21:05:00,delivered,web,0.00
+393,278,2025-04-27 13:11:00,delivered,web,0.00
+394,141,2025-04-27 07:41:00,delivered,mobile app,7.50
+395,239,2025-04-27 18:41:00,delivered,marketplace,0.00
+396,336,2025-04-28 20:56:00,delivered,marketplace,0.00
+397,139,2025-04-28 09:59:00,delivered,web,7.50
+398,287,2025-04-28 17:36:00,delivered,marketplace,7.50
+399,278,2025-04-29 16:54:00,delivered,mobile app,0.00
+400,143,2025-04-29 19:58:00,delivered,web,7.50
+401,61,2025-04-29 17:52:00,cancelled,marketplace,7.50
+402,27,2025-04-29 09:54:00,delivered,web,7.50
+403,234,2025-04-29 11:03:00,delivered,web,7.50
+404,13,2025-04-30 21:56:00,delivered,web,0.00
+405,86,2025-05-01 19:59:00,delivered,mobile app,7.50
+406,115,2025-05-01 12:12:00,delivered,marketplace,7.50
+407,24,2025-05-01 12:00:00,delivered,web,0.00
+408,198,2025-05-01 18:24:00,delivered,web,7.50
+409,49,2025-05-01 17:03:00,delivered,web,0.00
+410,29,2025-05-01 11:57:00,delivered,mobile app,0.00
+411,61,2025-05-02 23:59:00,cancelled,web,0.00
+412,321,2025-05-02 14:56:00,delivered,mobile app,7.50
+413,233,2025-05-02 19:43:00,delivered,web,0.00
+414,287,2025-05-02 07:23:00,delivered,web,7.50
+415,48,2025-05-03 19:43:00,delivered,web,7.50
+416,198,2025-05-03 17:36:00,delivered,web,0.00
+417,36,2025-05-03 08:54:00,delivered,web,7.50
+418,328,2025-05-03 17:54:00,delivered,mobile app,7.50
+419,125,2025-05-03 12:15:00,delivered,web,7.50
+420,143,2025-05-04 19:49:00,delivered,mobile app,7.50
+421,309,2025-05-04 11:20:00,delivered,web,0.00
+422,224,2025-05-04 21:36:00,delivered,mobile app,7.50
+423,54,2025-05-04 23:25:00,delivered,web,7.50
+424,37,2025-05-05 15:50:00,delivered,marketplace,0.00
+425,358,2025-05-05 19:10:00,cancelled,web,0.00
+426,127,2025-05-06 22:33:00,delivered,web,0.00
+427,31,2025-05-07 22:38:00,delivered,web,7.50
+428,295,2025-05-07 13:06:00,delivered,web,0.00
+429,46,2025-05-07 10:18:00,cancelled,mobile app,0.00
+430,246,2025-05-07 23:30:00,delivered,mobile app,0.00
+431,358,2025-05-07 23:26:00,delivered,web,7.50
+432,381,2025-05-08 15:34:00,delivered,mobile app,0.00
+433,164,2025-05-08 16:39:00,delivered,marketplace,0.00
+434,302,2025-05-08 10:51:00,delivered,web,0.00
+435,192,2025-05-08 12:43:00,delivered,web,0.00
+436,48,2025-05-08 07:08:00,delivered,mobile app,0.00
+437,61,2025-05-08 09:08:00,delivered,web,0.00
+438,139,2025-05-09 09:42:00,delivered,mobile app,0.00
+439,239,2025-05-09 14:46:00,delivered,web,0.00
+440,52,2025-05-10 13:47:00,delivered,web,7.50
+441,78,2025-05-10 11:15:00,delivered,web,7.50
+442,192,2025-05-10 16:17:00,delivered,mobile app,0.00
+443,358,2025-05-10 22:39:00,delivered,web,7.50
+444,177,2025-05-10 22:46:00,delivered,mobile app,0.00
+445,160,2025-05-10 21:33:00,delivered,marketplace,7.50
+446,127,2025-05-11 14:40:00,delivered,marketplace,0.00
+447,22,2025-05-11 12:13:00,delivered,mobile app,0.00
+448,302,2025-05-12 07:36:00,delivered,web,7.50
+449,234,2025-05-12 11:07:00,delivered,web,0.00
+450,224,2025-05-12 08:28:00,delivered,web,0.00
+451,332,2025-05-13 16:49:00,delivered,web,0.00
+452,119,2025-05-13 11:09:00,delivered,web,7.50
+453,309,2025-05-13 09:51:00,delivered,mobile app,7.50
+454,186,2025-05-13 19:19:00,delivered,web,0.00
+455,13,2025-05-14 09:27:00,delivered,mobile app,7.50
+456,89,2025-05-14 12:52:00,delivered,mobile app,0.00
+457,140,2025-05-14 22:36:00,delivered,mobile app,7.50
+458,277,2025-05-14 18:23:00,delivered,marketplace,0.00
+459,29,2025-05-14 19:17:00,delivered,web,0.00
+460,48,2025-05-15 07:55:00,delivered,marketplace,7.50
+461,102,2025-05-15 23:17:00,delivered,web,0.00
+462,181,2025-05-15 23:43:00,delivered,web,7.50
+463,390,2025-05-15 13:38:00,delivered,marketplace,7.50
+464,152,2025-05-15 08:03:00,cancelled,web,0.00
+465,287,2025-05-16 08:28:00,delivered,mobile app,7.50
+466,275,2025-05-16 09:52:00,delivered,mobile app,0.00
+467,358,2025-05-16 19:50:00,delivered,marketplace,7.50
+468,359,2025-05-16 11:13:00,delivered,marketplace,7.50
+469,75,2025-05-16 23:42:00,delivered,web,0.00
+470,148,2025-05-16 12:06:00,delivered,web,7.50
+471,318,2025-05-16 09:15:00,delivered,mobile app,7.50
+472,27,2025-05-17 21:01:00,delivered,mobile app,0.00
+473,49,2025-05-17 10:28:00,cancelled,marketplace,0.00
+474,13,2025-05-17 07:16:00,delivered,web,7.50
+475,27,2025-05-17 19:05:00,delivered,mobile app,7.50
+476,390,2025-05-18 22:42:00,delivered,web,0.00
+477,54,2025-05-18 16:43:00,delivered,mobile app,0.00
+478,236,2025-05-18 20:44:00,delivered,marketplace,7.50
+479,48,2025-05-18 21:00:00,delivered,web,0.00
+480,141,2025-05-18 11:00:00,delivered,mobile app,7.50
+481,207,2025-05-18 20:01:00,delivered,web,7.50
+482,267,2025-05-19 12:52:00,delivered,mobile app,7.50
+483,86,2025-05-19 15:20:00,delivered,web,7.50
+484,164,2025-05-19 15:07:00,delivered,web,7.50
+485,358,2025-05-20 09:49:00,delivered,mobile app,7.50
+486,146,2025-05-20 20:33:00,delivered,web,0.00
+487,190,2025-05-20 14:44:00,cancelled,web,0.00
+488,292,2025-05-20 08:07:00,delivered,web,0.00
+489,154,2025-05-20 20:43:00,delivered,web,7.50
+490,119,2025-05-20 08:24:00,delivered,web,7.50
+491,97,2025-05-21 20:27:00,delivered,web,0.00
+492,207,2025-05-21 16:49:00,delivered,web,7.50
+493,61,2025-05-21 20:21:00,delivered,web,0.00
+494,61,2025-05-21 12:09:00,delivered,marketplace,7.50
+495,54,2025-05-21 10:05:00,delivered,marketplace,7.50
+496,385,2025-05-21 11:12:00,delivered,web,0.00
+497,238,2025-05-21 20:04:00,delivered,web,7.50
+498,143,2025-05-22 19:55:00,delivered,web,7.50
+499,332,2025-05-22 18:51:00,delivered,marketplace,7.50
+500,152,2025-05-22 11:55:00,delivered,marketplace,7.50
+501,190,2025-05-22 22:43:00,cancelled,mobile app,0.00
+502,190,2025-05-22 12:52:00,delivered,web,0.00
+503,138,2025-05-23 14:20:00,delivered,mobile app,7.50
+504,250,2025-05-23 19:28:00,delivered,web,0.00
+505,78,2025-05-23 10:00:00,delivered,mobile app,0.00
+506,275,2025-05-24 08:19:00,cancelled,web,7.50
+507,321,2025-05-24 19:45:00,delivered,web,7.50
+508,203,2025-05-24 12:33:00,delivered,marketplace,7.50
+509,143,2025-05-25 10:02:00,delivered,mobile app,7.50
+510,287,2025-05-25 16:03:00,delivered,web,0.00
+511,66,2025-05-25 16:26:00,delivered,mobile app,0.00
+512,119,2025-05-26 08:27:00,delivered,marketplace,7.50
+513,115,2025-05-26 09:45:00,delivered,marketplace,0.00
+514,143,2025-05-26 13:18:00,delivered,web,0.00
+515,202,2025-05-26 22:33:00,cancelled,mobile app,7.50
+516,143,2025-05-26 18:29:00,delivered,mobile app,0.00
+517,2,2025-05-26 18:59:00,delivered,web,7.50
+518,109,2025-05-27 09:42:00,delivered,mobile app,7.50
+519,97,2025-05-27 19:08:00,delivered,web,7.50
+520,250,2025-05-27 15:46:00,delivered,web,7.50
+521,9,2025-05-27 20:49:00,delivered,web,0.00
+522,358,2025-05-28 21:10:00,delivered,web,7.50
+523,248,2025-05-28 21:15:00,delivered,marketplace,7.50
+524,127,2025-05-28 08:05:00,delivered,web,7.50
+525,143,2025-05-29 08:47:00,delivered,marketplace,0.00
+526,203,2025-05-29 16:35:00,delivered,mobile app,7.50
+527,203,2025-05-29 20:22:00,delivered,web,0.00
+528,127,2025-05-29 19:14:00,delivered,web,0.00
+529,149,2025-05-30 14:45:00,cancelled,marketplace,7.50
+530,148,2025-05-30 21:59:00,delivered,web,7.50
+531,198,2025-05-30 07:38:00,delivered,marketplace,0.00
+532,9,2025-05-31 17:51:00,delivered,marketplace,0.00
+533,27,2025-05-31 12:00:00,delivered,mobile app,0.00
+534,13,2025-05-31 12:55:00,delivered,mobile app,0.00
+535,359,2025-05-31 22:06:00,delivered,mobile app,0.00
+536,119,2025-05-31 07:13:00,delivered,mobile app,0.00
+537,272,2025-06-01 09:04:00,delivered,mobile app,0.00
+538,127,2025-06-01 08:23:00,delivered,web,7.50
+539,143,2025-06-01 08:04:00,delivered,mobile app,7.50
+540,248,2025-06-01 11:45:00,delivered,web,7.50
+541,9,2025-06-01 19:31:00,delivered,mobile app,0.00
+542,229,2025-06-01 11:14:00,delivered,web,7.50
+543,186,2025-06-01 20:32:00,delivered,web,0.00
+544,318,2025-06-02 12:05:00,delivered,mobile app,0.00
+545,130,2025-06-02 12:04:00,delivered,marketplace,0.00
+546,58,2025-06-02 18:58:00,delivered,mobile app,0.00
+547,190,2025-06-02 09:46:00,delivered,web,7.50
+548,161,2025-06-02 13:04:00,delivered,web,0.00
+549,78,2025-06-03 16:34:00,delivered,marketplace,0.00
+550,250,2025-06-03 07:43:00,delivered,mobile app,7.50
+551,39,2025-06-03 21:31:00,delivered,marketplace,0.00
+552,73,2025-06-03 08:22:00,delivered,mobile app,7.50
+553,27,2025-06-03 09:30:00,delivered,marketplace,7.50
+554,279,2025-06-03 15:15:00,delivered,mobile app,0.00
+555,344,2025-06-03 21:48:00,delivered,web,7.50
+556,22,2025-06-03 16:49:00,delivered,web,7.50
+557,250,2025-06-04 20:22:00,delivered,mobile app,7.50
+558,303,2025-06-04 09:18:00,cancelled,web,0.00
+559,31,2025-06-04 23:54:00,delivered,marketplace,0.00
+560,48,2025-06-04 14:46:00,delivered,marketplace,7.50
+561,293,2025-06-06 11:46:00,cancelled,marketplace,0.00
+562,250,2025-06-06 18:54:00,delivered,mobile app,7.50
+563,202,2025-06-06 15:31:00,delivered,web,7.50
+564,161,2025-06-06 15:25:00,delivered,mobile app,7.50
+565,4,2025-06-06 17:59:00,delivered,mobile app,0.00
+566,253,2025-06-07 10:17:00,delivered,web,0.00
+567,83,2025-06-07 21:14:00,delivered,marketplace,0.00
+568,49,2025-06-07 18:52:00,cancelled,web,0.00
+569,328,2025-06-07 07:44:00,delivered,mobile app,0.00
+570,234,2025-06-07 18:52:00,delivered,web,0.00
+571,124,2025-06-07 13:07:00,delivered,mobile app,7.50
+572,186,2025-06-07 09:31:00,cancelled,marketplace,7.50
+573,177,2025-06-07 19:11:00,delivered,web,7.50
+574,363,2025-06-08 18:52:00,delivered,mobile app,7.50
+575,229,2025-06-08 23:38:00,delivered,web,7.50
+576,86,2025-06-08 14:27:00,delivered,mobile app,0.00
+577,170,2025-06-08 11:25:00,delivered,mobile app,0.00
+578,250,2025-06-09 15:34:00,delivered,mobile app,0.00
+579,363,2025-06-09 11:09:00,cancelled,marketplace,7.50
+580,49,2025-06-10 12:11:00,delivered,web,7.50
+581,239,2025-06-10 19:15:00,delivered,mobile app,7.50
+582,2,2025-06-10 17:14:00,delivered,marketplace,0.00
+583,239,2025-06-10 14:36:00,delivered,web,0.00
+584,92,2025-06-11 09:51:00,delivered,mobile app,0.00
+585,351,2025-06-11 17:21:00,delivered,web,0.00
+586,27,2025-06-11 22:06:00,delivered,mobile app,7.50
+587,229,2025-06-11 21:34:00,delivered,web,7.50
+588,164,2025-06-11 09:51:00,delivered,mobile app,7.50
+589,363,2025-06-11 22:41:00,delivered,web,0.00
+590,66,2025-06-12 10:09:00,delivered,web,7.50
+591,115,2025-06-12 21:51:00,delivered,web,0.00
+592,218,2025-06-12 16:56:00,cancelled,web,7.50
+593,320,2025-06-12 08:01:00,delivered,web,7.50
+594,236,2025-06-13 18:08:00,delivered,web,7.50
+595,130,2025-06-13 12:33:00,delivered,web,0.00
+596,177,2025-06-13 17:39:00,delivered,marketplace,7.50
+597,358,2025-06-13 16:47:00,delivered,mobile app,0.00
+598,149,2025-06-15 14:36:00,delivered,marketplace,0.00
+599,83,2025-06-15 17:32:00,delivered,mobile app,0.00
+600,339,2025-06-16 15:06:00,delivered,web,7.50
+601,164,2025-06-16 08:30:00,delivered,marketplace,7.50
+602,9,2025-06-17 15:36:00,delivered,web,0.00
+603,141,2025-06-18 18:33:00,delivered,web,0.00
+604,148,2025-06-18 09:59:00,delivered,web,7.50
+605,83,2025-06-18 09:14:00,cancelled,mobile app,7.50
+606,53,2025-06-19 11:02:00,delivered,web,7.50
+607,243,2025-06-20 20:32:00,delivered,mobile app,7.50
+608,218,2025-06-20 08:09:00,delivered,mobile app,7.50
+609,192,2025-06-21 18:03:00,delivered,mobile app,7.50
+610,4,2025-06-21 07:08:00,delivered,mobile app,7.50
+611,164,2025-06-21 09:46:00,delivered,mobile app,7.50
+612,167,2025-06-21 18:48:00,delivered,web,7.50
+613,61,2025-06-21 07:13:00,delivered,marketplace,7.50
+614,255,2025-06-22 12:42:00,delivered,web,0.00
+615,236,2025-06-22 12:59:00,delivered,web,7.50
+616,119,2025-06-23 08:51:00,cancelled,mobile app,7.50
+617,256,2025-06-23 11:15:00,delivered,mobile app,7.50
+618,153,2025-06-23 23:02:00,delivered,web,0.00
+619,302,2025-06-24 14:38:00,delivered,web,0.00
+620,65,2025-06-24 18:54:00,delivered,web,0.00
+621,139,2025-06-24 13:58:00,delivered,mobile app,0.00
+622,127,2025-06-25 15:29:00,delivered,web,0.00
+623,348,2025-06-25 17:26:00,delivered,web,0.00
+624,60,2025-06-25 16:07:00,delivered,marketplace,0.00
+625,373,2025-06-25 08:27:00,delivered,web,7.50
+626,272,2025-06-26 14:41:00,delivered,marketplace,7.50
+627,239,2025-06-27 12:54:00,delivered,marketplace,0.00
+628,198,2025-06-27 20:34:00,delivered,mobile app,7.50
+629,209,2025-06-27 08:24:00,delivered,web,7.50
+630,176,2025-06-27 22:28:00,delivered,mobile app,0.00
+631,267,2025-06-27 20:51:00,delivered,web,7.50
+632,84,2025-06-27 10:18:00,delivered,marketplace,7.50
+633,102,2025-06-27 23:06:00,delivered,mobile app,7.50
+634,9,2025-06-27 12:45:00,delivered,web,7.50
+635,202,2025-06-28 12:59:00,delivered,mobile app,0.00
+636,253,2025-06-28 12:52:00,delivered,web,7.50
+637,175,2025-06-29 19:43:00,delivered,marketplace,7.50
+638,348,2025-06-29 19:11:00,delivered,web,7.50
+639,248,2025-06-29 12:12:00,delivered,mobile app,7.50
+640,75,2025-06-29 09:33:00,delivered,mobile app,0.00
+641,66,2025-06-29 23:06:00,delivered,mobile app,7.50
+642,358,2025-06-29 10:22:00,cancelled,web,0.00
+643,190,2025-06-29 12:39:00,delivered,mobile app,0.00
+644,373,2025-06-29 17:20:00,delivered,web,7.50
+645,233,2025-06-30 21:17:00,delivered,web,7.50
+646,154,2025-06-30 22:16:00,delivered,mobile app,7.50
+647,186,2025-06-30 17:13:00,delivered,mobile app,0.00
+648,49,2025-06-30 21:02:00,delivered,web,7.50
+649,214,2025-06-30 13:55:00,delivered,web,7.50
+650,96,2025-07-01 10:35:00,delivered,marketplace,0.00
+651,127,2025-07-01 19:48:00,delivered,web,0.00
+652,213,2025-07-01 23:48:00,delivered,mobile app,0.00
+653,9,2025-07-02 13:27:00,delivered,mobile app,7.50
+654,224,2025-07-02 08:25:00,delivered,mobile app,0.00
+655,363,2025-07-03 12:11:00,cancelled,web,0.00
+656,166,2025-07-03 19:19:00,delivered,mobile app,7.50
+657,309,2025-07-03 14:20:00,delivered,marketplace,0.00
+658,373,2025-07-04 22:10:00,delivered,web,7.50
+659,328,2025-07-04 11:45:00,delivered,web,7.50
+660,124,2025-07-04 08:33:00,delivered,web,0.00
+661,136,2025-07-04 13:22:00,delivered,web,0.00
+662,122,2025-07-04 22:32:00,delivered,web,7.50
+663,239,2025-07-04 12:27:00,cancelled,mobile app,0.00
+664,105,2025-07-04 20:11:00,delivered,web,7.50
+665,274,2025-07-05 22:51:00,delivered,mobile app,7.50
+666,97,2025-07-05 19:31:00,delivered,web,0.00
+667,350,2025-07-05 20:16:00,cancelled,web,7.50
+668,218,2025-07-05 14:53:00,cancelled,mobile app,7.50
+669,115,2025-07-06 16:10:00,delivered,web,0.00
+670,136,2025-07-06 22:21:00,delivered,mobile app,0.00
+671,351,2025-07-06 09:52:00,delivered,mobile app,7.50
+672,190,2025-07-07 15:59:00,delivered,web,7.50
+673,139,2025-07-07 23:06:00,delivered,mobile app,7.50
+674,27,2025-07-07 17:36:00,delivered,marketplace,0.00
+675,119,2025-07-07 20:59:00,delivered,web,0.00
+676,84,2025-07-07 09:00:00,delivered,marketplace,7.50
+677,86,2025-07-08 20:02:00,delivered,mobile app,7.50
+678,122,2025-07-08 11:19:00,delivered,web,0.00
+679,138,2025-07-08 19:08:00,delivered,web,7.50
+680,378,2025-07-09 20:05:00,delivered,marketplace,7.50
+681,172,2025-07-09 12:22:00,delivered,marketplace,7.50
+682,328,2025-07-09 14:30:00,delivered,web,0.00
+683,255,2025-07-10 17:40:00,delivered,web,0.00
+684,96,2025-07-10 15:43:00,delivered,web,0.00
+685,340,2025-07-10 07:36:00,delivered,mobile app,7.50
+686,293,2025-07-11 21:08:00,delivered,web,7.50
+687,395,2025-07-11 10:48:00,delivered,marketplace,7.50
+688,292,2025-07-11 09:32:00,delivered,mobile app,0.00
+689,109,2025-07-11 22:28:00,delivered,web,7.50
+690,328,2025-07-11 20:01:00,delivered,web,7.50
+691,84,2025-07-11 09:39:00,delivered,mobile app,7.50
+692,338,2025-07-11 15:06:00,delivered,web,0.00
+693,275,2025-07-11 16:06:00,cancelled,marketplace,0.00
+694,170,2025-07-12 19:16:00,delivered,mobile app,7.50
+695,75,2025-07-12 07:16:00,delivered,mobile app,0.00
+696,170,2025-07-12 11:34:00,delivered,mobile app,7.50
+697,308,2025-07-12 19:57:00,delivered,mobile app,0.00
+698,119,2025-07-12 08:06:00,delivered,web,0.00
+699,250,2025-07-12 22:09:00,delivered,web,0.00
+700,395,2025-07-13 11:52:00,delivered,web,0.00
+701,119,2025-07-13 21:51:00,delivered,marketplace,7.50
+702,31,2025-07-13 11:30:00,delivered,mobile app,0.00
+703,139,2025-07-13 11:06:00,delivered,mobile app,7.50
+704,207,2025-07-14 19:48:00,delivered,mobile app,0.00
+705,190,2025-07-14 14:28:00,delivered,mobile app,7.50
+706,48,2025-07-14 20:19:00,delivered,web,0.00
+707,394,2025-07-14 15:34:00,delivered,web,7.50
+708,143,2025-07-14 15:27:00,delivered,mobile app,7.50
+709,287,2025-07-14 07:22:00,delivered,web,7.50
+710,309,2025-07-16 19:29:00,delivered,web,0.00
+711,42,2025-07-16 07:01:00,delivered,marketplace,7.50
+712,177,2025-07-16 21:47:00,delivered,mobile app,0.00
+713,390,2025-07-16 23:17:00,delivered,web,0.00
+714,197,2025-07-17 09:20:00,delivered,mobile app,0.00
+715,79,2025-07-17 14:17:00,delivered,web,7.50
+716,97,2025-07-17 19:27:00,delivered,mobile app,7.50
+717,275,2025-07-17 09:44:00,delivered,marketplace,7.50
+718,27,2025-07-18 15:44:00,delivered,web,7.50
+719,373,2025-07-18 18:29:00,delivered,web,0.00
+720,36,2025-07-18 10:43:00,delivered,web,7.50
+721,358,2025-07-19 10:56:00,delivered,web,7.50
+722,86,2025-07-19 11:29:00,delivered,web,0.00
+723,148,2025-07-19 17:14:00,cancelled,mobile app,7.50
+724,146,2025-07-19 14:54:00,delivered,web,0.00
+725,130,2025-07-19 20:05:00,delivered,web,7.50
+726,253,2025-07-20 12:25:00,delivered,web,0.00
+727,344,2025-07-21 15:04:00,cancelled,mobile app,7.50
+728,309,2025-07-21 16:30:00,delivered,web,7.50
+729,36,2025-07-22 23:19:00,delivered,mobile app,7.50
+730,119,2025-07-23 20:56:00,delivered,web,0.00
+731,239,2025-07-23 18:10:00,delivered,mobile app,7.50
+732,30,2025-07-23 10:06:00,delivered,mobile app,0.00
+733,349,2025-07-23 12:46:00,delivered,mobile app,0.00
+734,62,2025-07-23 18:19:00,delivered,mobile app,7.50
+735,373,2025-07-24 22:09:00,delivered,mobile app,0.00
+736,364,2025-07-24 22:52:00,delivered,web,7.50
+737,373,2025-07-24 08:46:00,delivered,web,7.50
+738,127,2025-07-24 12:45:00,delivered,web,0.00
+739,303,2025-07-24 08:45:00,delivered,web,7.50
+740,338,2025-07-25 11:57:00,delivered,mobile app,7.50
+741,219,2025-07-25 10:57:00,delivered,web,0.00
+742,388,2025-07-25 08:00:00,delivered,web,7.50
+743,139,2025-07-25 18:54:00,delivered,web,7.50
+744,265,2025-07-25 14:36:00,delivered,marketplace,0.00
+745,358,2025-07-26 11:24:00,delivered,mobile app,7.50
+746,96,2025-07-26 12:18:00,delivered,mobile app,7.50
+747,239,2025-07-26 09:52:00,delivered,marketplace,0.00
+748,275,2025-07-26 19:44:00,delivered,mobile app,7.50
+749,30,2025-07-26 07:20:00,delivered,web,0.00
+750,86,2025-07-27 17:20:00,delivered,marketplace,7.50
+751,34,2025-07-27 14:37:00,delivered,mobile app,0.00
+752,9,2025-07-27 16:50:00,delivered,mobile app,0.00
+753,395,2025-07-27 14:30:00,delivered,web,0.00
+754,119,2025-07-28 09:53:00,delivered,marketplace,7.50
+755,75,2025-07-28 23:53:00,delivered,web,7.50
+756,53,2025-07-28 09:55:00,delivered,web,0.00
+757,136,2025-07-29 11:13:00,delivered,web,0.00
+758,73,2025-07-29 17:49:00,delivered,web,7.50
+759,172,2025-07-29 20:47:00,delivered,marketplace,7.50
+760,358,2025-07-29 22:45:00,delivered,web,7.50
+761,340,2025-07-30 22:13:00,delivered,mobile app,7.50
+762,58,2025-07-30 10:06:00,delivered,marketplace,0.00
+763,84,2025-07-30 18:11:00,cancelled,marketplace,0.00
+764,75,2025-07-30 19:17:00,delivered,web,7.50
+765,318,2025-07-30 09:25:00,delivered,web,0.00
+766,138,2025-07-30 14:54:00,delivered,mobile app,7.50
+767,9,2025-07-30 19:48:00,delivered,web,0.00
+768,267,2025-07-31 14:47:00,delivered,web,7.50
+769,299,2025-07-31 20:03:00,delivered,web,7.50
+770,119,2025-07-31 13:37:00,delivered,mobile app,0.00
+771,340,2025-07-31 07:10:00,delivered,web,0.00
+772,86,2025-07-31 08:17:00,delivered,mobile app,7.50
+773,69,2025-08-01 12:15:00,delivered,web,0.00
+774,115,2025-08-01 13:39:00,delivered,mobile app,7.50
+775,49,2025-08-01 07:22:00,delivered,mobile app,0.00
+776,22,2025-08-01 11:15:00,cancelled,web,7.50
+777,359,2025-08-01 19:11:00,delivered,marketplace,7.50
+778,138,2025-08-02 19:08:00,cancelled,marketplace,0.00
+779,91,2025-08-02 10:57:00,delivered,mobile app,0.00
+780,97,2025-08-03 13:10:00,delivered,web,0.00
+781,154,2025-08-03 21:40:00,delivered,web,0.00
+782,386,2025-08-03 16:49:00,delivered,mobile app,7.50
+783,293,2025-08-03 20:22:00,delivered,marketplace,7.50
+784,299,2025-08-03 20:45:00,delivered,web,7.50
+785,281,2025-08-03 09:50:00,delivered,web,7.50
+786,281,2025-08-04 19:10:00,delivered,marketplace,7.50
+787,31,2025-08-04 12:50:00,delivered,marketplace,7.50
+788,250,2025-08-04 19:10:00,delivered,web,7.50
+789,22,2025-08-04 18:27:00,delivered,web,0.00
+790,373,2025-08-05 14:24:00,delivered,mobile app,7.50
+791,112,2025-08-06 10:59:00,delivered,web,7.50
+792,84,2025-08-06 13:50:00,delivered,web,0.00
+793,358,2025-08-07 23:23:00,delivered,web,0.00
+794,398,2025-08-07 22:39:00,delivered,web,7.50
+795,97,2025-08-08 15:04:00,delivered,web,7.50
+796,156,2025-08-09 07:10:00,delivered,web,0.00
+797,6,2025-08-09 07:38:00,delivered,mobile app,7.50
+798,278,2025-08-09 14:20:00,delivered,mobile app,0.00
+799,84,2025-08-10 08:25:00,delivered,web,7.50
+800,365,2025-08-11 09:23:00,delivered,marketplace,0.00
+801,61,2025-08-11 22:59:00,delivered,mobile app,7.50
+802,338,2025-08-12 19:01:00,delivered,web,7.50
+803,154,2025-08-12 20:37:00,delivered,web,7.50
+804,309,2025-08-12 10:35:00,cancelled,web,0.00
+805,113,2025-08-13 09:39:00,delivered,mobile app,0.00
+806,84,2025-08-13 12:44:00,delivered,mobile app,0.00
+807,297,2025-08-13 19:43:00,delivered,web,7.50
+808,384,2025-08-14 07:30:00,delivered,mobile app,0.00
+809,274,2025-08-14 13:49:00,delivered,web,7.50
+810,73,2025-08-14 16:10:00,delivered,mobile app,0.00
+811,42,2025-08-14 18:49:00,delivered,marketplace,7.50
+812,152,2025-08-14 07:23:00,delivered,mobile app,7.50
+813,88,2025-08-14 08:44:00,delivered,marketplace,7.50
+814,84,2025-08-14 10:21:00,delivered,mobile app,0.00
+815,44,2025-08-14 08:59:00,delivered,web,7.50
+816,207,2025-08-15 16:53:00,delivered,mobile app,0.00
+817,112,2025-08-15 09:26:00,delivered,web,0.00
+818,86,2025-08-16 10:29:00,delivered,mobile app,7.50
+819,84,2025-08-16 19:40:00,delivered,mobile app,0.00
+820,5,2025-08-16 16:51:00,delivered,mobile app,7.50
+821,373,2025-08-16 11:14:00,delivered,web,7.50
+822,138,2025-08-16 21:00:00,delivered,mobile app,0.00
+823,297,2025-08-17 15:32:00,delivered,mobile app,0.00
+824,181,2025-08-17 23:23:00,delivered,mobile app,7.50
+825,320,2025-08-17 23:26:00,delivered,web,0.00
+826,22,2025-08-18 15:11:00,delivered,web,7.50
+827,385,2025-08-18 20:11:00,delivered,web,7.50
+828,122,2025-08-18 22:55:00,cancelled,mobile app,7.50
+829,6,2025-08-18 10:15:00,delivered,web,7.50
+830,9,2025-08-18 09:18:00,delivered,mobile app,0.00
+831,350,2025-08-18 09:13:00,delivered,web,0.00
+832,253,2025-08-19 16:10:00,delivered,mobile app,0.00
+833,148,2025-08-19 10:39:00,cancelled,mobile app,0.00
+834,250,2025-08-20 18:25:00,delivered,marketplace,7.50
+835,143,2025-08-20 23:27:00,delivered,marketplace,0.00
+836,4,2025-08-20 14:50:00,cancelled,mobile app,7.50
+837,175,2025-08-20 17:54:00,delivered,web,7.50
+838,143,2025-08-20 12:02:00,delivered,web,7.50
+839,343,2025-08-21 16:17:00,delivered,web,7.50
+840,358,2025-08-22 22:26:00,delivered,mobile app,0.00
+841,102,2025-08-22 19:12:00,cancelled,web,0.00
+842,250,2025-08-22 14:38:00,delivered,marketplace,7.50
+843,358,2025-08-23 07:45:00,delivered,marketplace,7.50
+844,275,2025-08-24 11:11:00,delivered,mobile app,7.50
+845,373,2025-08-24 07:42:00,delivered,mobile app,0.00
+846,149,2025-08-24 13:55:00,delivered,web,7.50
+847,339,2025-08-24 22:02:00,delivered,marketplace,7.50
+848,113,2025-08-24 14:05:00,delivered,mobile app,0.00
+849,253,2025-08-25 12:09:00,delivered,web,0.00
+850,29,2025-08-25 09:18:00,delivered,web,0.00
+851,122,2025-08-26 19:59:00,delivered,web,7.50
+852,359,2025-08-27 07:13:00,delivered,mobile app,7.50
+853,148,2025-08-27 07:23:00,delivered,mobile app,0.00
+854,238,2025-08-27 17:10:00,delivered,mobile app,0.00
+855,220,2025-08-28 12:25:00,delivered,mobile app,7.50
+856,226,2025-08-28 11:02:00,delivered,mobile app,0.00
+857,128,2025-08-29 13:18:00,delivered,marketplace,0.00
+858,138,2025-08-29 14:51:00,delivered,mobile app,0.00
+859,313,2025-08-29 09:23:00,delivered,web,7.50
+860,146,2025-08-29 10:20:00,delivered,web,7.50
+861,224,2025-08-29 16:28:00,delivered,web,7.50
+862,395,2025-08-29 21:37:00,delivered,mobile app,7.50
+863,198,2025-08-30 20:47:00,cancelled,marketplace,7.50
+864,86,2025-08-30 17:45:00,delivered,web,7.50
+865,318,2025-08-30 09:34:00,delivered,marketplace,0.00
+866,345,2025-08-30 16:16:00,delivered,marketplace,0.00
+867,199,2025-08-30 17:41:00,delivered,web,0.00
+868,53,2025-08-30 16:31:00,delivered,mobile app,0.00
+869,139,2025-08-31 21:20:00,delivered,mobile app,7.50
+870,293,2025-08-31 11:58:00,delivered,web,7.50
+871,9,2025-08-31 19:25:00,delivered,mobile app,7.50
+872,309,2025-08-31 17:39:00,delivered,mobile app,0.00
+873,253,2025-09-01 20:30:00,delivered,web,7.50
+874,148,2025-09-01 12:00:00,delivered,web,7.50
+875,309,2025-09-02 20:46:00,delivered,mobile app,7.50
+876,394,2025-09-02 22:47:00,delivered,mobile app,7.50
+877,226,2025-09-02 17:52:00,delivered,marketplace,0.00
+878,138,2025-09-02 11:06:00,delivered,mobile app,7.50
+879,2,2025-09-03 09:11:00,delivered,web,0.00
+880,367,2025-09-03 12:21:00,delivered,web,7.50
+881,250,2025-09-03 16:04:00,delivered,web,7.50
+882,349,2025-09-04 15:25:00,delivered,mobile app,7.50
+883,156,2025-09-04 13:25:00,delivered,web,7.50
+884,143,2025-09-04 15:21:00,delivered,marketplace,0.00
+885,344,2025-09-04 16:43:00,delivered,web,7.50
+886,97,2025-09-04 23:37:00,delivered,marketplace,7.50
+887,398,2025-09-05 07:32:00,delivered,marketplace,0.00
+888,204,2025-09-06 14:01:00,cancelled,mobile app,7.50
+889,301,2025-09-06 09:52:00,delivered,mobile app,0.00
+890,130,2025-09-07 19:48:00,delivered,web,7.50
+891,295,2025-09-08 08:08:00,delivered,web,7.50
+892,386,2025-09-09 18:58:00,delivered,marketplace,0.00
+893,121,2025-09-09 08:14:00,delivered,mobile app,7.50
+894,255,2025-09-09 12:12:00,delivered,mobile app,0.00
+895,297,2025-09-09 12:57:00,delivered,mobile app,7.50
+896,336,2025-09-10 16:59:00,delivered,web,0.00
+897,115,2025-09-10 11:56:00,delivered,web,0.00
+898,365,2025-09-10 14:08:00,delivered,web,0.00
+899,272,2025-09-11 20:20:00,delivered,marketplace,7.50
+900,152,2025-09-11 22:20:00,delivered,mobile app,7.50
+901,287,2025-09-11 21:32:00,delivered,mobile app,7.50
+902,293,2025-09-12 19:10:00,delivered,mobile app,7.50
+903,140,2025-09-12 10:11:00,delivered,mobile app,0.00
+904,138,2025-09-12 10:32:00,delivered,mobile app,7.50
+905,223,2025-09-12 14:30:00,delivered,mobile app,7.50
+906,340,2025-09-13 16:38:00,delivered,marketplace,0.00
+907,345,2025-09-13 14:12:00,delivered,mobile app,7.50
+908,250,2025-09-13 13:06:00,delivered,web,7.50
+909,246,2025-09-13 23:30:00,delivered,mobile app,0.00
+910,119,2025-09-13 22:03:00,delivered,mobile app,0.00
+911,322,2025-09-13 09:47:00,delivered,mobile app,0.00
+912,143,2025-09-13 22:36:00,delivered,web,0.00
+913,172,2025-09-14 22:32:00,delivered,marketplace,7.50
+914,267,2025-09-14 11:42:00,delivered,web,7.50
+915,31,2025-09-14 18:58:00,delivered,web,7.50
+916,281,2025-09-14 09:35:00,delivered,mobile app,0.00
+917,278,2025-09-15 18:47:00,delivered,web,0.00
+918,27,2025-09-15 07:21:00,delivered,web,7.50
+919,373,2025-09-16 10:14:00,delivered,web,7.50
+920,210,2025-09-17 22:51:00,delivered,web,0.00
+921,246,2025-09-17 19:45:00,delivered,web,0.00
+922,340,2025-09-17 11:08:00,delivered,marketplace,7.50
+923,388,2025-09-17 14:57:00,delivered,web,0.00
+924,302,2025-09-17 18:04:00,delivered,marketplace,7.50
+925,221,2025-09-18 12:40:00,delivered,mobile app,7.50
+926,77,2025-09-18 17:21:00,delivered,mobile app,7.50
+927,141,2025-09-19 11:11:00,delivered,mobile app,0.00
+928,115,2025-09-19 13:09:00,delivered,web,0.00
+929,115,2025-09-19 21:31:00,delivered,web,0.00
+930,223,2025-09-20 17:05:00,cancelled,web,7.50
+931,175,2025-09-21 09:35:00,delivered,web,0.00
+932,148,2025-09-21 13:15:00,delivered,mobile app,7.50
+933,78,2025-09-21 23:27:00,delivered,marketplace,0.00
+934,38,2025-09-22 09:16:00,delivered,mobile app,0.00
+935,286,2025-09-22 11:08:00,delivered,web,7.50
+936,75,2025-09-23 18:24:00,delivered,web,0.00
+937,66,2025-09-23 15:21:00,delivered,web,0.00
+938,119,2025-09-23 21:27:00,delivered,web,7.50
+939,239,2025-09-24 14:17:00,delivered,mobile app,7.50
+940,127,2025-09-24 09:17:00,delivered,marketplace,0.00
+941,351,2025-09-24 15:59:00,delivered,web,7.50
+942,241,2025-09-24 17:47:00,delivered,web,0.00
+943,85,2025-09-24 15:13:00,cancelled,web,7.50
+944,214,2025-09-25 14:39:00,delivered,marketplace,7.50
+945,164,2025-09-25 07:15:00,delivered,mobile app,0.00
+946,112,2025-09-25 20:52:00,delivered,mobile app,7.50
+947,119,2025-09-25 21:25:00,delivered,mobile app,7.50
+948,119,2025-09-25 13:25:00,delivered,web,0.00
+949,44,2025-09-26 10:24:00,delivered,web,0.00
+950,112,2025-09-26 15:13:00,delivered,mobile app,0.00
+951,10,2025-09-27 15:58:00,delivered,web,7.50
+952,13,2025-09-27 16:41:00,delivered,web,0.00
+953,340,2025-09-27 13:16:00,delivered,mobile app,7.50
+954,27,2025-09-27 08:44:00,delivered,marketplace,7.50
+955,29,2025-09-28 22:06:00,delivered,marketplace,0.00
+956,250,2025-09-28 07:10:00,cancelled,mobile app,0.00
+957,301,2025-09-28 13:27:00,delivered,mobile app,7.50
+958,384,2025-09-28 08:58:00,delivered,web,0.00
+959,78,2025-09-29 09:26:00,delivered,mobile app,7.50
+960,1,2025-09-29 18:18:00,delivered,mobile app,0.00
+961,272,2025-09-29 17:27:00,delivered,marketplace,0.00
+962,175,2025-09-29 08:05:00,delivered,marketplace,0.00
+963,394,2025-09-29 20:26:00,delivered,web,7.50
+964,175,2025-09-30 12:12:00,delivered,web,7.50
+965,77,2025-09-30 11:18:00,delivered,web,7.50
+966,9,2025-09-30 15:05:00,delivered,mobile app,7.50
+967,373,2025-09-30 18:42:00,delivered,marketplace,7.50
+968,152,2025-10-01 10:40:00,delivered,mobile app,0.00
+969,190,2025-10-01 10:59:00,delivered,web,0.00
+970,139,2025-10-01 18:31:00,cancelled,mobile app,7.50
+971,281,2025-10-02 21:16:00,cancelled,marketplace,0.00
+972,206,2025-10-02 15:11:00,delivered,mobile app,0.00
+973,161,2025-10-03 15:23:00,delivered,web,7.50
+974,27,2025-10-03 08:08:00,delivered,mobile app,7.50
+975,78,2025-10-03 07:34:00,delivered,web,0.00
+976,128,2025-10-04 19:38:00,delivered,mobile app,7.50
+977,186,2025-10-04 19:00:00,delivered,web,7.50
+978,128,2025-10-04 16:22:00,delivered,web,7.50
+979,113,2025-10-05 11:38:00,delivered,web,0.00
+980,89,2025-10-05 12:57:00,delivered,mobile app,7.50
+981,293,2025-10-06 13:07:00,delivered,mobile app,0.00
+982,136,2025-10-06 14:31:00,delivered,web,7.50
+983,37,2025-10-06 11:11:00,delivered,web,7.50
+984,60,2025-10-06 07:18:00,delivered,web,0.00
+985,309,2025-10-07 10:39:00,delivered,mobile app,7.50
+986,149,2025-10-07 20:45:00,delivered,web,7.50
+987,323,2025-10-07 17:30:00,delivered,web,7.50
+988,141,2025-10-08 21:01:00,delivered,marketplace,7.50
+989,246,2025-10-08 16:41:00,delivered,web,0.00
+990,275,2025-10-08 09:13:00,delivered,web,7.50
+991,84,2025-10-08 22:26:00,delivered,web,0.00
+992,136,2025-10-08 11:31:00,delivered,web,0.00
+993,115,2025-10-09 16:45:00,delivered,web,7.50
+994,219,2025-10-09 17:24:00,delivered,web,7.50
+995,351,2025-10-09 22:11:00,delivered,web,7.50
+996,113,2025-10-09 11:04:00,delivered,web,7.50
+997,119,2025-10-09 22:29:00,delivered,marketplace,0.00
+998,239,2025-10-09 11:05:00,delivered,mobile app,0.00
+999,278,2025-10-09 19:31:00,delivered,mobile app,7.50
+1000,2,2025-10-10 09:08:00,delivered,marketplace,7.50
+1001,363,2025-10-10 11:24:00,delivered,mobile app,7.50
+1002,246,2025-10-10 13:24:00,delivered,web,7.50
+1003,80,2025-10-10 15:39:00,delivered,marketplace,0.00
+1004,197,2025-10-10 23:36:00,delivered,mobile app,7.50
+1005,132,2025-10-10 19:57:00,delivered,web,0.00
+1006,85,2025-10-11 16:29:00,delivered,mobile app,7.50
+1007,140,2025-10-11 21:07:00,delivered,mobile app,7.50
+1008,216,2025-10-12 13:30:00,delivered,web,0.00
+1009,48,2025-10-12 22:52:00,delivered,web,0.00
+1010,206,2025-10-12 18:12:00,delivered,mobile app,0.00
+1011,138,2025-10-12 14:15:00,delivered,mobile app,7.50
+1012,268,2025-10-12 17:35:00,delivered,mobile app,0.00
+1013,168,2025-10-12 22:48:00,delivered,mobile app,0.00
+1014,80,2025-10-13 07:34:00,delivered,marketplace,7.50
+1015,275,2025-10-14 12:30:00,delivered,web,0.00
+1016,62,2025-10-14 08:52:00,delivered,marketplace,7.50
+1017,250,2025-10-14 21:30:00,delivered,mobile app,0.00
+1018,255,2025-10-14 23:54:00,delivered,web,7.50
+1019,395,2025-10-15 19:43:00,delivered,web,7.50
+1020,297,2025-10-15 14:39:00,delivered,web,7.50
+1021,309,2025-10-15 10:05:00,delivered,web,0.00
+1022,339,2025-10-16 17:38:00,delivered,mobile app,0.00
+1023,395,2025-10-16 19:54:00,delivered,marketplace,0.00
+1024,395,2025-10-16 22:42:00,delivered,web,0.00
+1025,143,2025-10-16 13:46:00,delivered,mobile app,0.00
+1026,36,2025-10-16 08:03:00,delivered,mobile app,7.50
+1027,250,2025-10-16 14:21:00,delivered,web,7.50
+1028,86,2025-10-16 15:45:00,delivered,web,7.50
+1029,57,2025-10-17 20:33:00,delivered,marketplace,0.00
+1030,369,2025-10-17 21:39:00,delivered,marketplace,7.50
+1031,166,2025-10-18 20:46:00,delivered,mobile app,0.00
+1032,199,2025-10-18 13:26:00,delivered,web,0.00
+1033,148,2025-10-18 21:32:00,delivered,mobile app,7.50
+1034,1,2025-10-18 16:37:00,delivered,mobile app,0.00
+1035,204,2025-10-18 13:58:00,delivered,marketplace,0.00
+1036,206,2025-10-18 13:36:00,delivered,marketplace,0.00
+1037,10,2025-10-18 18:49:00,delivered,mobile app,7.50
+1038,358,2025-10-19 18:40:00,delivered,web,7.50
+1039,350,2025-10-19 17:40:00,delivered,mobile app,7.50
+1040,246,2025-10-19 18:09:00,cancelled,web,0.00
+1041,309,2025-10-19 19:41:00,delivered,web,0.00
+1042,256,2025-10-20 15:19:00,delivered,mobile app,0.00
+1043,373,2025-10-20 14:16:00,delivered,web,7.50
+1044,349,2025-10-20 13:42:00,delivered,web,7.50
+1045,373,2025-10-20 12:54:00,delivered,mobile app,7.50
+1046,192,2025-10-21 07:59:00,delivered,mobile app,7.50
+1047,250,2025-10-21 15:19:00,delivered,marketplace,7.50
+1048,27,2025-10-22 08:38:00,delivered,web,7.50
+1049,395,2025-10-22 13:36:00,delivered,web,7.50
+1050,243,2025-10-22 18:42:00,delivered,mobile app,7.50
+1051,46,2025-10-23 08:43:00,delivered,mobile app,7.50
+1052,84,2025-10-23 14:56:00,delivered,marketplace,0.00
+1053,277,2025-10-23 10:07:00,delivered,mobile app,7.50
+1054,316,2025-10-24 18:07:00,delivered,mobile app,0.00
+1055,373,2025-10-24 15:40:00,delivered,marketplace,7.50
+1056,253,2025-10-25 21:44:00,delivered,mobile app,7.50
+1057,98,2025-10-25 10:53:00,delivered,web,7.50
+1058,107,2025-10-25 10:11:00,delivered,web,0.00
+1059,224,2025-10-25 08:27:00,delivered,web,7.50
+1060,320,2025-10-25 11:58:00,delivered,marketplace,0.00
+1061,10,2025-10-26 23:22:00,delivered,web,7.50
+1062,133,2025-10-26 11:35:00,delivered,mobile app,7.50
+1063,80,2025-10-27 09:07:00,delivered,web,7.50
+1064,84,2025-10-27 16:15:00,delivered,mobile app,7.50
+1065,226,2025-10-28 22:07:00,delivered,web,7.50
+1066,139,2025-10-28 17:51:00,delivered,web,0.00
+1067,158,2025-10-28 21:27:00,delivered,web,7.50
+1068,119,2025-10-29 09:23:00,delivered,web,0.00
+1069,138,2025-10-29 23:15:00,delivered,mobile app,7.50
+1070,127,2025-10-29 19:28:00,delivered,web,0.00
+1071,260,2025-10-29 18:19:00,delivered,mobile app,7.50
+1072,98,2025-10-30 19:03:00,delivered,web,0.00
+1073,78,2025-10-30 13:43:00,delivered,marketplace,0.00
+1074,272,2025-10-30 14:47:00,delivered,web,7.50
+1075,384,2025-10-30 07:29:00,delivered,web,7.50
+1076,302,2025-10-30 09:39:00,delivered,mobile app,7.50
+1077,131,2025-10-30 10:38:00,delivered,web,7.50
+1078,294,2025-10-30 20:15:00,delivered,web,7.50
+1079,373,2025-10-30 18:23:00,delivered,web,7.50
+1080,61,2025-10-31 16:42:00,delivered,web,7.50
+1081,1,2025-10-31 10:04:00,delivered,web,7.50
+1082,91,2025-10-31 19:34:00,delivered,web,0.00
+1083,209,2025-11-01 14:00:00,delivered,mobile app,7.50
+1084,223,2025-11-01 12:47:00,cancelled,mobile app,0.00
+1085,22,2025-11-01 11:37:00,delivered,mobile app,7.50
+1086,159,2025-11-01 19:41:00,delivered,marketplace,7.50
+1087,325,2025-11-01 22:57:00,delivered,mobile app,0.00
+1088,209,2025-11-02 10:57:00,cancelled,web,7.50
+1089,143,2025-11-02 14:06:00,cancelled,web,7.50
+1090,293,2025-11-02 20:06:00,delivered,web,7.50
+1091,262,2025-11-02 08:25:00,delivered,marketplace,0.00
+1092,265,2025-11-02 20:58:00,delivered,marketplace,7.50
+1093,238,2025-11-02 08:15:00,delivered,web,7.50
+1094,320,2025-11-03 14:43:00,delivered,mobile app,0.00
+1095,316,2025-11-03 09:53:00,delivered,mobile app,7.50
+1096,345,2025-11-03 12:57:00,cancelled,mobile app,0.00
+1097,309,2025-11-03 14:00:00,delivered,mobile app,0.00
+1098,58,2025-11-03 15:58:00,delivered,mobile app,0.00
+1099,27,2025-11-03 13:13:00,cancelled,web,7.50
+1100,38,2025-11-03 23:56:00,delivered,mobile app,0.00
+1101,253,2025-11-03 12:44:00,delivered,mobile app,7.50
+1102,115,2025-11-04 16:06:00,delivered,web,0.00
+1103,190,2025-11-04 12:24:00,delivered,mobile app,0.00
+1104,309,2025-11-04 18:14:00,delivered,web,0.00
+1105,250,2025-11-04 11:18:00,delivered,web,7.50
+1106,92,2025-11-04 14:16:00,delivered,web,0.00
+1107,132,2025-11-04 07:36:00,delivered,web,0.00
+1108,148,2025-11-05 20:18:00,delivered,web,7.50
+1109,2,2025-11-05 17:17:00,delivered,mobile app,0.00
+1110,253,2025-11-05 23:27:00,delivered,mobile app,7.50
+1111,112,2025-11-05 21:06:00,delivered,mobile app,7.50
+1112,9,2025-11-05 10:24:00,delivered,web,0.00
+1113,358,2025-11-05 17:50:00,delivered,marketplace,7.50
+1114,358,2025-11-05 21:07:00,delivered,web,0.00
+1115,275,2025-11-05 22:27:00,delivered,mobile app,0.00
+1116,9,2025-11-05 09:01:00,delivered,marketplace,7.50
+1117,1,2025-11-05 16:41:00,delivered,marketplace,7.50
+1118,86,2025-11-05 17:26:00,delivered,marketplace,7.50
+1119,203,2025-11-06 11:12:00,delivered,web,7.50
+1120,326,2025-11-06 21:19:00,delivered,web,7.50
+1121,142,2025-11-06 17:44:00,delivered,mobile app,0.00
+1122,349,2025-11-06 07:48:00,delivered,web,7.50
+1123,133,2025-11-06 16:38:00,delivered,web,0.00
+1124,27,2025-11-06 08:41:00,delivered,mobile app,7.50
+1125,119,2025-11-06 15:21:00,delivered,marketplace,0.00
+1126,27,2025-11-06 14:52:00,delivered,marketplace,0.00
+1127,127,2025-11-06 13:47:00,cancelled,mobile app,7.50
+1128,190,2025-11-07 20:32:00,delivered,web,0.00
+1129,132,2025-11-07 18:01:00,delivered,mobile app,7.50
+1130,184,2025-11-07 16:54:00,delivered,web,7.50
+1131,36,2025-11-07 19:24:00,delivered,mobile app,7.50
+1132,293,2025-11-07 17:10:00,delivered,web,7.50
+1133,294,2025-11-07 12:58:00,delivered,mobile app,7.50
+1134,364,2025-11-07 22:30:00,delivered,web,0.00
+1135,136,2025-11-08 12:44:00,delivered,mobile app,7.50
+1136,255,2025-11-08 09:58:00,delivered,marketplace,0.00
+1137,358,2025-11-08 08:46:00,delivered,web,7.50
+1138,328,2025-11-08 08:53:00,delivered,marketplace,7.50
+1139,36,2025-11-08 19:05:00,delivered,web,0.00
+1140,208,2025-11-08 17:20:00,delivered,mobile app,0.00
+1141,239,2025-11-08 15:21:00,delivered,web,0.00
+1142,138,2025-11-08 09:01:00,delivered,mobile app,0.00
+1143,313,2025-11-08 19:09:00,delivered,web,7.50
+1144,61,2025-11-08 18:31:00,delivered,web,7.50
+1145,84,2025-11-08 21:07:00,delivered,web,7.50
+1146,316,2025-11-08 07:45:00,delivered,marketplace,0.00
+1147,345,2025-11-08 23:46:00,delivered,web,7.50
+1148,149,2025-11-09 11:14:00,delivered,mobile app,7.50
+1149,52,2025-11-09 11:53:00,delivered,marketplace,7.50
+1150,196,2025-11-09 17:46:00,delivered,web,0.00
+1151,133,2025-11-09 09:47:00,delivered,web,7.50
+1152,301,2025-11-09 19:52:00,delivered,mobile app,7.50
+1153,253,2025-11-10 12:55:00,delivered,mobile app,7.50
+1154,102,2025-11-10 13:02:00,delivered,mobile app,7.50
+1155,143,2025-11-10 22:32:00,delivered,marketplace,7.50
+1156,323,2025-11-10 22:21:00,delivered,web,0.00
+1157,275,2025-11-11 15:05:00,cancelled,web,7.50
+1158,49,2025-11-11 22:27:00,delivered,web,0.00
+1159,281,2025-11-11 08:36:00,cancelled,web,7.50
+1160,65,2025-11-11 23:17:00,delivered,mobile app,7.50
+1161,196,2025-11-11 15:27:00,delivered,web,7.50
+1162,122,2025-11-11 07:04:00,delivered,web,7.50
+1163,294,2025-11-11 10:59:00,delivered,web,7.50
+1164,175,2025-11-12 15:59:00,delivered,marketplace,7.50
+1165,338,2025-11-12 16:39:00,delivered,web,0.00
+1166,281,2025-11-12 13:35:00,delivered,web,0.00
+1167,113,2025-11-13 18:25:00,delivered,mobile app,7.50
+1168,33,2025-11-13 10:38:00,delivered,web,7.50
+1169,77,2025-11-13 13:43:00,delivered,marketplace,0.00
+1170,10,2025-11-13 07:23:00,delivered,mobile app,7.50
+1171,152,2025-11-13 22:42:00,delivered,web,7.50
+1172,239,2025-11-13 08:31:00,delivered,marketplace,7.50
+1173,252,2025-11-13 10:07:00,cancelled,mobile app,7.50
+1174,318,2025-11-14 15:44:00,delivered,web,0.00
+1175,250,2025-11-14 22:19:00,delivered,mobile app,0.00
+1176,186,2025-11-14 20:25:00,delivered,mobile app,0.00
+1177,110,2025-11-14 22:42:00,delivered,mobile app,0.00
+1178,42,2025-11-15 09:29:00,delivered,mobile app,0.00
+1179,79,2025-11-15 23:20:00,delivered,web,0.00
+1180,233,2025-11-16 08:31:00,delivered,web,0.00
+1181,340,2025-11-16 12:31:00,delivered,marketplace,7.50
+1182,304,2025-11-16 09:44:00,delivered,marketplace,0.00
+1183,92,2025-11-16 18:49:00,delivered,marketplace,0.00
+1184,373,2025-11-16 09:09:00,delivered,marketplace,7.50
+1185,316,2025-11-16 09:59:00,delivered,mobile app,7.50
+1186,138,2025-11-16 18:44:00,delivered,web,0.00
+1187,85,2025-11-16 10:44:00,delivered,web,0.00
+1188,48,2025-11-17 21:10:00,delivered,marketplace,7.50
+1189,175,2025-11-17 07:26:00,delivered,mobile app,7.50
+1190,261,2025-11-17 09:40:00,delivered,marketplace,7.50
+1191,250,2025-11-18 10:32:00,delivered,mobile app,7.50
+1192,112,2025-11-18 20:29:00,delivered,mobile app,7.50
+1193,359,2025-11-18 08:36:00,delivered,mobile app,7.50
+1194,42,2025-11-18 19:34:00,delivered,web,0.00
+1195,190,2025-11-18 18:50:00,delivered,web,0.00
+1196,110,2025-11-18 13:49:00,delivered,web,7.50
+1197,206,2025-11-19 13:05:00,delivered,web,7.50
+1198,133,2025-11-19 23:28:00,delivered,marketplace,7.50
+1199,110,2025-11-19 14:48:00,delivered,mobile app,7.50
+1200,143,2025-11-19 21:55:00,delivered,marketplace,7.50
+1201,365,2025-11-19 21:43:00,delivered,marketplace,0.00
+1202,124,2025-11-19 15:57:00,delivered,web,7.50
+1203,395,2025-11-20 19:01:00,delivered,marketplace,7.50
+1204,278,2025-11-20 16:51:00,delivered,marketplace,0.00
+1205,254,2025-11-20 18:26:00,delivered,web,7.50
+1206,138,2025-11-20 18:47:00,delivered,marketplace,7.50
+1207,143,2025-11-20 13:33:00,delivered,web,7.50
+1208,89,2025-11-20 21:37:00,delivered,mobile app,7.50
+1209,9,2025-11-21 12:18:00,delivered,web,0.00
+1210,373,2025-11-21 19:36:00,cancelled,web,7.50
+1211,154,2025-11-21 19:20:00,delivered,mobile app,7.50
+1212,113,2025-11-21 23:56:00,delivered,web,0.00
+1213,133,2025-11-21 16:57:00,delivered,mobile app,7.50
+1214,315,2025-11-22 22:35:00,delivered,marketplace,7.50
+1215,278,2025-11-22 17:35:00,delivered,web,7.50
+1216,175,2025-11-22 23:31:00,delivered,mobile app,7.50
+1217,48,2025-11-22 19:19:00,delivered,web,7.50
+1218,274,2025-11-22 12:33:00,delivered,web,7.50
+1219,351,2025-11-22 18:19:00,delivered,web,0.00
+1220,115,2025-11-22 20:08:00,delivered,web,0.00
+1221,206,2025-11-23 13:12:00,delivered,marketplace,0.00
+1222,143,2025-11-23 09:17:00,delivered,mobile app,0.00
+1223,9,2025-11-23 11:22:00,delivered,web,7.50
+1224,275,2025-11-24 21:53:00,delivered,web,7.50
+1225,31,2025-11-24 13:51:00,delivered,web,7.50
+1226,164,2025-11-24 10:50:00,cancelled,marketplace,7.50
+1227,133,2025-11-24 09:33:00,delivered,web,7.50
+1228,97,2025-11-24 20:45:00,delivered,mobile app,7.50
+1229,194,2025-11-24 08:53:00,delivered,marketplace,7.50
+1230,148,2025-11-24 08:40:00,delivered,web,7.50
+1231,349,2025-11-24 19:24:00,delivered,marketplace,0.00
+1232,275,2025-11-25 21:11:00,delivered,web,0.00
+1233,75,2025-11-25 14:53:00,delivered,mobile app,0.00
+1234,359,2025-11-25 16:29:00,delivered,web,7.50
+1235,248,2025-11-26 20:19:00,delivered,web,7.50
+1236,158,2025-11-26 18:51:00,delivered,marketplace,7.50
+1237,338,2025-11-26 12:50:00,cancelled,web,7.50
+1238,97,2025-11-26 17:15:00,delivered,marketplace,7.50
+1239,175,2025-11-26 15:01:00,delivered,mobile app,7.50
+1240,143,2025-11-26 11:15:00,delivered,web,0.00
+1241,143,2025-11-26 09:05:00,delivered,web,0.00
+1242,110,2025-11-26 09:39:00,delivered,web,7.50
+1243,97,2025-11-27 23:40:00,delivered,marketplace,7.50
+1244,345,2025-11-27 18:57:00,cancelled,web,0.00
+1245,13,2025-11-27 11:03:00,delivered,mobile app,7.50
+1246,261,2025-11-27 20:01:00,delivered,mobile app,0.00
+1247,213,2025-11-27 13:02:00,delivered,marketplace,0.00
+1248,204,2025-11-27 18:05:00,delivered,mobile app,0.00
+1249,48,2025-11-27 16:28:00,delivered,web,7.50
+1250,89,2025-11-27 19:38:00,delivered,marketplace,7.50
+1251,218,2025-11-28 20:24:00,delivered,mobile app,7.50
+1252,16,2025-11-28 18:52:00,delivered,marketplace,7.50
+1253,232,2025-11-28 11:01:00,delivered,web,7.50
+1254,175,2025-11-28 12:53:00,delivered,web,7.50
+1255,395,2025-11-28 23:47:00,delivered,mobile app,7.50
+1256,315,2025-11-29 16:15:00,delivered,mobile app,7.50
+1257,92,2025-11-29 07:31:00,delivered,mobile app,7.50
+1258,140,2025-11-29 23:39:00,delivered,web,7.50
+1259,25,2025-11-29 12:08:00,delivered,web,0.00
+1260,6,2025-11-30 09:26:00,delivered,web,0.00
+1261,130,2025-11-30 22:25:00,delivered,marketplace,7.50
+1262,102,2025-11-30 21:15:00,delivered,web,7.50
+1263,68,2025-11-30 19:40:00,delivered,web,0.00
+1264,309,2025-11-30 09:55:00,delivered,marketplace,0.00
+1265,332,2025-11-30 19:42:00,delivered,web,7.50
+1266,88,2025-11-30 09:17:00,delivered,mobile app,0.00
+1267,229,2025-12-01 07:19:00,delivered,web,0.00
+1268,122,2025-12-01 23:29:00,delivered,web,7.50
+1269,175,2025-12-01 11:29:00,delivered,marketplace,7.50
+1270,239,2025-12-01 14:15:00,delivered,mobile app,7.50
+1271,122,2025-12-01 07:53:00,delivered,web,7.50
+1272,133,2025-12-02 19:15:00,delivered,marketplace,7.50
+1273,38,2025-12-02 17:14:00,delivered,web,7.50
+1274,122,2025-12-03 19:49:00,delivered,mobile app,0.00
+1275,162,2025-12-03 21:00:00,delivered,web,0.00
+1276,275,2025-12-03 20:53:00,delivered,web,0.00
+1277,253,2025-12-03 23:19:00,delivered,mobile app,0.00
+1278,139,2025-12-03 19:22:00,delivered,web,7.50
+1279,219,2025-12-03 16:48:00,delivered,marketplace,7.50
+1280,316,2025-12-04 18:54:00,delivered,marketplace,7.50
+1281,142,2025-12-04 08:27:00,delivered,web,7.50
+1282,316,2025-12-04 13:59:00,delivered,mobile app,0.00
+1283,44,2025-12-05 16:42:00,cancelled,mobile app,0.00
+1284,107,2025-12-05 11:30:00,delivered,marketplace,7.50
+1285,241,2025-12-06 12:24:00,cancelled,web,7.50
+1286,148,2025-12-06 21:12:00,delivered,mobile app,0.00
+1287,302,2025-12-06 19:30:00,delivered,mobile app,7.50
+1288,373,2025-12-06 21:40:00,delivered,marketplace,7.50
+1289,198,2025-12-06 19:52:00,delivered,mobile app,7.50
+1290,146,2025-12-06 10:44:00,delivered,mobile app,7.50
+1291,167,2025-12-06 15:00:00,delivered,web,0.00
+1292,316,2025-12-07 10:11:00,delivered,mobile app,7.50
+1293,127,2025-12-08 20:48:00,delivered,web,0.00
+1294,149,2025-12-08 07:38:00,delivered,web,7.50
+1295,202,2025-12-08 08:10:00,delivered,mobile app,0.00
+1296,9,2025-12-08 11:12:00,delivered,web,7.50
+1297,315,2025-12-08 13:38:00,delivered,marketplace,0.00
+1298,149,2025-12-08 18:25:00,cancelled,web,0.00
+1299,85,2025-12-09 07:50:00,delivered,web,7.50
+1300,78,2025-12-09 15:40:00,delivered,mobile app,0.00
+1301,261,2025-12-09 23:33:00,delivered,web,0.00
+1302,66,2025-12-09 07:30:00,delivered,web,7.50
+1303,27,2025-12-10 12:31:00,delivered,web,0.00
+1304,307,2025-12-10 11:08:00,delivered,web,0.00
+1305,260,2025-12-10 15:12:00,cancelled,web,0.00
+1306,9,2025-12-10 10:55:00,delivered,web,7.50
+1307,256,2025-12-10 07:15:00,delivered,web,7.50
+1308,113,2025-12-10 21:00:00,delivered,mobile app,7.50
+1309,224,2025-12-11 20:53:00,delivered,mobile app,0.00
+1310,279,2025-12-12 13:07:00,delivered,web,7.50
+1311,129,2025-12-12 13:29:00,delivered,mobile app,0.00
+1312,143,2025-12-14 17:47:00,delivered,web,7.50
+1313,128,2025-12-15 20:53:00,delivered,web,7.50
+1314,135,2025-12-15 23:00:00,delivered,mobile app,7.50
+1315,57,2025-12-16 14:23:00,cancelled,web,0.00
+1316,160,2025-12-16 21:31:00,delivered,marketplace,0.00
+1317,277,2025-12-16 17:29:00,delivered,web,0.00
+1318,253,2025-12-16 12:11:00,delivered,web,0.00
+1319,167,2025-12-16 09:08:00,delivered,mobile app,0.00
+1320,45,2025-12-17 17:44:00,delivered,web,7.50
+1321,385,2025-12-17 23:25:00,delivered,web,7.50
+1322,394,2025-12-17 16:50:00,delivered,web,0.00
+1323,122,2025-12-17 21:53:00,delivered,mobile app,0.00
+1324,250,2025-12-17 08:29:00,delivered,mobile app,7.50
+1325,176,2025-12-17 16:52:00,delivered,web,7.50
+1326,41,2025-12-17 21:29:00,cancelled,web,7.50
+1327,67,2025-12-18 13:45:00,delivered,web,7.50
+1328,212,2025-12-18 08:46:00,delivered,web,7.50
+1329,164,2025-12-18 15:38:00,delivered,web,0.00
+1330,110,2025-12-18 13:26:00,cancelled,web,0.00
+1331,259,2025-12-18 07:53:00,delivered,web,0.00
+1332,119,2025-12-19 18:15:00,delivered,marketplace,0.00
+1333,146,2025-12-19 17:27:00,delivered,mobile app,7.50
+1334,27,2025-12-19 20:02:00,delivered,web,7.50
+1335,265,2025-12-20 11:03:00,delivered,web,7.50
+1336,373,2025-12-20 21:01:00,delivered,web,0.00
+1337,239,2025-12-20 21:27:00,delivered,marketplace,0.00
+1338,2,2025-12-21 17:14:00,delivered,web,0.00
+1339,192,2025-12-21 21:28:00,delivered,web,0.00
+1340,84,2025-12-22 12:44:00,delivered,marketplace,0.00
+1341,358,2025-12-22 15:26:00,delivered,web,0.00
+1342,373,2025-12-22 21:09:00,delivered,web,0.00
+1343,177,2025-12-22 21:49:00,delivered,marketplace,7.50
+1344,73,2025-12-22 23:03:00,delivered,web,0.00
+1345,29,2025-12-22 23:27:00,delivered,web,7.50
+1346,250,2025-12-23 11:29:00,delivered,web,7.50
+1347,98,2025-12-23 18:43:00,delivered,web,7.50
+1348,113,2025-12-23 07:33:00,delivered,marketplace,7.50
+1349,358,2025-12-23 18:10:00,delivered,web,7.50
+1350,153,2025-12-23 18:46:00,delivered,web,0.00
+1351,46,2025-12-24 18:01:00,delivered,web,0.00
+1352,262,2025-12-24 12:02:00,delivered,marketplace,7.50
+1353,250,2025-12-24 17:40:00,delivered,mobile app,7.50
+1354,78,2025-12-25 11:24:00,delivered,mobile app,7.50
+1355,358,2025-12-25 13:15:00,delivered,mobile app,7.50
+1356,259,2025-12-25 19:49:00,delivered,marketplace,7.50
+1357,21,2025-12-26 18:33:00,delivered,mobile app,0.00
+1358,16,2025-12-27 18:28:00,delivered,web,0.00
+1359,49,2025-12-27 08:58:00,delivered,web,7.50
+1360,78,2025-12-27 14:22:00,delivered,web,0.00
+1361,66,2025-12-28 20:16:00,delivered,mobile app,0.00
+1362,27,2025-12-28 16:30:00,cancelled,web,7.50
+1363,373,2025-12-29 10:30:00,delivered,marketplace,7.50
+1364,65,2025-12-29 12:27:00,delivered,marketplace,7.50
+1365,197,2025-12-29 22:21:00,delivered,web,7.50
+1366,226,2025-12-29 13:26:00,cancelled,marketplace,0.00
+1367,139,2025-12-30 14:33:00,delivered,web,0.00
+1368,98,2025-12-30 08:51:00,delivered,mobile app,7.50
+1369,10,2025-12-30 11:28:00,delivered,web,7.50
+1370,361,2025-12-31 09:34:00,delivered,mobile app,7.50
+1371,46,2025-12-31 09:13:00,delivered,web,7.50
+1372,190,2025-12-31 23:25:00,delivered,web,7.50
+1373,210,2025-12-31 23:11:00,delivered,web,7.50
+1374,365,2025-12-31 15:24:00,delivered,mobile app,0.00
+1375,31,2026-01-01 14:53:00,delivered,mobile app,7.50
+1376,196,2026-01-01 16:08:00,delivered,marketplace,7.50
+1377,285,2026-01-02 11:00:00,delivered,marketplace,7.50
+1378,254,2026-01-02 14:52:00,delivered,mobile app,7.50
+1379,133,2026-01-02 20:11:00,delivered,mobile app,0.00
+1380,255,2026-01-03 11:10:00,delivered,mobile app,0.00
+1381,358,2026-01-03 21:41:00,delivered,web,7.50
+1382,149,2026-01-03 16:25:00,delivered,web,7.50
+1383,156,2026-01-03 14:13:00,delivered,web,7.50
+1384,9,2026-01-03 20:01:00,delivered,mobile app,0.00
+1385,9,2026-01-03 10:15:00,delivered,mobile app,7.50
+1386,245,2026-01-04 17:57:00,delivered,mobile app,7.50
+1387,119,2026-01-04 13:20:00,delivered,web,0.00
+1388,275,2026-01-04 16:22:00,cancelled,web,7.50
+1389,129,2026-01-04 14:44:00,delivered,web,0.00
+1390,214,2026-01-04 18:10:00,delivered,web,0.00
+1391,84,2026-01-04 16:53:00,delivered,mobile app,0.00
+1392,9,2026-01-04 11:19:00,cancelled,web,0.00
+1393,6,2026-01-05 12:37:00,delivered,mobile app,7.50
+1394,316,2026-01-05 09:52:00,delivered,web,0.00
+1395,36,2026-01-05 14:57:00,delivered,web,7.50
+1396,122,2026-01-05 14:16:00,delivered,mobile app,7.50
+1397,358,2026-01-06 20:34:00,delivered,web,7.50
+1398,239,2026-01-06 13:32:00,delivered,web,7.50
+1399,239,2026-01-06 23:45:00,delivered,web,7.50
+1400,29,2026-01-07 13:12:00,delivered,marketplace,0.00
+1401,278,2026-01-07 09:58:00,delivered,web,0.00
+1402,281,2026-01-08 12:01:00,delivered,marketplace,7.50
+1403,132,2026-01-08 22:29:00,delivered,mobile app,7.50
+1404,84,2026-01-08 19:01:00,delivered,mobile app,0.00
+1405,84,2026-01-08 20:25:00,delivered,web,7.50
+1406,238,2026-01-08 11:49:00,delivered,mobile app,7.50
+1407,223,2026-01-10 09:17:00,delivered,mobile app,7.50
+1408,198,2026-01-10 22:18:00,delivered,mobile app,7.50
+1409,339,2026-01-10 17:58:00,delivered,mobile app,0.00
+1410,385,2026-01-11 16:33:00,delivered,mobile app,7.50
+1411,350,2026-01-11 13:09:00,cancelled,mobile app,7.50
+1412,122,2026-01-12 20:57:00,delivered,mobile app,7.50
+1413,69,2026-01-12 21:30:00,delivered,web,7.50
+1414,32,2026-01-12 21:11:00,delivered,mobile app,0.00
+1415,238,2026-01-12 19:47:00,delivered,mobile app,7.50
+1416,141,2026-01-13 14:24:00,delivered,web,0.00
+1417,143,2026-01-13 20:01:00,delivered,marketplace,0.00
+1418,282,2026-01-13 21:47:00,delivered,web,0.00
+1419,9,2026-01-13 09:26:00,delivered,marketplace,0.00
+1420,297,2026-01-13 07:15:00,delivered,mobile app,7.50
+1421,176,2026-01-13 17:45:00,delivered,web,0.00
+1422,394,2026-01-13 22:53:00,delivered,marketplace,0.00
+1423,89,2026-01-13 10:52:00,delivered,web,7.50
+1424,38,2026-01-14 08:03:00,delivered,web,0.00
+1425,309,2026-01-14 16:35:00,delivered,mobile app,0.00
+1426,277,2026-01-15 19:42:00,delivered,marketplace,7.50
+1427,246,2026-01-15 22:06:00,delivered,web,0.00
+1428,373,2026-01-16 07:31:00,delivered,web,0.00
+1429,177,2026-01-16 23:58:00,delivered,mobile app,7.50
+1430,211,2026-01-16 22:29:00,delivered,web,0.00
+1431,207,2026-01-16 12:48:00,delivered,mobile app,0.00
+1432,250,2026-01-17 18:29:00,delivered,web,0.00
+1433,9,2026-01-17 08:51:00,delivered,mobile app,7.50
+1434,373,2026-01-17 14:10:00,delivered,mobile app,0.00
+1435,119,2026-01-17 21:55:00,delivered,mobile app,0.00
+1436,133,2026-01-17 15:05:00,delivered,mobile app,7.50
+1437,297,2026-01-17 08:11:00,delivered,web,0.00
+1438,6,2026-01-18 08:29:00,delivered,marketplace,0.00
+1439,48,2026-01-18 13:30:00,delivered,mobile app,0.00
+1440,268,2026-01-18 12:49:00,cancelled,mobile app,0.00
+1441,254,2026-01-18 12:21:00,delivered,web,7.50
+1442,84,2026-01-19 08:13:00,delivered,web,7.50
+1443,357,2026-01-19 23:13:00,delivered,web,7.50
+1444,315,2026-01-19 18:48:00,cancelled,mobile app,7.50
+1445,239,2026-01-19 16:23:00,delivered,web,7.50
+1446,161,2026-01-19 12:27:00,delivered,web,7.50
+1447,52,2026-01-19 13:40:00,delivered,web,7.50
+1448,253,2026-01-19 09:44:00,delivered,web,7.50
+1449,315,2026-01-19 09:43:00,delivered,web,7.50
+1450,245,2026-01-19 08:25:00,delivered,web,7.50
+1451,195,2026-01-20 14:09:00,delivered,web,0.00
+1452,299,2026-01-20 14:58:00,delivered,web,7.50
+1453,117,2026-01-20 18:27:00,delivered,mobile app,7.50
+1454,339,2026-01-20 07:42:00,delivered,mobile app,7.50
+1455,142,2026-01-20 21:13:00,delivered,marketplace,7.50
+1456,230,2026-01-20 09:27:00,delivered,web,0.00
+1457,278,2026-01-20 07:47:00,delivered,marketplace,0.00
+1458,239,2026-01-20 15:05:00,delivered,web,7.50
+1459,373,2026-01-21 18:40:00,cancelled,web,7.50
+1460,148,2026-01-22 16:16:00,delivered,mobile app,7.50
+1461,132,2026-01-22 09:35:00,delivered,mobile app,0.00
+1462,127,2026-01-22 11:15:00,delivered,marketplace,0.00
+1463,192,2026-01-22 17:11:00,cancelled,web,0.00
+1464,27,2026-01-22 23:34:00,delivered,web,7.50
+1465,27,2026-01-22 22:25:00,delivered,web,7.50
+1466,79,2026-01-22 10:51:00,delivered,marketplace,7.50
+1467,143,2026-01-22 23:45:00,delivered,web,0.00
+1468,276,2026-01-23 19:00:00,delivered,web,0.00
+1469,340,2026-01-23 13:50:00,delivered,web,0.00
+1470,363,2026-01-23 18:02:00,delivered,web,7.50
+1471,246,2026-01-23 11:38:00,delivered,mobile app,7.50
+1472,58,2026-01-24 13:17:00,delivered,web,7.50
+1473,24,2026-01-24 13:30:00,delivered,web,0.00
+1474,363,2026-01-24 19:37:00,cancelled,web,0.00
+1475,206,2026-01-24 08:53:00,delivered,mobile app,0.00
+1476,221,2026-01-25 23:49:00,delivered,mobile app,7.50
+1477,132,2026-01-25 20:35:00,delivered,mobile app,0.00
+1478,132,2026-01-25 09:04:00,delivered,web,7.50
+1479,373,2026-01-25 07:16:00,delivered,mobile app,7.50
+1480,40,2026-01-25 08:51:00,delivered,marketplace,7.50
+1481,254,2026-01-26 17:53:00,delivered,mobile app,0.00
+1482,206,2026-01-26 18:36:00,delivered,mobile app,7.50
+1483,118,2026-01-26 18:29:00,delivered,marketplace,7.50
+1484,156,2026-01-26 19:38:00,delivered,mobile app,7.50
+1485,190,2026-01-26 19:07:00,delivered,web,0.00
+1486,141,2026-01-26 11:49:00,delivered,web,7.50
+1487,226,2026-01-26 20:30:00,delivered,web,7.50
+1488,321,2026-01-26 22:08:00,delivered,mobile app,7.50
+1489,290,2026-01-26 08:00:00,delivered,mobile app,7.50
+1490,338,2026-01-26 17:49:00,delivered,mobile app,0.00
+1491,275,2026-01-26 07:38:00,delivered,web,0.00
+1492,261,2026-01-26 13:43:00,delivered,web,0.00
+1493,382,2026-01-27 19:09:00,delivered,web,7.50
+1494,254,2026-01-27 18:32:00,delivered,marketplace,7.50
+1495,373,2026-01-27 11:12:00,delivered,marketplace,0.00
+1496,135,2026-01-27 23:11:00,delivered,web,7.50
+1497,193,2026-01-28 22:19:00,delivered,mobile app,7.50
+1498,309,2026-01-28 11:25:00,delivered,mobile app,7.50
+1499,108,2026-01-28 07:40:00,delivered,web,7.50
+1500,121,2026-01-28 21:19:00,delivered,web,7.50
+1501,133,2026-01-28 14:52:00,delivered,web,0.00
+1502,230,2026-01-29 18:47:00,delivered,mobile app,7.50
+1503,214,2026-01-29 11:31:00,delivered,web,7.50
+1504,21,2026-01-29 13:13:00,delivered,web,7.50
+1505,48,2026-01-29 16:46:00,cancelled,mobile app,0.00
+1506,143,2026-01-29 07:43:00,cancelled,web,0.00
+1507,48,2026-01-29 13:54:00,delivered,web,0.00
+1508,250,2026-01-30 08:57:00,delivered,mobile app,7.50
+1509,98,2026-01-30 15:13:00,cancelled,mobile app,7.50
+1510,40,2026-01-30 15:11:00,delivered,marketplace,0.00
+1511,373,2026-01-31 10:05:00,delivered,mobile app,0.00
+1512,295,2026-01-31 10:13:00,delivered,web,0.00
+1513,399,2026-01-31 09:37:00,delivered,mobile app,7.50
+1514,175,2026-02-01 19:07:00,delivered,web,0.00
+1515,121,2026-02-01 12:47:00,delivered,marketplace,7.50
+1516,190,2026-02-01 19:06:00,delivered,web,0.00
+1517,250,2026-02-01 07:24:00,delivered,marketplace,7.50
+1518,142,2026-02-02 08:51:00,delivered,web,7.50
+1519,211,2026-02-02 21:10:00,delivered,marketplace,7.50
+1520,121,2026-02-02 10:53:00,cancelled,mobile app,7.50
+1521,318,2026-02-02 20:32:00,delivered,mobile app,0.00
+1522,395,2026-02-02 22:55:00,delivered,marketplace,0.00
+1523,175,2026-02-02 22:42:00,delivered,mobile app,7.50
+1524,389,2026-02-03 09:22:00,delivered,mobile app,7.50
+1525,175,2026-02-03 07:35:00,delivered,mobile app,0.00
+1526,344,2026-02-03 08:49:00,cancelled,mobile app,7.50
+1527,220,2026-02-03 12:46:00,delivered,web,7.50
+1528,139,2026-02-03 12:51:00,cancelled,web,0.00
+1529,133,2026-02-03 14:55:00,delivered,mobile app,7.50
+1530,108,2026-02-03 19:55:00,delivered,web,7.50
+1531,108,2026-02-03 17:38:00,delivered,web,0.00
+1532,107,2026-02-04 21:30:00,delivered,web,7.50
+1533,373,2026-02-04 23:37:00,delivered,web,0.00
+1534,230,2026-02-04 14:56:00,delivered,marketplace,7.50
+1535,129,2026-02-04 23:49:00,cancelled,mobile app,0.00
+1536,133,2026-02-04 07:52:00,delivered,web,7.50
+1537,193,2026-02-04 15:32:00,cancelled,mobile app,0.00
+1538,369,2026-02-05 17:42:00,delivered,mobile app,7.50
+1539,373,2026-02-05 20:31:00,delivered,web,0.00
+1540,84,2026-02-05 12:40:00,delivered,mobile app,7.50
+1541,309,2026-02-05 10:47:00,delivered,web,0.00
+1542,2,2026-02-05 14:01:00,delivered,mobile app,0.00
+1543,84,2026-02-05 12:01:00,delivered,marketplace,0.00
+1544,11,2026-02-05 19:59:00,delivered,mobile app,0.00
+1545,386,2026-02-06 18:19:00,delivered,mobile app,0.00
+1546,84,2026-02-06 23:47:00,delivered,marketplace,7.50
+1547,196,2026-02-06 22:09:00,delivered,web,0.00
+1548,145,2026-02-06 23:50:00,delivered,mobile app,0.00
+1549,145,2026-02-07 17:54:00,delivered,mobile app,0.00
+1550,115,2026-02-07 10:56:00,delivered,web,7.50
+1551,363,2026-02-07 07:28:00,cancelled,web,0.00
+1552,183,2026-02-08 11:42:00,delivered,web,7.50
+1553,218,2026-02-08 12:23:00,delivered,mobile app,7.50
+1554,97,2026-02-08 22:39:00,delivered,mobile app,0.00
+1555,333,2026-02-09 10:27:00,delivered,web,7.50
+1556,145,2026-02-09 15:39:00,delivered,web,7.50
+1557,170,2026-02-09 18:12:00,delivered,marketplace,0.00
+1558,130,2026-02-09 18:59:00,delivered,web,7.50
+1559,388,2026-02-09 22:44:00,cancelled,mobile app,0.00
+1560,119,2026-02-09 09:01:00,delivered,mobile app,7.50
+1561,208,2026-02-09 12:05:00,delivered,mobile app,7.50
+1562,9,2026-02-10 09:02:00,delivered,mobile app,0.00
+1563,282,2026-02-10 13:36:00,delivered,mobile app,7.50
+1564,152,2026-02-10 12:41:00,cancelled,web,0.00
+1565,146,2026-02-10 14:47:00,delivered,marketplace,0.00
+1566,250,2026-02-11 13:49:00,delivered,web,7.50
+1567,38,2026-02-11 22:28:00,delivered,web,7.50
+1568,129,2026-02-11 09:51:00,delivered,mobile app,7.50
+1569,315,2026-02-11 07:54:00,delivered,mobile app,7.50
+1570,197,2026-02-11 11:36:00,delivered,web,7.50
+1571,175,2026-02-11 15:03:00,cancelled,mobile app,7.50
+1572,384,2026-02-11 22:32:00,delivered,marketplace,0.00
+1573,160,2026-02-12 19:35:00,delivered,web,7.50
+1574,250,2026-02-12 15:40:00,delivered,mobile app,7.50
+1575,102,2026-02-12 20:22:00,delivered,web,7.50
+1576,97,2026-02-12 10:55:00,delivered,web,7.50
+1577,250,2026-02-13 17:26:00,delivered,web,7.50
+1578,395,2026-02-13 12:53:00,delivered,mobile app,0.00
+1579,31,2026-02-14 22:02:00,delivered,web,0.00
+1580,269,2026-02-14 18:39:00,delivered,web,7.50
+1581,170,2026-02-14 18:07:00,delivered,web,7.50
+1582,224,2026-02-14 16:21:00,delivered,web,7.50
+1583,49,2026-02-14 16:15:00,delivered,web,0.00
+1584,359,2026-02-15 18:21:00,delivered,web,7.50
+1585,358,2026-02-15 14:25:00,delivered,web,7.50
+1586,336,2026-02-15 20:35:00,delivered,web,7.50
+1587,190,2026-02-15 19:29:00,delivered,mobile app,0.00
+1588,358,2026-02-15 16:12:00,delivered,web,7.50
+1589,57,2026-02-15 08:19:00,delivered,mobile app,0.00
+1590,275,2026-02-15 18:44:00,delivered,web,0.00
+1591,45,2026-02-15 12:21:00,delivered,marketplace,0.00
+1592,239,2026-02-15 22:05:00,delivered,marketplace,0.00
+1593,307,2026-02-15 14:01:00,delivered,web,0.00
+1594,234,2026-02-16 13:15:00,delivered,web,0.00
+1595,276,2026-02-16 16:59:00,cancelled,web,7.50
+1596,162,2026-02-16 22:54:00,cancelled,web,7.50
+1597,197,2026-02-16 17:27:00,delivered,marketplace,0.00
+1598,393,2026-02-16 19:50:00,delivered,marketplace,7.50
+1599,2,2026-02-17 09:37:00,delivered,mobile app,7.50
+1600,322,2026-02-17 22:50:00,delivered,web,0.00
+1601,121,2026-02-17 07:31:00,delivered,mobile app,0.00
+1602,252,2026-02-18 16:46:00,delivered,mobile app,7.50
+1603,350,2026-02-18 23:26:00,delivered,web,0.00
+1604,344,2026-02-18 17:41:00,delivered,web,7.50
+1605,58,2026-02-18 08:53:00,delivered,web,0.00
+1606,84,2026-02-18 14:43:00,delivered,mobile app,7.50
+1607,50,2026-02-18 22:23:00,delivered,web,7.50
+1608,378,2026-02-19 15:30:00,delivered,web,7.50
+1609,86,2026-02-19 21:41:00,delivered,web,0.00
+1610,213,2026-02-19 21:19:00,delivered,marketplace,7.50
+1611,239,2026-02-20 23:02:00,delivered,web,7.50
+1612,325,2026-02-20 21:00:00,delivered,mobile app,0.00
+1613,113,2026-02-20 10:03:00,delivered,web,7.50
+1614,133,2026-02-20 11:07:00,delivered,web,0.00
+1615,122,2026-02-20 23:56:00,delivered,web,7.50
+1616,250,2026-02-20 20:18:00,delivered,marketplace,7.50
+1617,395,2026-02-21 07:58:00,delivered,web,0.00
+1618,98,2026-02-21 16:00:00,delivered,marketplace,0.00
+1619,20,2026-02-22 08:26:00,delivered,mobile app,0.00
+1620,245,2026-02-22 22:21:00,delivered,web,7.50
+1621,378,2026-02-22 17:17:00,delivered,web,0.00
+1622,373,2026-02-23 09:21:00,delivered,mobile app,7.50
+1623,36,2026-02-23 16:10:00,delivered,marketplace,0.00
+1624,186,2026-02-23 18:44:00,delivered,marketplace,7.50
+1625,119,2026-02-24 08:09:00,delivered,marketplace,0.00
+1626,51,2026-02-24 12:51:00,delivered,web,7.50
+1627,121,2026-02-24 15:44:00,delivered,web,0.00
+1628,358,2026-02-24 14:18:00,delivered,web,0.00
+1629,399,2026-02-24 12:00:00,cancelled,web,0.00
+1630,250,2026-02-25 22:40:00,delivered,marketplace,0.00
+1631,315,2026-02-25 08:01:00,delivered,web,7.50
+1632,175,2026-02-25 11:18:00,delivered,mobile app,7.50
+1633,318,2026-02-25 13:37:00,delivered,marketplace,7.50
+1634,268,2026-02-25 14:35:00,delivered,mobile app,7.50
+1635,254,2026-02-26 12:49:00,delivered,mobile app,0.00
+1636,250,2026-02-26 14:22:00,delivered,web,7.50
+1637,122,2026-02-26 16:45:00,delivered,web,7.50
+1638,4,2026-02-26 16:36:00,delivered,mobile app,0.00
+1639,6,2026-02-26 17:58:00,delivered,web,7.50
+1640,323,2026-02-26 08:47:00,delivered,web,7.50
+1641,274,2026-02-27 10:01:00,delivered,mobile app,7.50
+1642,297,2026-02-27 07:54:00,delivered,web,7.50
+1643,48,2026-02-27 22:53:00,delivered,mobile app,7.50
+1644,358,2026-02-27 23:52:00,delivered,mobile app,0.00
+1645,122,2026-02-28 20:15:00,delivered,mobile app,0.00
+1646,224,2026-02-28 15:43:00,delivered,web,7.50
+1647,48,2026-02-28 15:27:00,delivered,mobile app,7.50
+1648,236,2026-02-28 22:55:00,delivered,web,7.50
+1649,19,2026-02-28 07:18:00,delivered,web,7.50
+1650,293,2026-02-28 16:08:00,delivered,web,0.00
+1651,316,2026-02-28 22:45:00,delivered,marketplace,7.50
+1652,171,2026-02-28 09:08:00,delivered,mobile app,7.50
+1653,16,2026-02-28 23:30:00,delivered,web,7.50
+1654,29,2026-03-01 21:53:00,delivered,web,0.00
+1655,38,2026-03-01 22:51:00,delivered,web,7.50
+1656,140,2026-03-01 11:02:00,delivered,web,7.50
+1657,122,2026-03-01 07:26:00,delivered,web,7.50
+1658,27,2026-03-01 18:12:00,delivered,mobile app,7.50
+1659,297,2026-03-01 17:17:00,delivered,mobile app,7.50
+1660,269,2026-03-01 23:55:00,delivered,marketplace,7.50
+1661,5,2026-03-01 15:01:00,delivered,mobile app,7.50
+1662,262,2026-03-02 18:42:00,delivered,mobile app,0.00
+1663,384,2026-03-02 08:44:00,delivered,mobile app,0.00
+1664,7,2026-03-03 14:10:00,delivered,mobile app,7.50
+1665,239,2026-03-03 22:42:00,delivered,mobile app,0.00
+1666,336,2026-03-03 12:18:00,delivered,web,0.00
+1667,369,2026-03-03 19:52:00,delivered,mobile app,7.50
+1668,92,2026-03-04 14:57:00,delivered,web,0.00
+1669,49,2026-03-04 09:56:00,delivered,web,7.50
+1670,368,2026-03-04 07:40:00,delivered,web,7.50
+1671,133,2026-03-04 11:11:00,delivered,mobile app,7.50
+1672,92,2026-03-05 18:52:00,delivered,web,7.50
+1673,121,2026-03-05 16:17:00,delivered,web,7.50
+1674,20,2026-03-05 10:17:00,delivered,mobile app,0.00
+1675,188,2026-03-05 17:01:00,delivered,mobile app,7.50
+1676,316,2026-03-06 18:16:00,delivered,marketplace,0.00
+1677,195,2026-03-06 23:59:00,delivered,web,7.50
+1678,176,2026-03-06 14:50:00,delivered,marketplace,7.50
+1679,49,2026-03-06 07:56:00,delivered,web,0.00
+1680,19,2026-03-06 20:03:00,delivered,marketplace,0.00
+1681,84,2026-03-07 18:03:00,delivered,web,0.00
+1682,218,2026-03-07 11:43:00,delivered,web,0.00
+1683,132,2026-03-07 21:46:00,delivered,web,7.50
+1684,345,2026-03-08 11:28:00,delivered,mobile app,7.50
+1685,385,2026-03-08 19:55:00,delivered,web,7.50
+1686,108,2026-03-08 08:17:00,delivered,web,0.00
+1687,234,2026-03-09 08:30:00,delivered,web,0.00
+1688,69,2026-03-09 13:20:00,delivered,web,7.50
+1689,222,2026-03-09 09:52:00,cancelled,web,0.00
+1690,97,2026-03-09 15:44:00,delivered,marketplace,0.00
+1691,156,2026-03-09 07:42:00,delivered,marketplace,7.50
+1692,47,2026-03-09 22:12:00,delivered,web,0.00
+1693,156,2026-03-09 18:38:00,delivered,marketplace,7.50
+1694,210,2026-03-09 22:05:00,delivered,marketplace,7.50
+1695,398,2026-03-09 17:36:00,delivered,web,7.50
+1696,161,2026-03-09 18:07:00,delivered,web,7.50
+1697,358,2026-03-10 16:04:00,delivered,web,0.00
+1698,219,2026-03-10 10:19:00,delivered,web,0.00
+1699,105,2026-03-10 17:58:00,delivered,marketplace,7.50
+1700,373,2026-03-10 13:54:00,delivered,web,7.50
+1701,388,2026-03-10 21:35:00,delivered,mobile app,0.00
+1702,393,2026-03-10 16:05:00,delivered,mobile app,7.50
+1703,103,2026-03-10 23:09:00,delivered,web,7.50
+1704,172,2026-03-11 13:24:00,delivered,mobile app,0.00
+1705,309,2026-03-11 10:09:00,delivered,marketplace,0.00
+1706,139,2026-03-11 07:00:00,delivered,mobile app,0.00
+1707,250,2026-03-12 11:37:00,delivered,web,0.00
+1708,110,2026-03-12 14:15:00,delivered,web,7.50
+1709,358,2026-03-12 16:12:00,delivered,web,7.50
+1710,315,2026-03-12 07:47:00,delivered,marketplace,0.00
+1711,164,2026-03-13 20:13:00,delivered,mobile app,7.50
+1712,332,2026-03-13 23:57:00,delivered,marketplace,7.50
+1713,389,2026-03-13 07:18:00,delivered,marketplace,7.50
+1714,376,2026-03-14 19:24:00,delivered,web,7.50
+1715,143,2026-03-14 18:52:00,delivered,web,0.00
+1716,178,2026-03-14 17:54:00,delivered,mobile app,0.00
+1717,219,2026-03-14 23:31:00,delivered,mobile app,7.50
+1718,64,2026-03-14 21:50:00,delivered,mobile app,7.50
+1719,145,2026-03-14 20:12:00,delivered,web,0.00
+1720,143,2026-03-15 15:32:00,delivered,web,0.00
+1721,130,2026-03-15 15:12:00,delivered,web,7.50
+1722,379,2026-03-15 13:41:00,delivered,mobile app,7.50
+1723,146,2026-03-15 14:42:00,cancelled,mobile app,0.00
+1724,127,2026-03-15 19:57:00,delivered,web,0.00
+1725,274,2026-03-15 12:37:00,delivered,mobile app,7.50
+1726,333,2026-03-15 08:05:00,delivered,web,0.00
+1727,75,2026-03-15 21:10:00,delivered,web,7.50
+1728,73,2026-03-16 08:06:00,delivered,web,7.50
+1729,289,2026-03-16 19:08:00,delivered,mobile app,7.50
+1730,345,2026-03-16 23:53:00,delivered,mobile app,0.00
+1731,228,2026-03-16 21:01:00,delivered,web,7.50
+1732,33,2026-03-16 12:15:00,delivered,mobile app,0.00
+1733,175,2026-03-16 18:21:00,delivered,web,7.50
+1734,372,2026-03-17 16:29:00,cancelled,web,7.50
+1735,84,2026-03-17 11:38:00,delivered,web,7.50
+1736,358,2026-03-17 14:40:00,delivered,web,7.50
+1737,184,2026-03-17 16:51:00,delivered,web,0.00
+1738,152,2026-03-17 14:36:00,delivered,web,0.00
+1739,31,2026-03-18 12:11:00,delivered,marketplace,7.50
+1740,78,2026-03-18 15:56:00,delivered,web,7.50
+1741,97,2026-03-18 12:44:00,delivered,marketplace,7.50
+1742,183,2026-03-18 17:10:00,delivered,web,0.00
+1743,84,2026-03-18 07:02:00,delivered,marketplace,7.50
+1744,136,2026-03-19 20:07:00,delivered,mobile app,7.50
+1745,84,2026-03-19 16:52:00,delivered,mobile app,0.00
+1746,188,2026-03-19 10:50:00,delivered,marketplace,7.50
+1747,145,2026-03-19 20:00:00,delivered,marketplace,0.00
+1748,5,2026-03-19 12:11:00,cancelled,web,7.50
+1749,136,2026-03-20 13:29:00,delivered,web,7.50
+1750,20,2026-03-20 22:02:00,delivered,web,7.50
+1751,133,2026-03-20 11:19:00,delivered,mobile app,7.50
+1752,149,2026-03-21 17:12:00,delivered,marketplace,7.50
+1753,267,2026-03-21 07:03:00,cancelled,web,7.50
+1754,122,2026-03-21 14:27:00,delivered,mobile app,7.50
+1755,315,2026-03-21 20:10:00,delivered,mobile app,7.50
+1756,292,2026-03-21 12:31:00,delivered,marketplace,0.00
+1757,315,2026-03-21 14:16:00,delivered,marketplace,0.00
+1758,383,2026-03-21 12:17:00,cancelled,mobile app,0.00
+1759,86,2026-03-21 16:17:00,delivered,mobile app,0.00
+1760,316,2026-03-21 13:31:00,cancelled,mobile app,7.50
+1761,62,2026-03-22 07:04:00,delivered,web,0.00
+1762,267,2026-03-22 09:18:00,delivered,mobile app,7.50
+1763,148,2026-03-22 12:02:00,delivered,web,0.00
+1764,127,2026-03-22 07:00:00,delivered,mobile app,0.00
+1765,345,2026-03-22 23:15:00,delivered,web,0.00
+1766,50,2026-03-22 12:57:00,delivered,web,7.50
+1767,206,2026-03-22 13:18:00,delivered,mobile app,7.50
+1768,275,2026-03-22 14:08:00,delivered,mobile app,7.50
+1769,30,2026-03-22 10:06:00,delivered,mobile app,0.00
+1770,186,2026-03-23 10:51:00,delivered,marketplace,0.00
+1771,149,2026-03-23 14:49:00,delivered,web,7.50
+1772,79,2026-03-23 23:17:00,delivered,web,7.50
+1773,63,2026-03-23 16:26:00,delivered,web,7.50
+1774,4,2026-03-23 14:01:00,delivered,web,0.00
+1775,287,2026-03-24 12:36:00,delivered,marketplace,7.50
+1776,198,2026-03-24 09:56:00,delivered,web,7.50
+1777,338,2026-03-24 22:51:00,delivered,web,7.50
+1778,367,2026-03-24 19:12:00,delivered,web,0.00
+1779,36,2026-03-25 15:52:00,delivered,mobile app,7.50
+1780,130,2026-03-25 15:36:00,delivered,web,7.50
+1781,373,2026-03-26 22:55:00,cancelled,mobile app,7.50
+1782,276,2026-03-26 18:14:00,delivered,mobile app,7.50
+1783,371,2026-03-26 12:34:00,delivered,mobile app,7.50
+1784,243,2026-03-27 13:13:00,delivered,web,7.50
+1785,143,2026-03-27 20:12:00,delivered,mobile app,7.50
+1786,212,2026-03-27 17:46:00,delivered,mobile app,7.50
+1787,160,2026-03-27 12:50:00,cancelled,web,7.50
+1788,362,2026-03-28 19:40:00,delivered,marketplace,7.50
+1789,49,2026-03-28 18:25:00,delivered,web,0.00
+1790,114,2026-03-28 15:23:00,delivered,mobile app,7.50
+1791,395,2026-03-28 17:30:00,delivered,web,0.00
+1792,250,2026-03-28 12:57:00,delivered,web,7.50
+1793,84,2026-03-29 13:41:00,delivered,mobile app,0.00
+1794,72,2026-03-29 14:03:00,delivered,web,0.00
+1795,122,2026-03-29 08:52:00,delivered,marketplace,0.00
+1796,368,2026-03-29 10:56:00,delivered,mobile app,0.00
+1797,133,2026-03-29 07:06:00,delivered,web,7.50
+1798,309,2026-03-29 12:58:00,cancelled,web,0.00
+1799,302,2026-03-30 16:09:00,delivered,marketplace,0.00
+1800,115,2026-03-30 15:53:00,delivered,web,7.50
+1801,24,2026-03-30 18:37:00,delivered,mobile app,0.00
+1802,226,2026-03-30 13:24:00,delivered,web,7.50
+1803,262,2026-03-31 10:20:00,delivered,web,0.00
+1804,133,2026-03-31 21:58:00,delivered,web,7.50
+1805,48,2026-03-31 12:42:00,delivered,web,0.00
+1806,127,2026-03-31 18:15:00,delivered,mobile app,0.00
+1807,127,2026-04-01 14:31:00,delivered,web,0.00
+1808,179,2026-04-01 17:49:00,delivered,web,0.00
+1809,345,2026-04-01 20:20:00,delivered,web,0.00
+1810,13,2026-04-01 07:03:00,delivered,mobile app,0.00
+1811,127,2026-04-02 17:14:00,delivered,mobile app,7.50
+1812,97,2026-04-02 12:39:00,delivered,web,7.50
+1813,9,2026-04-02 14:13:00,delivered,web,7.50
+1814,253,2026-04-02 18:38:00,delivered,web,7.50
+1815,29,2026-04-02 19:03:00,cancelled,web,0.00
+1816,264,2026-04-02 13:05:00,delivered,marketplace,0.00
+1817,315,2026-04-02 21:15:00,delivered,web,0.00
+1818,313,2026-04-02 10:06:00,delivered,web,0.00
+1819,358,2026-04-02 13:23:00,delivered,marketplace,7.50
+1820,53,2026-04-02 15:01:00,delivered,mobile app,7.50
+1821,302,2026-04-02 16:19:00,delivered,web,0.00
+1822,97,2026-04-03 15:42:00,delivered,mobile app,0.00
+1823,84,2026-04-04 21:49:00,delivered,web,0.00
+1824,358,2026-04-05 16:53:00,delivered,marketplace,7.50
+1825,340,2026-04-05 19:42:00,cancelled,marketplace,7.50
+1826,9,2026-04-05 09:23:00,delivered,marketplace,0.00
+1827,274,2026-04-05 19:28:00,cancelled,mobile app,0.00
+1828,278,2026-04-05 08:51:00,delivered,mobile app,7.50
+1829,345,2026-04-06 08:43:00,delivered,web,7.50
+1830,304,2026-04-06 19:56:00,delivered,mobile app,0.00
+1831,148,2026-04-06 19:33:00,cancelled,web,7.50
+1832,267,2026-04-06 09:55:00,delivered,mobile app,7.50
+1833,125,2026-04-06 20:07:00,delivered,web,0.00
+1834,373,2026-04-06 23:09:00,delivered,mobile app,0.00
+1835,161,2026-04-06 16:35:00,delivered,mobile app,7.50
+1836,395,2026-04-07 13:05:00,delivered,marketplace,7.50
+1837,357,2026-04-07 12:11:00,delivered,mobile app,7.50
+1838,143,2026-04-07 10:48:00,delivered,mobile app,7.50
+1839,57,2026-04-07 13:00:00,delivered,web,7.50
+1840,117,2026-04-08 23:19:00,delivered,web,0.00
+1841,9,2026-04-08 11:19:00,delivered,web,0.00
+1842,293,2026-04-09 17:53:00,delivered,web,7.50
+1843,262,2026-04-09 20:08:00,delivered,mobile app,7.50
+1844,373,2026-04-09 23:48:00,delivered,mobile app,0.00
+1845,27,2026-04-09 14:10:00,delivered,marketplace,7.50
+1846,181,2026-04-09 13:22:00,delivered,web,7.50
+1847,132,2026-04-09 14:03:00,delivered,mobile app,0.00
+1848,186,2026-04-09 12:51:00,delivered,marketplace,7.50
+1849,113,2026-04-09 21:28:00,delivered,web,7.50
+1850,133,2026-04-10 23:57:00,cancelled,marketplace,0.00
+1851,358,2026-04-10 11:36:00,delivered,marketplace,0.00
+1852,358,2026-04-10 20:21:00,delivered,web,0.00
+1853,378,2026-04-11 18:59:00,delivered,mobile app,7.50
+1854,166,2026-04-11 20:24:00,delivered,mobile app,0.00
+1855,286,2026-04-11 10:04:00,delivered,mobile app,7.50
+1856,187,2026-04-11 19:23:00,delivered,web,7.50
+1857,179,2026-04-11 08:20:00,delivered,mobile app,7.50
+1858,303,2026-04-11 17:17:00,cancelled,marketplace,7.50
+1859,47,2026-04-11 12:21:00,delivered,web,0.00
+1860,143,2026-04-11 17:38:00,delivered,mobile app,0.00
+1861,196,2026-04-12 17:16:00,delivered,marketplace,7.50
+1862,39,2026-04-12 10:36:00,delivered,marketplace,7.50
+1863,48,2026-04-12 15:41:00,delivered,web,0.00
+1864,230,2026-04-13 09:52:00,delivered,mobile app,0.00
+1865,143,2026-04-13 20:02:00,cancelled,web,7.50
+1866,361,2026-04-14 16:01:00,delivered,mobile app,7.50
+1867,250,2026-04-14 21:45:00,delivered,web,7.50
+1868,220,2026-04-14 17:07:00,delivered,marketplace,7.50
+1869,145,2026-04-14 21:31:00,delivered,web,7.50
+1870,157,2026-04-15 08:22:00,delivered,mobile app,7.50
+1871,202,2026-04-15 10:38:00,delivered,web,0.00
+1872,105,2026-04-15 18:06:00,delivered,web,0.00
+1873,119,2026-04-16 23:34:00,delivered,marketplace,0.00
+1874,329,2026-04-16 18:06:00,delivered,web,7.50
+1875,133,2026-04-17 17:29:00,delivered,mobile app,7.50
+1876,84,2026-04-17 09:55:00,delivered,web,0.00
+1877,363,2026-04-17 19:12:00,delivered,marketplace,7.50
+1878,358,2026-04-17 17:46:00,delivered,mobile app,0.00
+1879,289,2026-04-17 23:58:00,delivered,mobile app,7.50
+1880,399,2026-04-18 22:01:00,delivered,mobile app,7.50
+1881,321,2026-04-18 11:11:00,delivered,marketplace,0.00
+1882,309,2026-04-18 07:55:00,cancelled,marketplace,0.00
+1883,368,2026-04-19 18:17:00,delivered,web,0.00
+1884,153,2026-04-19 13:20:00,delivered,marketplace,7.50
+1885,38,2026-04-19 23:37:00,delivered,mobile app,7.50
+1886,346,2026-04-19 20:58:00,delivered,web,0.00
+1887,143,2026-04-19 13:25:00,delivered,web,7.50
+1888,143,2026-04-20 11:32:00,delivered,web,7.50
+1889,263,2026-04-20 16:36:00,delivered,web,0.00
+1890,389,2026-04-20 23:17:00,delivered,web,7.50
+1891,347,2026-04-20 19:09:00,delivered,mobile app,7.50
+1892,13,2026-04-20 20:47:00,delivered,mobile app,7.50
+1893,244,2026-04-20 17:12:00,delivered,mobile app,7.50
+1894,385,2026-04-21 20:24:00,delivered,mobile app,7.50
+1895,153,2026-04-21 08:55:00,delivered,mobile app,7.50
+1896,345,2026-04-21 07:29:00,delivered,web,0.00
+1897,258,2026-04-21 10:31:00,delivered,web,0.00
+1898,330,2026-04-21 12:32:00,cancelled,marketplace,7.50
+1899,50,2026-04-21 21:55:00,delivered,web,0.00
+1900,239,2026-04-21 14:56:00,delivered,web,7.50
+1901,239,2026-04-22 11:50:00,cancelled,mobile app,0.00
+1902,84,2026-04-22 15:09:00,delivered,mobile app,0.00
+1903,104,2026-04-22 10:18:00,delivered,mobile app,0.00
+1904,84,2026-04-22 22:10:00,delivered,mobile app,7.50
+1905,27,2026-04-22 10:31:00,cancelled,marketplace,7.50
+1906,275,2026-04-23 23:25:00,delivered,marketplace,7.50
+1907,346,2026-04-23 22:16:00,delivered,web,7.50
+1908,133,2026-04-24 11:50:00,delivered,marketplace,7.50
+1909,276,2026-04-24 20:26:00,delivered,marketplace,0.00
+1910,338,2026-04-24 23:14:00,delivered,web,7.50
+1911,279,2026-04-24 19:02:00,delivered,mobile app,7.50
+1912,351,2026-04-24 09:05:00,delivered,mobile app,7.50
+1913,355,2026-04-24 21:54:00,delivered,web,7.50
+1914,332,2026-04-25 19:55:00,delivered,web,7.50
+1915,99,2026-04-25 17:30:00,delivered,marketplace,0.00
+1916,252,2026-04-25 13:02:00,delivered,mobile app,0.00
+1917,162,2026-04-26 09:43:00,delivered,marketplace,0.00
+1918,157,2026-04-26 20:28:00,cancelled,web,0.00
+1919,214,2026-04-26 11:53:00,delivered,marketplace,7.50
+1920,368,2026-04-26 12:16:00,delivered,mobile app,7.50
+1921,133,2026-04-26 17:56:00,delivered,web,7.50
+1922,201,2026-04-27 18:36:00,delivered,mobile app,0.00
+1923,373,2026-04-27 10:17:00,delivered,web,7.50
+1924,397,2026-04-28 08:46:00,delivered,marketplace,7.50
+1925,62,2026-04-28 23:42:00,delivered,mobile app,7.50
+1926,229,2026-04-28 11:57:00,delivered,web,0.00
+1927,176,2026-04-29 09:58:00,delivered,mobile app,7.50
+1928,151,2026-04-29 22:29:00,delivered,web,0.00
+1929,20,2026-04-29 16:07:00,delivered,web,7.50
+1930,296,2026-04-29 21:06:00,delivered,web,0.00
+1931,49,2026-04-29 12:54:00,delivered,web,0.00
+1932,175,2026-04-30 17:26:00,delivered,web,7.50
+1933,22,2026-04-30 15:01:00,delivered,marketplace,0.00
+1934,285,2026-04-30 19:28:00,delivered,marketplace,7.50
+1935,389,2026-04-30 10:44:00,delivered,marketplace,7.50
+1936,369,2026-04-30 21:35:00,delivered,web,0.00
+1937,338,2026-05-01 11:26:00,delivered,web,7.50
+1938,138,2026-05-01 19:34:00,delivered,mobile app,0.00
+1939,346,2026-05-01 20:41:00,delivered,marketplace,7.50
+1940,175,2026-05-01 21:44:00,cancelled,web,0.00
+1941,325,2026-05-01 17:33:00,delivered,mobile app,0.00
+1942,375,2026-05-01 20:49:00,delivered,web,7.50
+1943,267,2026-05-01 10:00:00,delivered,mobile app,7.50
+1944,315,2026-05-02 15:15:00,delivered,mobile app,7.50
+1945,361,2026-05-02 23:07:00,delivered,marketplace,7.50
+1946,236,2026-05-02 07:21:00,delivered,marketplace,7.50
+1947,361,2026-05-02 17:24:00,cancelled,mobile app,7.50
+1948,234,2026-05-02 12:06:00,delivered,marketplace,7.50
+1949,27,2026-05-03 16:57:00,delivered,web,7.50
+1950,351,2026-05-03 19:49:00,delivered,web,0.00
+1951,138,2026-05-03 18:31:00,delivered,marketplace,0.00
+1952,121,2026-05-03 23:36:00,delivered,web,0.00
+1953,9,2026-05-03 11:17:00,delivered,marketplace,0.00
+1954,127,2026-05-04 19:07:00,delivered,web,7.50
+1955,136,2026-05-04 15:53:00,delivered,mobile app,0.00
+1956,260,2026-05-04 20:51:00,delivered,web,0.00
+1957,239,2026-05-05 18:21:00,delivered,web,7.50
+1958,391,2026-05-05 20:08:00,delivered,web,0.00
+1959,93,2026-05-05 10:52:00,delivered,marketplace,0.00
+1960,50,2026-05-06 08:45:00,delivered,web,7.50
+1961,78,2026-05-06 16:09:00,delivered,web,7.50
+1962,315,2026-05-06 21:29:00,delivered,web,7.50
+1963,77,2026-05-07 10:59:00,delivered,mobile app,7.50
+1964,143,2026-05-07 22:34:00,delivered,marketplace,7.50
+1965,363,2026-05-08 14:23:00,delivered,mobile app,7.50
+1966,69,2026-05-08 17:15:00,delivered,mobile app,7.50
+1967,281,2026-05-08 22:37:00,cancelled,web,0.00
+1968,355,2026-05-09 17:39:00,delivered,mobile app,7.50
+1969,130,2026-05-09 21:11:00,delivered,mobile app,0.00
+1970,358,2026-05-09 21:36:00,delivered,web,0.00
+1971,329,2026-05-09 20:38:00,delivered,web,7.50
+1972,311,2026-05-09 19:28:00,delivered,mobile app,7.50
+1973,258,2026-05-09 22:54:00,delivered,mobile app,0.00
+1974,255,2026-05-09 15:13:00,delivered,web,7.50
+1975,84,2026-05-09 11:24:00,delivered,mobile app,7.50
+1976,27,2026-05-09 12:55:00,delivered,marketplace,7.50
+1977,398,2026-05-09 19:56:00,delivered,web,0.00
+1978,148,2026-05-09 14:50:00,cancelled,web,7.50
+1979,138,2026-05-09 11:56:00,delivered,mobile app,0.00
+1980,86,2026-05-09 16:51:00,delivered,web,0.00
+1981,385,2026-05-10 21:21:00,delivered,web,7.50
+1982,132,2026-05-10 19:13:00,cancelled,web,7.50
+1983,136,2026-05-10 09:24:00,delivered,web,0.00
+1984,190,2026-05-11 09:13:00,delivered,web,0.00
+1985,304,2026-05-11 19:28:00,delivered,mobile app,7.50
+1986,395,2026-05-12 19:38:00,delivered,marketplace,7.50
+1987,85,2026-05-12 10:13:00,cancelled,web,0.00
+1988,27,2026-05-12 22:30:00,delivered,web,0.00
+1989,258,2026-05-12 18:21:00,delivered,web,0.00
+1990,259,2026-05-12 20:12:00,delivered,mobile app,7.50
+1991,40,2026-05-12 13:22:00,delivered,mobile app,7.50
+1992,190,2026-05-12 20:17:00,delivered,web,7.50
+1993,48,2026-05-13 18:46:00,delivered,mobile app,7.50
+1994,301,2026-05-13 17:34:00,delivered,web,0.00
+1995,27,2026-05-13 13:28:00,delivered,mobile app,7.50
+1996,164,2026-05-14 20:14:00,delivered,web,0.00
+1997,119,2026-05-14 17:03:00,delivered,web,0.00
+1998,136,2026-05-14 22:28:00,delivered,marketplace,7.50
+1999,224,2026-05-14 21:48:00,delivered,marketplace,7.50
+2000,206,2026-05-14 16:32:00,delivered,mobile app,7.50
+2001,246,2026-05-15 15:16:00,delivered,mobile app,0.00
+2002,250,2026-05-15 09:09:00,delivered,web,0.00
+2003,220,2026-05-15 23:30:00,delivered,mobile app,0.00
+2004,221,2026-05-15 16:02:00,delivered,mobile app,0.00
+2005,367,2026-05-15 20:21:00,delivered,web,0.00
+2006,291,2026-05-15 10:38:00,delivered,web,7.50
+2007,222,2026-05-15 22:12:00,delivered,marketplace,7.50
+2008,288,2026-05-15 20:54:00,delivered,web,7.50
+2009,316,2026-05-16 08:43:00,delivered,web,7.50
+2010,361,2026-05-16 07:43:00,delivered,marketplace,7.50
+2011,133,2026-05-16 19:15:00,delivered,mobile app,7.50
+2012,320,2026-05-16 17:35:00,delivered,marketplace,7.50
+2013,323,2026-05-16 18:12:00,delivered,web,0.00
+2014,79,2026-05-16 08:26:00,delivered,web,7.50
+2015,315,2026-05-16 12:30:00,delivered,mobile app,7.50
+2016,393,2026-05-17 12:19:00,delivered,web,0.00
+2017,13,2026-05-17 15:43:00,delivered,web,0.00
+2018,140,2026-05-17 18:36:00,delivered,mobile app,0.00
+2019,7,2026-05-17 08:11:00,delivered,marketplace,0.00
+2020,184,2026-05-17 16:48:00,delivered,web,0.00
+2021,31,2026-05-17 08:50:00,delivered,marketplace,0.00
+2022,250,2026-05-17 20:05:00,delivered,web,7.50
+2023,49,2026-05-17 22:01:00,delivered,marketplace,7.50
+2024,378,2026-05-17 14:50:00,delivered,web,7.50
+2025,196,2026-05-18 10:31:00,delivered,mobile app,0.00
+2026,108,2026-05-18 20:25:00,delivered,mobile app,7.50
+2027,280,2026-05-18 07:17:00,delivered,marketplace,7.50
+2028,295,2026-05-18 08:36:00,delivered,marketplace,7.50
+2029,389,2026-05-18 10:14:00,delivered,web,7.50
+2030,93,2026-05-18 11:55:00,delivered,web,7.50
+2031,377,2026-05-19 18:59:00,delivered,mobile app,7.50
+2032,247,2026-05-19 21:07:00,delivered,web,0.00
+2033,375,2026-05-19 09:16:00,delivered,mobile app,7.50
+2034,139,2026-05-19 20:16:00,delivered,web,0.00
+2035,45,2026-05-19 14:59:00,delivered,web,7.50
+2036,325,2026-05-19 13:28:00,delivered,web,7.50
+2037,264,2026-05-20 16:27:00,delivered,mobile app,7.50
+2038,61,2026-05-20 18:21:00,delivered,mobile app,7.50
+2039,376,2026-05-20 18:22:00,delivered,web,0.00
+2040,22,2026-05-20 15:41:00,delivered,marketplace,7.50
+2041,102,2026-05-21 20:30:00,delivered,web,7.50
+2042,160,2026-05-21 17:58:00,delivered,mobile app,7.50
+2043,172,2026-05-21 16:37:00,delivered,marketplace,7.50
+2044,250,2026-05-21 22:10:00,cancelled,marketplace,0.00
+2045,252,2026-05-22 21:41:00,delivered,mobile app,7.50
+2046,184,2026-05-22 07:21:00,delivered,web,7.50
+2047,390,2026-05-22 10:32:00,delivered,web,7.50
+2048,86,2026-05-22 23:53:00,delivered,marketplace,0.00
+2049,325,2026-05-22 17:37:00,delivered,web,7.50
+2050,135,2026-05-23 16:25:00,delivered,web,0.00
+2051,36,2026-05-23 14:21:00,delivered,web,0.00
+2052,358,2026-05-23 22:59:00,delivered,web,0.00
+2053,141,2026-05-23 13:26:00,delivered,mobile app,0.00
+2054,115,2026-05-24 13:37:00,delivered,mobile app,0.00
+2055,253,2026-05-24 16:31:00,delivered,marketplace,0.00
+2056,233,2026-05-25 12:49:00,delivered,web,7.50
+2057,358,2026-05-25 16:15:00,delivered,mobile app,0.00
+2058,112,2026-05-25 20:13:00,delivered,marketplace,0.00
+2059,389,2026-05-25 08:46:00,delivered,web,7.50
+2060,278,2026-05-25 07:18:00,delivered,web,0.00
+2061,373,2026-05-25 17:11:00,delivered,marketplace,0.00
+2062,395,2026-05-26 15:08:00,delivered,web,0.00
+2063,99,2026-05-26 17:48:00,delivered,mobile app,0.00
+2064,162,2026-05-26 14:40:00,delivered,mobile app,0.00
+2065,390,2026-05-26 19:30:00,cancelled,web,7.50
+2066,388,2026-05-27 18:56:00,delivered,web,7.50
+2067,59,2026-05-27 22:55:00,delivered,marketplace,0.00
+2068,36,2026-05-27 10:20:00,delivered,web,7.50
+2069,138,2026-05-27 16:26:00,delivered,web,0.00
+2070,128,2026-05-27 17:41:00,delivered,web,0.00
+2071,357,2026-05-28 10:06:00,delivered,web,7.50
+2072,143,2026-05-28 20:16:00,delivered,web,7.50
+2073,48,2026-05-28 19:46:00,delivered,marketplace,7.50
+2074,115,2026-05-29 15:48:00,delivered,web,7.50
+2075,366,2026-05-29 23:09:00,delivered,marketplace,7.50
+2076,152,2026-05-29 23:16:00,delivered,web,0.00
+2077,158,2026-05-29 15:37:00,delivered,web,0.00
+2078,399,2026-05-29 10:59:00,delivered,mobile app,7.50
+2079,210,2026-05-29 17:28:00,delivered,web,0.00
+2080,190,2026-05-30 14:17:00,delivered,web,7.50
+2081,27,2026-05-30 22:51:00,delivered,web,0.00
+2082,133,2026-05-30 11:32:00,delivered,web,0.00
+2083,35,2026-05-30 18:55:00,delivered,mobile app,0.00
+2084,399,2026-05-30 08:25:00,delivered,web,7.50
+2085,383,2026-05-31 12:21:00,delivered,mobile app,7.50
+2086,358,2026-05-31 10:27:00,delivered,web,7.50
+2087,280,2026-05-31 13:09:00,delivered,mobile app,7.50
+2088,126,2026-05-31 11:00:00,delivered,web,7.50
+2089,23,2026-06-01 16:09:00,delivered,marketplace,0.00
+2090,234,2026-06-01 18:44:00,delivered,mobile app,7.50
+2091,315,2026-06-01 22:13:00,delivered,web,0.00
+2092,58,2026-06-01 14:20:00,delivered,mobile app,7.50
+2093,309,2026-06-01 08:11:00,delivered,web,7.50
+2094,66,2026-06-01 08:35:00,delivered,web,7.50
+2095,395,2026-06-02 18:35:00,delivered,marketplace,7.50
+2096,378,2026-06-02 12:08:00,delivered,web,7.50
+2097,92,2026-06-02 21:53:00,delivered,web,0.00
+2098,36,2026-06-02 13:28:00,delivered,web,7.50
+2099,186,2026-06-02 07:00:00,delivered,web,7.50
+2100,223,2026-06-02 10:42:00,delivered,mobile app,0.00
+2101,309,2026-06-02 17:32:00,delivered,web,7.50
+2102,323,2026-06-03 14:13:00,delivered,web,7.50
+2103,275,2026-06-03 13:48:00,delivered,web,7.50
+2104,289,2026-06-03 13:16:00,delivered,web,7.50
+2105,250,2026-06-03 13:01:00,delivered,mobile app,7.50
+2106,113,2026-06-03 16:08:00,delivered,mobile app,0.00
+2107,46,2026-06-04 07:52:00,delivered,web,0.00
+2108,319,2026-06-04 15:17:00,delivered,web,0.00
+2109,373,2026-06-05 18:57:00,delivered,marketplace,7.50
+2110,291,2026-06-05 22:51:00,delivered,mobile app,7.50
+2111,233,2026-06-05 15:50:00,delivered,marketplace,0.00
+2112,14,2026-06-05 16:45:00,delivered,marketplace,7.50
+2113,134,2026-06-05 18:26:00,delivered,marketplace,7.50
+2114,242,2026-06-06 09:05:00,cancelled,web,0.00
+2115,230,2026-06-06 07:19:00,delivered,web,0.00
+2116,250,2026-06-06 15:30:00,cancelled,mobile app,0.00
+2117,315,2026-06-06 12:44:00,delivered,mobile app,7.50
+2118,104,2026-06-07 16:17:00,delivered,web,7.50
+2119,126,2026-06-07 14:11:00,delivered,mobile app,0.00
+2120,172,2026-06-07 17:36:00,delivered,marketplace,0.00
+2121,301,2026-06-07 23:31:00,delivered,mobile app,7.50
+2122,105,2026-06-08 22:59:00,delivered,mobile app,7.50
+2123,170,2026-06-08 20:08:00,delivered,mobile app,7.50
+2124,274,2026-06-08 09:37:00,delivered,web,0.00
+2125,42,2026-06-08 20:55:00,delivered,marketplace,0.00
+2126,257,2026-06-08 15:50:00,delivered,marketplace,0.00
+2127,13,2026-06-08 17:29:00,delivered,web,7.50
+2128,220,2026-06-09 18:21:00,delivered,mobile app,0.00
+2129,394,2026-06-09 07:36:00,delivered,marketplace,0.00
+2130,263,2026-06-09 22:03:00,cancelled,mobile app,7.50
+2131,325,2026-06-09 07:50:00,delivered,mobile app,7.50
+2132,321,2026-06-10 16:12:00,delivered,web,0.00
+2133,80,2026-06-10 20:37:00,delivered,marketplace,0.00
+2134,247,2026-06-10 11:13:00,delivered,mobile app,7.50
+2135,236,2026-06-10 11:13:00,cancelled,mobile app,7.50
+2136,307,2026-06-10 15:39:00,delivered,mobile app,0.00
+2137,45,2026-06-11 12:36:00,delivered,web,0.00
+2138,242,2026-06-11 10:16:00,delivered,web,7.50
+2139,228,2026-06-11 08:23:00,delivered,web,7.50
+2140,115,2026-06-12 13:35:00,delivered,mobile app,7.50
+2141,119,2026-06-12 14:30:00,delivered,web,0.00
+2142,233,2026-06-12 09:25:00,delivered,web,0.00
+2143,183,2026-06-12 14:46:00,delivered,mobile app,0.00
+2144,143,2026-06-12 09:03:00,delivered,web,0.00
+2145,27,2026-06-13 23:03:00,delivered,web,7.50
+2146,271,2026-06-13 21:03:00,cancelled,web,0.00
+2147,318,2026-06-13 17:01:00,delivered,web,7.50
+2148,138,2026-06-13 21:53:00,delivered,marketplace,0.00
+2149,276,2026-06-15 21:13:00,delivered,web,7.50
+2150,62,2026-06-15 12:46:00,delivered,web,0.00
+2151,19,2026-06-15 15:53:00,delivered,web,7.50
+2152,232,2026-06-15 17:39:00,cancelled,marketplace,0.00
+2153,398,2026-06-16 20:26:00,delivered,web,0.00
+2154,41,2026-06-16 22:21:00,delivered,marketplace,0.00
+2155,9,2026-06-16 09:36:00,delivered,mobile app,7.50
+2156,143,2026-06-17 17:56:00,delivered,web,0.00
+2157,373,2026-06-17 11:47:00,delivered,mobile app,7.50
+2158,48,2026-06-17 21:42:00,delivered,web,0.00
+2159,59,2026-06-18 07:28:00,cancelled,mobile app,7.50
+2160,84,2026-06-18 18:36:00,delivered,mobile app,0.00
+2161,124,2026-06-18 10:55:00,delivered,web,7.50
+2162,384,2026-06-19 07:00:00,delivered,marketplace,7.50
+2163,183,2026-06-19 09:38:00,delivered,mobile app,7.50
+2164,380,2026-06-19 11:07:00,delivered,web,0.00
+2165,172,2026-06-19 15:50:00,delivered,marketplace,0.00
+2166,343,2026-06-20 07:05:00,delivered,mobile app,7.50
+2167,9,2026-06-20 08:09:00,delivered,marketplace,7.50
+2168,145,2026-06-20 14:29:00,delivered,marketplace,7.50
+2169,320,2026-06-20 18:34:00,delivered,marketplace,7.50
+2170,71,2026-06-20 15:23:00,delivered,mobile app,7.50
+2171,37,2026-06-20 13:40:00,delivered,marketplace,7.50
+2172,304,2026-06-21 14:01:00,delivered,web,7.50
+2173,143,2026-06-21 14:30:00,delivered,mobile app,7.50
+2174,329,2026-06-21 08:16:00,delivered,web,7.50
+2175,248,2026-06-21 08:57:00,delivered,marketplace,0.00
+2176,143,2026-06-22 23:10:00,delivered,mobile app,0.00
+2177,135,2026-06-22 17:53:00,delivered,web,7.50
+2178,175,2026-06-22 18:00:00,delivered,web,0.00
+2179,138,2026-06-22 17:27:00,delivered,marketplace,7.50
+2180,312,2026-06-22 15:28:00,delivered,web,0.00
+2181,323,2026-06-22 21:05:00,delivered,marketplace,0.00
+2182,115,2026-06-22 13:27:00,delivered,marketplace,7.50
+2183,239,2026-06-23 15:23:00,cancelled,mobile app,7.50
+2184,369,2026-06-23 19:44:00,delivered,mobile app,7.50
+2185,323,2026-06-23 13:15:00,delivered,mobile app,0.00
+2186,101,2026-06-24 07:49:00,delivered,mobile app,0.00
+2187,292,2026-06-24 20:27:00,delivered,mobile app,7.50
+2188,391,2026-06-24 11:12:00,delivered,marketplace,0.00
+2189,273,2026-06-24 19:08:00,delivered,mobile app,0.00
+2190,25,2026-06-24 20:34:00,cancelled,web,7.50
+2191,266,2026-06-24 23:04:00,delivered,web,0.00
+2192,263,2026-06-25 11:10:00,delivered,web,7.50
+2193,367,2026-06-25 18:56:00,delivered,web,0.00
+2194,126,2026-06-25 19:58:00,delivered,marketplace,0.00
+2195,126,2026-06-25 22:40:00,delivered,web,7.50
+2196,71,2026-06-26 17:45:00,delivered,web,0.00
+2197,383,2026-06-26 22:34:00,cancelled,web,0.00
+2198,394,2026-06-27 15:30:00,delivered,web,0.00
+2199,157,2026-06-27 08:33:00,delivered,web,0.00
+2200,363,2026-06-27 16:09:00,delivered,mobile app,7.50
+2201,64,2026-06-28 20:30:00,delivered,web,0.00
+2202,201,2026-06-28 14:39:00,delivered,web,0.00
+2203,155,2026-06-28 09:03:00,delivered,web,7.50
+2204,373,2026-06-28 16:53:00,delivered,web,7.50
+2205,153,2026-06-28 16:54:00,delivered,marketplace,0.00
+2206,376,2026-06-28 14:02:00,delivered,web,0.00
+2207,124,2026-06-28 11:21:00,delivered,mobile app,0.00
+2208,40,2026-06-29 21:03:00,delivered,mobile app,0.00
+2209,366,2026-06-29 07:40:00,delivered,web,7.50
+2210,99,2026-06-29 16:53:00,delivered,web,0.00
+2211,104,2026-06-29 09:26:00,delivered,mobile app,7.50
+2212,185,2026-06-29 17:36:00,cancelled,web,7.50
+2213,293,2026-06-30 12:48:00,delivered,mobile app,7.50
+2214,398,2026-06-30 22:29:00,delivered,web,0.00
+2215,290,2026-06-30 08:18:00,cancelled,marketplace,0.00
+2216,223,2026-07-01 07:26:00,delivered,marketplace,7.50
+2217,244,2026-07-01 12:37:00,delivered,web,7.50
+2218,174,2026-07-01 08:58:00,delivered,web,0.00
+2219,46,2026-07-02 11:49:00,delivered,web,0.00
+2220,148,2026-07-02 13:04:00,cancelled,web,7.50
+2221,299,2026-07-02 15:54:00,delivered,web,7.50
+2222,250,2026-07-02 09:11:00,delivered,mobile app,7.50
+2223,190,2026-07-03 13:49:00,delivered,marketplace,0.00
+2224,250,2026-07-03 07:40:00,delivered,web,0.00
+2225,20,2026-07-03 22:02:00,delivered,mobile app,7.50
+2226,247,2026-07-03 13:24:00,delivered,web,0.00
+2227,358,2026-07-03 11:33:00,delivered,mobile app,0.00
+2228,317,2026-07-04 22:06:00,delivered,web,7.50
+2229,86,2026-07-04 13:41:00,delivered,mobile app,7.50
+2230,309,2026-07-04 18:56:00,delivered,mobile app,0.00
+2231,84,2026-07-04 22:53:00,delivered,marketplace,7.50
+2232,373,2026-07-05 22:18:00,delivered,mobile app,0.00
+2233,347,2026-07-05 07:28:00,delivered,mobile app,0.00
+2234,232,2026-07-05 19:11:00,delivered,mobile app,0.00
+2235,86,2026-07-05 20:33:00,delivered,mobile app,7.50
+2236,47,2026-07-05 07:12:00,delivered,mobile app,7.50
+2237,297,2026-07-06 20:27:00,cancelled,web,7.50
+2238,389,2026-07-06 17:03:00,delivered,web,0.00
+2239,288,2026-07-06 22:30:00,cancelled,web,7.50
+2240,94,2026-07-06 08:39:00,delivered,marketplace,7.50
+2241,338,2026-07-06 17:14:00,delivered,marketplace,7.50
+2242,239,2026-07-07 22:45:00,delivered,mobile app,0.00
+2243,351,2026-07-07 08:21:00,delivered,web,7.50
+2244,157,2026-07-07 13:06:00,delivered,marketplace,0.00
+2245,109,2026-07-07 20:52:00,delivered,web,0.00
+2246,363,2026-07-07 11:16:00,delivered,web,7.50
+2247,160,2026-07-07 17:16:00,delivered,web,0.00
+2248,113,2026-07-08 12:58:00,delivered,marketplace,7.50
+2249,113,2026-07-08 12:42:00,delivered,web,7.50
+2250,85,2026-07-08 09:23:00,delivered,mobile app,7.50
+2251,22,2026-07-08 18:43:00,delivered,web,7.50
+2252,358,2026-07-08 09:39:00,cancelled,web,0.00
+2253,329,2026-07-08 23:04:00,delivered,marketplace,0.00
+2254,175,2026-07-08 21:43:00,delivered,mobile app,0.00
+2255,133,2026-07-08 23:47:00,cancelled,mobile app,7.50
+2256,280,2026-07-09 17:44:00,delivered,web,7.50
+2257,35,2026-07-09 18:37:00,delivered,web,0.00
+2258,373,2026-07-09 12:23:00,delivered,mobile app,7.50
+2259,247,2026-07-09 11:09:00,delivered,mobile app,0.00
+2260,105,2026-07-11 15:16:00,delivered,web,7.50
+2261,242,2026-07-11 10:43:00,cancelled,marketplace,7.50
+2262,324,2026-07-11 14:10:00,delivered,web,7.50
+2263,359,2026-07-12 17:09:00,delivered,mobile app,7.50
+2264,320,2026-07-13 22:50:00,delivered,web,0.00
+2265,358,2026-07-13 08:30:00,delivered,mobile app,0.00
+2266,62,2026-07-13 18:55:00,delivered,web,7.50
+2267,50,2026-07-14 11:48:00,delivered,mobile app,7.50
+2268,78,2026-07-14 11:40:00,cancelled,mobile app,0.00
+2269,84,2026-07-14 22:05:00,delivered,web,7.50
+2270,27,2026-07-14 12:45:00,delivered,mobile app,7.50
+2271,302,2026-07-14 13:48:00,delivered,mobile app,7.50
+2272,61,2026-07-15 12:09:00,delivered,marketplace,0.00
+2273,273,2026-07-15 19:07:00,delivered,web,0.00
+2274,319,2026-07-15 13:38:00,delivered,web,0.00
+2275,26,2026-07-16 11:37:00,delivered,mobile app,7.50
+2276,40,2026-07-16 08:15:00,delivered,web,7.50
+2277,125,2026-07-16 08:43:00,delivered,mobile app,7.50
+2278,317,2026-07-16 07:43:00,cancelled,mobile app,0.00
+2279,113,2026-07-16 12:58:00,cancelled,mobile app,7.50
+2280,130,2026-07-16 23:18:00,delivered,mobile app,7.50
+2281,346,2026-07-16 22:31:00,delivered,web,7.50
+2282,20,2026-07-17 22:36:00,cancelled,web,0.00
+2283,341,2026-07-17 22:17:00,delivered,mobile app,7.50
+2284,27,2026-07-17 23:07:00,delivered,mobile app,0.00
+2285,218,2026-07-17 09:34:00,delivered,mobile app,7.50
+2286,164,2026-07-17 19:05:00,delivered,mobile app,0.00
+2287,256,2026-07-18 12:48:00,delivered,web,0.00
+2288,367,2026-07-18 15:24:00,delivered,web,0.00
+2289,230,2026-07-18 07:27:00,delivered,marketplace,0.00
+2290,24,2026-07-19 16:53:00,delivered,web,0.00
+2291,331,2026-07-19 11:18:00,cancelled,web,7.50
+2292,148,2026-07-19 14:15:00,delivered,web,7.50
+2293,85,2026-07-19 10:37:00,delivered,mobile app,7.50
+2294,253,2026-07-20 15:25:00,delivered,marketplace,7.50
+2295,300,2026-07-20 12:03:00,delivered,web,7.50
+2296,9,2026-07-21 10:54:00,delivered,web,0.00
+2297,363,2026-07-21 22:40:00,delivered,web,7.50
+2298,248,2026-07-21 16:12:00,delivered,mobile app,7.50
+2299,383,2026-07-21 07:09:00,delivered,web,0.00
+2300,363,2026-07-21 21:18:00,delivered,web,7.50
+2301,249,2026-07-21 07:27:00,delivered,web,7.50
+2302,274,2026-07-21 15:13:00,delivered,web,7.50
+2303,334,2026-07-22 20:00:00,delivered,web,7.50
+2304,367,2026-07-22 09:12:00,delivered,web,7.50
+2305,25,2026-07-22 18:17:00,delivered,web,7.50
+2306,66,2026-07-23 10:28:00,delivered,web,0.00
+2307,40,2026-07-23 08:50:00,delivered,web,7.50
+2308,221,2026-07-23 18:24:00,delivered,marketplace,0.00
+2309,134,2026-07-24 07:56:00,delivered,marketplace,0.00
+2310,55,2026-07-25 14:11:00,cancelled,mobile app,0.00
+2311,13,2026-07-25 18:11:00,delivered,web,0.00
+2312,20,2026-07-25 23:18:00,delivered,mobile app,7.50
+2313,235,2026-07-26 08:38:00,delivered,mobile app,0.00
+2314,373,2026-07-26 17:47:00,delivered,web,0.00
+2315,297,2026-07-27 14:10:00,delivered,web,0.00
+2316,9,2026-07-27 21:25:00,delivered,marketplace,7.50
+2317,250,2026-07-27 20:02:00,cancelled,mobile app,7.50
+2318,162,2026-07-27 13:29:00,delivered,web,0.00
+2319,346,2026-07-28 22:45:00,delivered,web,0.00
+2320,177,2026-07-29 14:46:00,delivered,web,0.00
+2321,9,2026-07-29 23:56:00,delivered,web,0.00
+2322,358,2026-07-29 19:23:00,delivered,web,0.00
+2323,378,2026-07-29 12:35:00,delivered,web,7.50
+2324,311,2026-07-29 20:53:00,delivered,web,0.00
+2325,239,2026-07-30 13:33:00,delivered,web,7.50
+2326,86,2026-07-30 10:41:00,delivered,web,7.50
+2327,36,2026-07-30 14:59:00,delivered,mobile app,0.00
+2328,145,2026-07-30 14:15:00,delivered,web,7.50
+2329,27,2026-07-31 17:44:00,delivered,mobile app,7.50
+2330,250,2026-07-31 17:57:00,delivered,web,7.50
+2331,133,2026-07-31 17:15:00,delivered,web,0.00
+2332,320,2026-07-31 12:14:00,cancelled,mobile app,7.50
+2333,186,2026-08-01 09:17:00,delivered,web,7.50
+2334,358,2026-08-01 12:02:00,cancelled,web,7.50
+2335,75,2026-08-01 21:34:00,delivered,mobile app,7.50
+2336,253,2026-08-01 17:40:00,delivered,web,7.50
+2337,148,2026-08-01 14:43:00,delivered,mobile app,0.00
+2338,148,2026-08-01 23:58:00,delivered,web,7.50
+2339,140,2026-08-02 16:08:00,delivered,web,7.50
+2340,71,2026-08-02 17:50:00,cancelled,mobile app,0.00
+2341,397,2026-08-03 07:19:00,delivered,web,0.00
+2342,39,2026-08-03 21:58:00,cancelled,marketplace,0.00
+2343,135,2026-08-03 08:04:00,delivered,web,0.00
+2344,222,2026-08-03 07:43:00,delivered,mobile app,0.00
+2345,233,2026-08-03 07:49:00,delivered,web,0.00
+2346,78,2026-08-03 09:28:00,delivered,web,0.00
+2347,391,2026-08-03 17:29:00,delivered,mobile app,7.50
+2348,139,2026-08-04 14:55:00,delivered,web,7.50
+2349,315,2026-08-04 10:32:00,delivered,web,7.50
+2350,205,2026-08-04 15:21:00,delivered,mobile app,0.00
+2351,67,2026-08-04 13:56:00,delivered,mobile app,0.00
+2352,112,2026-08-05 17:21:00,delivered,mobile app,0.00
+2353,149,2026-08-05 21:55:00,delivered,web,0.00
+2354,244,2026-08-05 13:47:00,delivered,marketplace,7.50
+2355,124,2026-08-05 21:37:00,cancelled,mobile app,7.50
+2356,210,2026-08-06 15:57:00,delivered,mobile app,7.50
+2357,336,2026-08-06 19:38:00,delivered,mobile app,7.50
+2358,275,2026-08-06 17:37:00,delivered,mobile app,0.00
+2359,293,2026-08-06 22:35:00,delivered,web,7.50
+2360,167,2026-08-06 09:55:00,delivered,mobile app,0.00
+2361,209,2026-08-06 22:29:00,delivered,mobile app,0.00
+2362,242,2026-08-06 12:20:00,delivered,marketplace,0.00
+2363,341,2026-08-06 20:04:00,delivered,web,7.50
+2364,319,2026-08-06 11:19:00,delivered,mobile app,7.50
+2365,165,2026-08-07 17:14:00,delivered,web,7.50
+2366,339,2026-08-07 12:55:00,delivered,web,7.50
+2367,9,2026-08-08 14:54:00,delivered,web,0.00
+2368,119,2026-08-08 15:57:00,cancelled,marketplace,0.00
+2369,253,2026-08-08 12:30:00,delivered,marketplace,7.50
+2370,142,2026-08-08 20:55:00,delivered,mobile app,7.50
+2371,148,2026-08-09 09:00:00,delivered,mobile app,7.50
+2372,250,2026-08-09 18:52:00,delivered,web,0.00
+2373,71,2026-08-09 15:19:00,delivered,web,7.50
+2374,250,2026-08-09 12:21:00,delivered,marketplace,7.50
+2375,97,2026-08-09 23:18:00,cancelled,web,0.00
+2376,172,2026-08-10 15:39:00,delivered,marketplace,0.00
+2377,20,2026-08-10 18:42:00,cancelled,mobile app,0.00
+2378,258,2026-08-10 20:06:00,delivered,marketplace,7.50
+2379,86,2026-08-10 15:17:00,delivered,mobile app,0.00
+2380,373,2026-08-10 22:35:00,delivered,web,0.00
+2381,375,2026-08-10 19:52:00,delivered,mobile app,0.00
+2382,116,2026-08-11 09:01:00,delivered,web,0.00
+2383,201,2026-08-11 07:43:00,delivered,mobile app,7.50
+2384,307,2026-08-11 17:55:00,delivered,mobile app,0.00
+2385,165,2026-08-11 17:03:00,delivered,mobile app,7.50
+2386,239,2026-08-11 08:56:00,delivered,web,7.50
+2387,330,2026-08-11 15:00:00,delivered,web,7.50
+2388,72,2026-08-11 13:48:00,delivered,marketplace,0.00
+2389,143,2026-08-12 20:17:00,delivered,marketplace,7.50
+2390,395,2026-08-12 07:34:00,delivered,marketplace,0.00
+2391,323,2026-08-12 19:56:00,delivered,mobile app,7.50
+2392,257,2026-08-13 10:25:00,delivered,web,0.00
+2393,17,2026-08-13 21:10:00,delivered,web,7.50
+2394,250,2026-08-13 20:47:00,delivered,mobile app,7.50
+2395,167,2026-08-13 17:40:00,delivered,mobile app,7.50
+2396,309,2026-08-13 13:47:00,delivered,mobile app,7.50
+2397,116,2026-08-13 13:12:00,delivered,web,7.50
+2398,311,2026-08-13 18:21:00,delivered,web,0.00
+2399,34,2026-08-13 12:24:00,cancelled,mobile app,0.00
+2400,40,2026-08-14 18:32:00,delivered,web,0.00
+2401,340,2026-08-14 21:26:00,delivered,marketplace,0.00
+2402,331,2026-08-14 10:18:00,delivered,web,0.00
+2403,325,2026-08-14 14:43:00,delivered,web,7.50
+2404,176,2026-08-15 07:06:00,delivered,mobile app,0.00
+2405,21,2026-08-15 16:31:00,delivered,web,0.00
+2406,314,2026-08-15 16:05:00,delivered,marketplace,0.00
+2407,31,2026-08-15 23:13:00,delivered,web,7.50
+2408,149,2026-08-15 19:09:00,delivered,mobile app,7.50
+2409,9,2026-08-15 12:37:00,delivered,web,7.50
+2410,345,2026-08-16 12:21:00,delivered,web,0.00
+2411,172,2026-08-16 17:45:00,delivered,mobile app,7.50
+2412,72,2026-08-16 22:23:00,delivered,web,7.50
+2413,11,2026-08-17 17:00:00,delivered,web,0.00
+2414,311,2026-08-17 13:22:00,delivered,mobile app,7.50
+2415,322,2026-08-17 16:06:00,delivered,mobile app,0.00
+2416,254,2026-08-18 08:41:00,delivered,mobile app,7.50
+2417,330,2026-08-18 23:52:00,delivered,marketplace,7.50
+2418,54,2026-08-19 22:04:00,delivered,web,0.00
+2419,331,2026-08-19 07:53:00,delivered,mobile app,7.50
+2420,319,2026-08-19 12:10:00,delivered,web,7.50
+2421,119,2026-08-19 11:44:00,delivered,web,0.00
+2422,202,2026-08-20 12:15:00,delivered,web,7.50
+2423,211,2026-08-21 10:55:00,delivered,mobile app,7.50
+2424,63,2026-08-21 19:55:00,delivered,web,7.50
+2425,344,2026-08-21 09:57:00,delivered,mobile app,7.50
+2426,143,2026-08-21 10:23:00,delivered,web,0.00
+2427,130,2026-08-21 14:19:00,delivered,mobile app,7.50
+2428,253,2026-08-21 17:22:00,delivered,web,7.50
+2429,190,2026-08-21 21:54:00,cancelled,marketplace,7.50
+2430,10,2026-08-22 17:58:00,delivered,web,7.50
+2431,307,2026-08-22 16:04:00,delivered,mobile app,0.00
+2432,371,2026-08-22 09:51:00,delivered,marketplace,0.00
+2433,133,2026-08-22 07:56:00,delivered,web,7.50
+2434,29,2026-08-22 22:18:00,delivered,marketplace,7.50
+2435,149,2026-08-23 07:44:00,delivered,web,0.00
+2436,4,2026-08-23 18:07:00,delivered,web,0.00
+2437,379,2026-08-23 08:43:00,delivered,web,7.50
+2438,250,2026-08-23 16:40:00,delivered,web,0.00
+2439,9,2026-08-24 22:56:00,delivered,web,0.00
+2440,351,2026-08-24 18:01:00,delivered,web,7.50
+2441,389,2026-08-24 22:07:00,delivered,web,0.00
+2442,160,2026-08-24 23:22:00,delivered,web,7.50
+2443,179,2026-08-25 20:38:00,delivered,mobile app,0.00
+2444,373,2026-08-25 11:18:00,delivered,mobile app,7.50
+2445,139,2026-08-25 21:18:00,cancelled,web,7.50
+2446,199,2026-08-25 11:28:00,delivered,web,7.50
+2447,84,2026-08-25 23:26:00,delivered,mobile app,7.50
+2448,293,2026-08-26 23:43:00,delivered,web,7.50
+2449,163,2026-08-26 08:40:00,delivered,marketplace,0.00
+2450,185,2026-08-26 08:08:00,delivered,marketplace,7.50
+2451,128,2026-08-26 10:40:00,delivered,mobile app,7.50
+2452,276,2026-08-26 14:22:00,delivered,web,7.50
+2453,84,2026-08-26 18:44:00,delivered,marketplace,0.00
+2454,397,2026-08-27 21:17:00,delivered,web,0.00
+2455,331,2026-08-27 15:13:00,delivered,mobile app,7.50
+2456,137,2026-08-27 15:04:00,delivered,mobile app,7.50
+2457,383,2026-08-27 14:22:00,delivered,web,7.50
+2458,302,2026-08-27 16:34:00,delivered,web,0.00
+2459,373,2026-08-28 14:02:00,delivered,marketplace,0.00
+2460,318,2026-08-28 14:14:00,delivered,marketplace,7.50
+2461,356,2026-08-28 21:19:00,delivered,web,0.00
+2462,391,2026-08-28 11:25:00,delivered,web,0.00
+2463,128,2026-08-28 08:41:00,delivered,mobile app,7.50
+2464,71,2026-08-28 12:02:00,delivered,web,7.50
+2465,175,2026-08-28 10:47:00,delivered,web,7.50
+2466,394,2026-08-28 11:53:00,delivered,marketplace,0.00
+2467,119,2026-08-29 11:16:00,delivered,web,7.50
+2468,163,2026-08-29 12:34:00,delivered,web,0.00
+2469,375,2026-08-29 20:11:00,delivered,marketplace,0.00
+2470,373,2026-08-29 13:24:00,delivered,web,7.50
+2471,132,2026-08-29 22:53:00,delivered,web,0.00
+2472,128,2026-08-30 22:45:00,delivered,web,0.00
+2473,376,2026-08-30 14:12:00,delivered,mobile app,7.50
+2474,397,2026-08-30 19:09:00,delivered,web,0.00
+2475,77,2026-08-30 11:16:00,delivered,web,0.00
+2476,64,2026-08-31 13:12:00,delivered,web,0.00
+2477,201,2026-08-31 23:41:00,cancelled,web,7.50
+2478,225,2026-08-31 18:36:00,delivered,mobile app,0.00
+2479,167,2026-08-31 21:46:00,delivered,web,0.00
+2480,261,2026-08-31 11:29:00,delivered,marketplace,0.00
+2481,23,2026-09-01 18:22:00,delivered,web,7.50
+2482,192,2026-09-01 15:03:00,delivered,mobile app,7.50
+2483,339,2026-09-01 17:48:00,delivered,mobile app,0.00
+2484,250,2026-09-01 16:14:00,delivered,web,0.00
+2485,340,2026-09-01 20:34:00,delivered,marketplace,0.00
+2486,162,2026-09-02 21:35:00,delivered,web,7.50
+2487,41,2026-09-02 16:53:00,cancelled,mobile app,7.50
+2488,44,2026-09-02 23:30:00,delivered,mobile app,7.50
+2489,278,2026-09-02 09:46:00,delivered,web,7.50
+2490,113,2026-09-02 13:04:00,delivered,web,0.00
+2491,110,2026-09-02 15:33:00,delivered,marketplace,7.50
+2492,176,2026-09-03 11:04:00,delivered,web,0.00
+2493,294,2026-09-03 10:16:00,delivered,web,0.00
+2494,7,2026-09-03 15:44:00,delivered,web,7.50
+2495,27,2026-09-03 11:00:00,delivered,web,7.50
+2496,9,2026-09-03 23:27:00,delivered,web,7.50
+2497,247,2026-09-03 14:50:00,delivered,marketplace,0.00
+2498,281,2026-09-03 12:33:00,delivered,marketplace,7.50
+2499,324,2026-09-03 15:40:00,delivered,mobile app,0.00
+2500,71,2026-09-04 11:44:00,delivered,web,7.50
+2501,262,2026-09-04 21:29:00,delivered,web,7.50
+2502,87,2026-09-04 18:05:00,delivered,marketplace,7.50
+2503,227,2026-09-04 14:50:00,delivered,web,0.00
+2504,338,2026-09-04 19:03:00,delivered,mobile app,0.00
+2505,182,2026-09-04 20:01:00,delivered,web,0.00
+2506,369,2026-09-04 08:35:00,delivered,web,0.00
+2507,126,2026-09-04 09:37:00,delivered,web,0.00
+2508,280,2026-09-04 08:28:00,delivered,mobile app,7.50
+2509,337,2026-09-05 09:28:00,delivered,mobile app,0.00
+2510,40,2026-09-05 21:22:00,delivered,mobile app,7.50
+2511,145,2026-09-06 13:37:00,delivered,web,7.50
+2512,344,2026-09-06 17:04:00,delivered,web,7.50
+2513,214,2026-09-06 07:07:00,delivered,mobile app,0.00
+2514,145,2026-09-07 16:17:00,delivered,web,7.50
+2515,160,2026-09-07 11:08:00,delivered,marketplace,0.00
+2516,122,2026-09-07 20:22:00,delivered,mobile app,0.00
+2517,384,2026-09-07 08:11:00,delivered,web,0.00
+2518,340,2026-09-07 21:57:00,delivered,mobile app,7.50
+2519,40,2026-09-07 13:41:00,delivered,mobile app,0.00
+2520,321,2026-09-07 12:54:00,delivered,web,0.00
+2521,32,2026-09-08 19:57:00,delivered,web,0.00
+2522,101,2026-09-08 08:40:00,delivered,mobile app,7.50
+2523,9,2026-09-08 10:16:00,delivered,mobile app,0.00
+2524,277,2026-09-08 23:27:00,cancelled,web,7.50
+2525,373,2026-09-09 15:51:00,delivered,web,7.50
+2526,253,2026-09-09 16:09:00,delivered,web,0.00
+2527,78,2026-09-09 17:30:00,delivered,marketplace,0.00
+2528,176,2026-09-09 09:22:00,delivered,web,7.50
+2529,196,2026-09-09 12:44:00,delivered,web,0.00
+2530,303,2026-09-09 22:12:00,delivered,web,7.50
+2531,240,2026-09-09 16:01:00,delivered,web,0.00
+2532,180,2026-09-10 17:16:00,delivered,web,0.00
+2533,75,2026-09-10 14:58:00,delivered,web,7.50
+2534,388,2026-09-10 14:38:00,delivered,mobile app,7.50
+2535,345,2026-09-10 15:28:00,delivered,web,7.50
+2536,393,2026-09-10 07:04:00,cancelled,mobile app,0.00
+2537,23,2026-09-10 14:32:00,delivered,marketplace,7.50
+2538,202,2026-09-10 15:41:00,cancelled,mobile app,7.50
+2539,358,2026-09-10 14:35:00,delivered,web,0.00
+2540,20,2026-09-11 21:25:00,delivered,marketplace,7.50
+2541,136,2026-09-11 21:12:00,delivered,marketplace,7.50
+2542,186,2026-09-11 19:59:00,delivered,web,7.50
+2543,351,2026-09-11 10:27:00,delivered,mobile app,0.00
+2544,75,2026-09-11 21:36:00,cancelled,mobile app,7.50
+2545,155,2026-09-11 08:43:00,delivered,web,7.50
+2546,132,2026-09-11 18:44:00,delivered,marketplace,0.00
+2547,133,2026-09-12 17:33:00,cancelled,marketplace,0.00
+2548,82,2026-09-12 10:13:00,delivered,marketplace,7.50
+2549,277,2026-09-12 12:52:00,delivered,web,7.50
+2550,237,2026-09-12 18:54:00,delivered,marketplace,7.50
+2551,210,2026-09-12 11:23:00,delivered,web,0.00
+2552,365,2026-09-13 13:50:00,delivered,web,0.00
+2553,358,2026-09-13 23:56:00,delivered,mobile app,0.00
+2554,352,2026-09-13 09:05:00,delivered,web,7.50
+2555,243,2026-09-13 22:34:00,delivered,web,7.50
+2556,311,2026-09-13 08:06:00,delivered,web,7.50
+2557,392,2026-09-14 23:02:00,cancelled,web,0.00
+2558,328,2026-09-14 13:07:00,delivered,marketplace,7.50
+2559,40,2026-09-14 10:07:00,delivered,web,7.50
+2560,342,2026-09-15 08:38:00,delivered,web,7.50
+2561,363,2026-09-15 18:36:00,delivered,mobile app,7.50
+2562,394,2026-09-15 13:47:00,delivered,mobile app,7.50
+2563,358,2026-09-15 22:13:00,delivered,web,0.00
+2564,133,2026-09-15 20:47:00,delivered,web,7.50
+2565,281,2026-09-16 17:22:00,cancelled,web,7.50
+2566,358,2026-09-16 21:48:00,delivered,marketplace,0.00
+2567,250,2026-09-17 14:32:00,delivered,mobile app,0.00
+2568,346,2026-09-17 19:33:00,delivered,web,7.50
+2569,320,2026-09-17 17:30:00,delivered,web,7.50
+2570,148,2026-09-17 16:33:00,delivered,mobile app,0.00
+2571,9,2026-09-18 18:44:00,delivered,marketplace,7.50
+2572,388,2026-09-18 23:52:00,delivered,mobile app,0.00
+2573,197,2026-09-18 10:00:00,delivered,mobile app,0.00
+2574,64,2026-09-18 21:03:00,delivered,marketplace,0.00
+2575,95,2026-09-18 15:48:00,delivered,mobile app,0.00
+2576,32,2026-09-18 08:00:00,delivered,web,7.50
+2577,133,2026-09-19 18:40:00,cancelled,mobile app,0.00
+2578,327,2026-09-19 07:47:00,delivered,mobile app,0.00
+2579,252,2026-09-19 20:34:00,delivered,web,0.00
+2580,339,2026-09-19 09:23:00,delivered,web,0.00
+2581,100,2026-09-20 17:08:00,delivered,mobile app,7.50
+2582,233,2026-09-20 08:42:00,delivered,marketplace,7.50
+2583,133,2026-09-20 22:33:00,delivered,marketplace,0.00
+2584,90,2026-09-20 13:03:00,delivered,web,7.50
+2585,337,2026-09-20 12:05:00,delivered,web,7.50
+2586,363,2026-09-20 11:47:00,delivered,web,7.50
+2587,145,2026-09-21 22:39:00,delivered,marketplace,0.00
+2588,79,2026-09-21 20:32:00,delivered,web,0.00
+2589,316,2026-09-21 12:08:00,delivered,web,7.50
+2590,293,2026-09-22 11:13:00,delivered,web,7.50
+2591,148,2026-09-22 22:19:00,delivered,marketplace,7.50
+2592,239,2026-09-22 09:50:00,delivered,web,7.50
+2593,85,2026-09-23 12:46:00,delivered,web,0.00
+2594,352,2026-09-23 23:42:00,delivered,mobile app,0.00
+2595,250,2026-09-23 15:03:00,delivered,mobile app,0.00
+2596,216,2026-09-23 09:26:00,delivered,web,7.50
+2597,153,2026-09-23 23:47:00,delivered,mobile app,0.00
+2598,204,2026-09-23 23:06:00,delivered,mobile app,0.00
+2599,253,2026-09-24 16:40:00,delivered,web,7.50
+2600,178,2026-09-24 18:37:00,delivered,mobile app,0.00
+2601,340,2026-09-24 22:30:00,delivered,mobile app,7.50
+2602,309,2026-09-24 13:28:00,delivered,mobile app,7.50
+2603,148,2026-09-24 21:10:00,delivered,web,7.50
+2604,20,2026-09-24 20:28:00,cancelled,web,7.50
+2605,301,2026-09-24 17:24:00,delivered,marketplace,7.50
+2606,45,2026-09-25 17:58:00,delivered,web,0.00
+2607,309,2026-09-25 16:03:00,cancelled,web,7.50
+2608,127,2026-09-25 19:30:00,delivered,web,0.00
+2609,86,2026-09-25 08:59:00,delivered,web,7.50
+2610,233,2026-09-25 19:31:00,cancelled,web,7.50
+2611,382,2026-09-25 23:48:00,delivered,web,7.50
+2612,84,2026-09-25 14:23:00,delivered,web,7.50
+2613,145,2026-09-26 14:40:00,delivered,web,0.00
+2614,50,2026-09-26 14:12:00,delivered,mobile app,0.00
+2615,247,2026-09-26 08:19:00,delivered,web,7.50
+2616,138,2026-09-26 16:05:00,delivered,web,7.50
+2617,316,2026-09-26 12:15:00,cancelled,mobile app,0.00
+2618,13,2026-09-26 19:20:00,delivered,mobile app,7.50
+2619,45,2026-09-26 18:38:00,delivered,mobile app,7.50
+2620,51,2026-09-26 11:59:00,delivered,mobile app,7.50
+2621,148,2026-09-26 22:10:00,delivered,web,0.00
+2622,86,2026-09-26 10:22:00,delivered,mobile app,7.50
+2623,330,2026-09-26 22:23:00,delivered,web,7.50
+2624,15,2026-09-26 14:28:00,delivered,web,7.50
+2625,283,2026-09-27 15:55:00,delivered,web,0.00
+2626,299,2026-09-27 23:13:00,delivered,web,0.00
+2627,264,2026-09-27 07:37:00,delivered,mobile app,7.50
+2628,145,2026-09-28 12:28:00,delivered,web,7.50
+2629,188,2026-09-28 11:44:00,delivered,mobile app,7.50
+2630,128,2026-09-28 10:25:00,delivered,mobile app,0.00
+2631,222,2026-09-28 12:49:00,cancelled,marketplace,0.00
+2632,130,2026-09-28 11:41:00,delivered,web,7.50
+2633,364,2026-09-30 11:42:00,delivered,web,0.00
+2634,280,2026-09-30 23:21:00,cancelled,mobile app,0.00
+2635,164,2026-09-30 08:47:00,delivered,web,7.50
+2636,345,2026-09-30 14:28:00,delivered,mobile app,0.00
+2637,64,2026-09-30 13:07:00,delivered,web,7.50
+2638,52,2026-10-01 10:51:00,delivered,mobile app,7.50
+2639,84,2026-10-01 21:20:00,delivered,mobile app,0.00
+2640,382,2026-10-01 09:13:00,delivered,web,7.50
+2641,245,2026-10-01 09:57:00,cancelled,web,0.00
+2642,40,2026-10-02 20:34:00,delivered,web,0.00
+2643,201,2026-10-02 16:22:00,delivered,mobile app,7.50
+2644,31,2026-10-02 12:23:00,cancelled,mobile app,7.50
+2645,38,2026-10-03 13:58:00,delivered,web,0.00
+2646,9,2026-10-03 14:24:00,delivered,web,0.00
+2647,241,2026-10-03 07:42:00,delivered,mobile app,7.50
+2648,226,2026-10-03 12:39:00,delivered,mobile app,0.00
+2649,133,2026-10-03 10:28:00,cancelled,web,7.50
+2650,218,2026-10-04 15:03:00,delivered,marketplace,0.00
+2651,250,2026-10-04 16:05:00,delivered,web,0.00
+2652,78,2026-10-04 10:13:00,delivered,mobile app,7.50
+2653,214,2026-10-04 18:39:00,delivered,marketplace,7.50
+2654,284,2026-10-04 11:09:00,delivered,mobile app,0.00
+2655,311,2026-10-05 18:12:00,delivered,marketplace,7.50
+2656,299,2026-10-05 11:33:00,delivered,mobile app,7.50
+2657,86,2026-10-05 16:57:00,delivered,web,7.50
+2658,175,2026-10-05 19:09:00,delivered,web,0.00
+2659,326,2026-10-05 14:03:00,cancelled,mobile app,7.50
+2660,137,2026-10-05 10:39:00,delivered,web,7.50
+2661,289,2026-10-05 09:31:00,delivered,web,7.50
+2662,3,2026-10-06 18:02:00,delivered,mobile app,7.50
+2663,20,2026-10-06 18:23:00,delivered,web,0.00
+2664,55,2026-10-06 19:14:00,delivered,marketplace,7.50
+2665,353,2026-10-06 17:04:00,delivered,web,7.50
+2666,305,2026-10-07 08:12:00,delivered,mobile app,7.50
+2667,305,2026-10-07 13:13:00,delivered,mobile app,7.50
+2668,38,2026-10-07 12:05:00,delivered,mobile app,7.50
+2669,353,2026-10-07 14:56:00,delivered,mobile app,7.50
+2670,356,2026-10-08 14:50:00,delivered,web,7.50
+2671,69,2026-10-08 07:42:00,delivered,mobile app,7.50
+2672,27,2026-10-08 17:00:00,delivered,mobile app,7.50
+2673,143,2026-10-09 14:39:00,delivered,mobile app,7.50
+2674,395,2026-10-09 13:48:00,delivered,mobile app,0.00
+2675,281,2026-10-09 18:43:00,delivered,mobile app,0.00
+2676,71,2026-10-09 21:29:00,delivered,mobile app,0.00
+2677,27,2026-10-09 13:11:00,delivered,web,7.50
+2678,337,2026-10-09 17:22:00,delivered,web,7.50
+2679,373,2026-10-10 13:13:00,delivered,mobile app,0.00
+2680,71,2026-10-10 12:31:00,delivered,web,0.00
+2681,13,2026-10-10 16:55:00,delivered,mobile app,0.00
+2682,312,2026-10-10 12:22:00,cancelled,marketplace,0.00
+2683,271,2026-10-10 22:46:00,delivered,web,0.00
+2684,239,2026-10-10 15:55:00,delivered,web,0.00
+2685,383,2026-10-11 22:39:00,delivered,marketplace,7.50
+2686,13,2026-10-11 16:06:00,delivered,mobile app,7.50
+2687,75,2026-10-11 12:07:00,delivered,mobile app,7.50
+2688,331,2026-10-11 11:57:00,delivered,web,0.00
+2689,299,2026-10-12 17:14:00,delivered,marketplace,7.50
+2690,275,2026-10-12 09:27:00,delivered,web,7.50
+2691,291,2026-10-12 17:05:00,delivered,web,0.00
+2692,84,2026-10-12 07:36:00,delivered,mobile app,0.00
+2693,139,2026-10-12 23:13:00,delivered,mobile app,7.50
+2694,271,2026-10-12 16:52:00,delivered,mobile app,0.00
+2695,133,2026-10-13 10:38:00,delivered,web,7.50
+2696,239,2026-10-13 19:42:00,delivered,marketplace,0.00
+2697,345,2026-10-13 17:49:00,delivered,mobile app,7.50
+2698,345,2026-10-14 11:26:00,delivered,mobile app,0.00
+2699,239,2026-10-14 19:37:00,delivered,marketplace,7.50
+2700,250,2026-10-14 20:12:00,delivered,web,0.00
+2701,32,2026-10-14 09:07:00,delivered,web,0.00
+2702,96,2026-10-14 15:05:00,delivered,web,7.50
+2703,342,2026-10-14 09:12:00,delivered,web,7.50
+2704,190,2026-10-15 10:26:00,delivered,mobile app,7.50
+2705,133,2026-10-15 07:00:00,delivered,marketplace,7.50
+2706,317,2026-10-15 14:54:00,delivered,web,7.50
+2707,304,2026-10-16 22:36:00,delivered,mobile app,0.00
+2708,133,2026-10-16 11:39:00,cancelled,mobile app,7.50
+2709,152,2026-10-16 08:32:00,delivered,web,0.00
+2710,251,2026-10-16 17:42:00,delivered,web,0.00
+2711,240,2026-10-16 09:53:00,delivered,web,0.00
+2712,125,2026-10-16 11:43:00,delivered,marketplace,7.50
+2713,354,2026-10-17 16:16:00,delivered,mobile app,7.50
+2714,54,2026-10-17 23:48:00,delivered,mobile app,0.00
+2715,10,2026-10-17 14:05:00,delivered,mobile app,7.50
+2716,247,2026-10-18 22:21:00,delivered,web,7.50
+2717,399,2026-10-18 15:53:00,delivered,web,0.00
+2718,272,2026-10-18 15:48:00,delivered,web,7.50
+2719,242,2026-10-19 18:13:00,delivered,web,7.50
+2720,382,2026-10-19 12:06:00,cancelled,mobile app,0.00
+2721,327,2026-10-19 18:56:00,delivered,web,7.50
+2722,76,2026-10-20 10:31:00,delivered,mobile app,7.50
+2723,367,2026-10-20 17:21:00,delivered,web,7.50
+2724,250,2026-10-21 15:03:00,delivered,marketplace,0.00
+2725,29,2026-10-21 21:14:00,delivered,web,7.50
+2726,71,2026-10-21 15:30:00,delivered,marketplace,0.00
+2727,242,2026-10-21 09:03:00,delivered,marketplace,7.50
+2728,234,2026-10-22 09:22:00,delivered,marketplace,0.00
+2729,40,2026-10-22 19:22:00,delivered,web,7.50
+2730,176,2026-10-22 19:03:00,delivered,marketplace,7.50
+2731,143,2026-10-22 20:48:00,delivered,web,7.50
+2732,113,2026-10-22 21:40:00,delivered,web,0.00
+2733,215,2026-10-23 13:26:00,delivered,marketplace,0.00
+2734,270,2026-10-23 12:43:00,delivered,marketplace,7.50
+2735,331,2026-10-23 15:31:00,delivered,mobile app,0.00
+2736,133,2026-10-23 18:47:00,delivered,marketplace,7.50
+2737,170,2026-10-23 19:47:00,delivered,web,0.00
+2738,158,2026-10-23 11:23:00,delivered,web,7.50
+2739,17,2026-10-23 13:18:00,delivered,mobile app,0.00
+2740,78,2026-10-23 09:06:00,delivered,mobile app,0.00
+2741,97,2026-10-23 23:45:00,delivered,marketplace,7.50
+2742,255,2026-10-23 08:46:00,delivered,web,7.50
+2743,190,2026-10-24 23:20:00,delivered,mobile app,0.00
+2744,41,2026-10-24 14:43:00,delivered,web,7.50
+2745,175,2026-10-24 12:13:00,delivered,web,7.50
+2746,136,2026-10-24 08:23:00,delivered,web,7.50
+2747,186,2026-10-24 16:04:00,delivered,web,0.00
+2748,298,2026-10-24 23:57:00,delivered,web,0.00
+2749,151,2026-10-25 11:28:00,delivered,web,7.50
+2750,364,2026-10-25 21:30:00,delivered,web,0.00
+2751,209,2026-10-25 17:50:00,delivered,web,7.50
+2752,53,2026-10-25 10:10:00,delivered,mobile app,7.50
+2753,386,2026-10-26 09:48:00,delivered,mobile app,0.00
+2754,317,2026-10-26 21:27:00,delivered,marketplace,0.00
+2755,366,2026-10-26 17:32:00,delivered,web,0.00
+2756,104,2026-10-26 16:50:00,delivered,web,7.50
+2757,30,2026-10-27 23:42:00,cancelled,web,7.50
+2758,376,2026-10-27 17:00:00,cancelled,web,0.00
+2759,385,2026-10-27 12:14:00,delivered,web,7.50
+2760,64,2026-10-27 19:05:00,delivered,mobile app,0.00
+2761,226,2026-10-27 22:58:00,delivered,web,0.00
+2762,376,2026-10-27 16:54:00,delivered,web,0.00
+2763,175,2026-10-27 10:15:00,delivered,marketplace,0.00
+2764,342,2026-10-28 23:58:00,delivered,mobile app,7.50
+2765,128,2026-10-28 16:08:00,delivered,web,7.50
+2766,38,2026-10-28 16:14:00,delivered,web,0.00
+2767,202,2026-10-28 12:08:00,delivered,mobile app,7.50
+2768,247,2026-10-28 07:07:00,delivered,mobile app,0.00
+2769,186,2026-10-28 07:06:00,delivered,marketplace,0.00
+2770,64,2026-10-28 09:22:00,delivered,web,0.00
+2771,139,2026-10-29 21:52:00,delivered,mobile app,0.00
+2772,119,2026-10-30 07:02:00,delivered,mobile app,7.50
+2773,253,2026-10-30 13:35:00,delivered,mobile app,7.50
+2774,90,2026-10-30 10:05:00,delivered,web,0.00
+2775,115,2026-10-30 15:54:00,cancelled,web,7.50
+2776,375,2026-10-30 23:46:00,delivered,marketplace,0.00
+2777,117,2026-10-30 22:16:00,delivered,mobile app,7.50
+2778,333,2026-10-31 16:21:00,delivered,web,7.50
+2779,9,2026-10-31 10:19:00,delivered,mobile app,0.00
+2780,140,2026-10-31 08:46:00,delivered,mobile app,0.00
+2781,304,2026-11-01 13:38:00,delivered,mobile app,0.00
+2782,136,2026-11-01 22:15:00,delivered,web,7.50
+2783,127,2026-11-01 22:56:00,delivered,web,0.00
+2784,294,2026-11-01 22:13:00,delivered,mobile app,0.00
+2785,247,2026-11-01 20:42:00,delivered,mobile app,7.50
+2786,260,2026-11-01 11:03:00,delivered,web,0.00
+2787,96,2026-11-01 10:49:00,delivered,web,7.50
+2788,49,2026-11-01 23:02:00,delivered,mobile app,0.00
+2789,145,2026-11-01 13:44:00,delivered,marketplace,0.00
+2790,317,2026-11-02 21:47:00,delivered,marketplace,0.00
+2791,195,2026-11-02 10:25:00,delivered,mobile app,0.00
+2792,19,2026-11-02 19:36:00,delivered,web,0.00
+2793,392,2026-11-02 22:17:00,delivered,mobile app,7.50
+2794,206,2026-11-03 23:54:00,delivered,mobile app,7.50
+2795,144,2026-11-03 13:33:00,delivered,web,7.50
+2796,238,2026-11-03 14:35:00,delivered,web,7.50
+2797,13,2026-11-03 23:27:00,delivered,mobile app,0.00
+2798,205,2026-11-03 14:10:00,delivered,marketplace,0.00
+2799,158,2026-11-04 12:50:00,delivered,web,7.50
+2800,310,2026-11-04 20:40:00,delivered,web,0.00
+2801,149,2026-11-04 09:55:00,delivered,marketplace,7.50
+2802,127,2026-11-04 20:54:00,delivered,mobile app,7.50
+2803,46,2026-11-04 22:13:00,delivered,mobile app,7.50
+2804,189,2026-11-04 22:17:00,delivered,marketplace,7.50
+2805,221,2026-11-04 20:20:00,delivered,mobile app,0.00
+2806,352,2026-11-04 09:01:00,delivered,mobile app,0.00
+2807,393,2026-11-04 21:54:00,delivered,web,0.00
+2808,239,2026-11-05 10:47:00,delivered,web,0.00
+2809,310,2026-11-05 12:30:00,delivered,web,0.00
+2810,224,2026-11-05 16:22:00,delivered,mobile app,7.50
+2811,152,2026-11-05 08:59:00,delivered,mobile app,0.00
+2812,122,2026-11-05 07:01:00,delivered,marketplace,0.00
+2813,340,2026-11-05 16:38:00,delivered,web,7.50
+2814,319,2026-11-06 12:48:00,delivered,web,0.00
+2815,309,2026-11-06 21:26:00,delivered,web,0.00
+2816,239,2026-11-06 18:15:00,cancelled,web,0.00
+2817,325,2026-11-06 14:13:00,delivered,web,0.00
+2818,177,2026-11-06 16:46:00,delivered,marketplace,0.00
+2819,189,2026-11-06 20:15:00,delivered,web,0.00
+2820,35,2026-11-06 18:30:00,delivered,web,0.00
+2821,353,2026-11-06 09:31:00,delivered,mobile app,7.50
+2822,239,2026-11-07 20:49:00,delivered,web,7.50
+2823,221,2026-11-07 23:40:00,delivered,web,0.00
+2824,200,2026-11-07 15:38:00,delivered,mobile app,7.50
+2825,10,2026-11-07 13:30:00,delivered,marketplace,0.00
+2826,9,2026-11-07 23:07:00,delivered,web,7.50
+2827,97,2026-11-07 18:46:00,delivered,mobile app,0.00
+2828,383,2026-11-07 08:03:00,delivered,web,0.00
+2829,311,2026-11-07 14:48:00,delivered,mobile app,7.50
+2830,293,2026-11-07 19:33:00,delivered,mobile app,0.00
+2831,399,2026-11-07 18:11:00,delivered,web,7.50
+2832,247,2026-11-07 22:34:00,cancelled,web,7.50
+2833,73,2026-11-07 18:03:00,delivered,web,0.00
+2834,186,2026-11-08 09:38:00,delivered,mobile app,7.50
+2835,90,2026-11-08 08:23:00,delivered,mobile app,7.50
+2836,115,2026-11-08 22:31:00,delivered,web,7.50
+2837,176,2026-11-08 13:38:00,delivered,web,7.50
+2838,271,2026-11-08 16:53:00,delivered,mobile app,0.00
+2839,68,2026-11-08 15:41:00,delivered,marketplace,0.00
+2840,379,2026-11-08 17:15:00,cancelled,marketplace,7.50
+2841,59,2026-11-08 20:19:00,delivered,web,0.00
+2842,182,2026-11-09 20:51:00,delivered,marketplace,7.50
+2843,41,2026-11-09 18:15:00,delivered,web,0.00
+2844,138,2026-11-09 18:59:00,delivered,marketplace,7.50
+2845,395,2026-11-09 16:17:00,delivered,web,0.00
+2846,139,2026-11-09 09:00:00,delivered,marketplace,7.50
+2847,285,2026-11-09 23:41:00,delivered,web,7.50
+2848,59,2026-11-09 15:20:00,delivered,web,0.00
+2849,352,2026-11-10 13:47:00,delivered,web,0.00
+2850,26,2026-11-10 15:17:00,cancelled,mobile app,7.50
+2851,248,2026-11-10 12:57:00,delivered,marketplace,7.50
+2852,143,2026-11-10 14:01:00,delivered,marketplace,0.00
+2853,353,2026-11-10 18:00:00,delivered,web,7.50
+2854,338,2026-11-10 18:41:00,delivered,web,7.50
+2855,387,2026-11-10 10:59:00,delivered,mobile app,7.50
+2856,29,2026-11-11 19:51:00,delivered,mobile app,7.50
+2857,271,2026-11-11 14:10:00,delivered,web,7.50
+2858,110,2026-11-11 12:15:00,delivered,marketplace,0.00
+2859,358,2026-11-11 19:26:00,delivered,web,0.00
+2860,132,2026-11-11 18:55:00,delivered,marketplace,0.00
+2861,296,2026-11-12 10:51:00,delivered,mobile app,0.00
+2862,133,2026-11-12 10:29:00,delivered,web,0.00
+2863,158,2026-11-12 18:38:00,delivered,web,0.00
+2864,390,2026-11-12 23:54:00,delivered,mobile app,0.00
+2865,261,2026-11-12 09:40:00,delivered,mobile app,7.50
+2866,198,2026-11-12 22:12:00,delivered,web,0.00
+2867,395,2026-11-13 15:42:00,delivered,web,0.00
+2868,63,2026-11-13 20:06:00,delivered,web,7.50
+2869,358,2026-11-13 16:16:00,delivered,web,7.50
+2870,103,2026-11-13 09:27:00,delivered,web,7.50
+2871,130,2026-11-13 14:31:00,delivered,web,0.00
+2872,376,2026-11-13 09:22:00,delivered,web,7.50
+2873,250,2026-11-14 23:04:00,delivered,web,0.00
+2874,239,2026-11-14 10:17:00,delivered,mobile app,7.50
+2875,15,2026-11-14 21:11:00,delivered,web,7.50
+2876,356,2026-11-14 19:52:00,delivered,mobile app,0.00
+2877,49,2026-11-14 08:32:00,delivered,mobile app,7.50
+2878,174,2026-11-14 12:13:00,delivered,web,7.50
+2879,143,2026-11-15 08:21:00,delivered,web,7.50
+2880,108,2026-11-15 13:03:00,cancelled,mobile app,7.50
+2881,343,2026-11-15 10:12:00,delivered,web,7.50
+2882,33,2026-11-15 14:07:00,delivered,web,7.50
+2883,154,2026-11-15 08:41:00,cancelled,web,7.50
+2884,217,2026-11-15 12:10:00,delivered,web,7.50
+2885,122,2026-11-15 12:09:00,delivered,mobile app,7.50
+2886,145,2026-11-16 17:06:00,delivered,marketplace,0.00
+2887,253,2026-11-16 23:31:00,delivered,web,7.50
+2888,119,2026-11-16 23:33:00,delivered,web,0.00
+2889,353,2026-11-16 13:02:00,delivered,web,7.50
+2890,274,2026-11-16 16:50:00,delivered,marketplace,0.00
+2891,232,2026-11-17 11:47:00,delivered,web,7.50
+2892,69,2026-11-17 10:45:00,delivered,mobile app,0.00
+2893,148,2026-11-17 14:40:00,delivered,mobile app,0.00
+2894,190,2026-11-17 23:51:00,delivered,marketplace,0.00
+2895,215,2026-11-18 12:12:00,delivered,mobile app,0.00
+2896,143,2026-11-18 13:05:00,delivered,marketplace,0.00
+2897,133,2026-11-18 11:29:00,cancelled,marketplace,7.50
+2898,94,2026-11-18 20:32:00,delivered,web,0.00
+2899,378,2026-11-18 10:56:00,delivered,mobile app,0.00
+2900,133,2026-11-18 22:54:00,delivered,mobile app,7.50
+2901,180,2026-11-18 11:32:00,delivered,mobile app,7.50
+2902,139,2026-11-18 15:13:00,delivered,web,0.00
+2903,309,2026-11-18 09:01:00,delivered,web,7.50
+2904,236,2026-11-19 08:35:00,delivered,mobile app,0.00
+2905,115,2026-11-19 17:10:00,delivered,web,7.50
+2906,20,2026-11-19 10:20:00,delivered,marketplace,0.00
+2907,276,2026-11-19 14:50:00,delivered,web,7.50
+2908,281,2026-11-19 12:18:00,delivered,mobile app,7.50
+2909,373,2026-11-19 19:33:00,delivered,mobile app,0.00
+2910,223,2026-11-19 10:10:00,delivered,mobile app,0.00
+2911,246,2026-11-19 21:37:00,delivered,mobile app,0.00
+2912,136,2026-11-19 13:15:00,delivered,web,0.00
+2913,31,2026-11-19 11:02:00,delivered,web,7.50
+2914,379,2026-11-19 20:17:00,delivered,web,0.00
+2915,356,2026-11-20 07:37:00,delivered,mobile app,0.00
+2916,160,2026-11-20 09:13:00,shipped,web,0.00
+2917,334,2026-11-20 21:48:00,delivered,web,7.50
+2918,399,2026-11-20 14:22:00,shipped,mobile app,7.50
+2919,59,2026-11-20 09:20:00,shipped,web,7.50
+2920,358,2026-11-21 07:06:00,shipped,web,7.50
+2921,145,2026-11-21 20:59:00,shipped,web,0.00
+2922,375,2026-11-21 13:24:00,shipped,mobile app,7.50
+2923,358,2026-11-21 09:44:00,shipped,web,7.50
+2924,377,2026-11-21 10:53:00,shipped,web,7.50
+2925,304,2026-11-21 13:34:00,shipped,marketplace,0.00
+2926,365,2026-11-21 19:04:00,delivered,web,7.50
+2927,242,2026-11-22 23:21:00,delivered,web,0.00
+2928,85,2026-11-22 11:57:00,shipped,mobile app,0.00
+2929,98,2026-11-22 11:14:00,shipped,mobile app,0.00
+2930,218,2026-11-22 21:38:00,shipped,mobile app,7.50
+2931,145,2026-11-22 16:11:00,shipped,mobile app,0.00
+2932,271,2026-11-22 16:51:00,shipped,mobile app,0.00
+2933,86,2026-11-22 10:18:00,delivered,mobile app,0.00
+2934,310,2026-11-22 15:36:00,cancelled,web,7.50
+2935,71,2026-11-23 07:09:00,delivered,web,0.00
+2936,376,2026-11-23 20:14:00,shipped,mobile app,0.00
+2937,27,2026-11-23 14:30:00,shipped,web,7.50
+2938,373,2026-11-23 13:33:00,shipped,mobile app,7.50
+2939,116,2026-11-23 15:45:00,shipped,marketplace,7.50
+2940,323,2026-11-23 10:49:00,shipped,web,0.00
+2941,139,2026-11-23 09:58:00,shipped,marketplace,7.50
+2942,102,2026-11-24 17:40:00,delivered,marketplace,7.50
+2943,90,2026-11-24 09:25:00,shipped,web,7.50
+2944,226,2026-11-24 15:55:00,shipped,mobile app,7.50
+2945,136,2026-11-24 09:00:00,delivered,mobile app,7.50
+2946,281,2026-11-24 23:11:00,shipped,marketplace,7.50
+2947,143,2026-11-25 21:34:00,delivered,web,0.00
+2948,90,2026-11-25 15:23:00,shipped,web,0.00
+2949,350,2026-11-25 09:30:00,shipped,mobile app,7.50
+2950,127,2026-11-25 11:50:00,delivered,web,0.00
+2951,57,2026-11-25 15:16:00,delivered,web,0.00
+2952,322,2026-11-25 20:54:00,shipped,marketplace,7.50
+2953,239,2026-11-25 16:07:00,shipped,mobile app,0.00
+2954,54,2026-11-25 18:50:00,shipped,web,7.50
+2955,20,2026-11-25 16:30:00,shipped,marketplace,7.50
+2956,128,2026-11-25 18:24:00,delivered,mobile app,7.50
+2957,315,2026-11-25 10:05:00,delivered,web,0.00
+2958,77,2026-11-26 17:08:00,processing,web,0.00
+2959,78,2026-11-26 23:41:00,processing,web,0.00
+2960,115,2026-11-26 11:10:00,processing,marketplace,7.50
+2961,189,2026-11-26 20:22:00,processing,marketplace,0.00
+2962,188,2026-11-26 08:39:00,processing,web,7.50
+2963,204,2026-11-26 13:49:00,processing,marketplace,0.00
+2964,380,2026-11-26 22:56:00,processing,marketplace,7.50
+2965,286,2026-11-26 12:44:00,processing,web,0.00
+2966,15,2026-11-26 08:50:00,processing,marketplace,0.00
+2967,29,2026-11-26 19:28:00,processing,mobile app,7.50
+2968,208,2026-11-26 08:28:00,shipped,marketplace,7.50
+2969,350,2026-11-26 13:35:00,cancelled,mobile app,0.00
+2970,341,2026-11-26 12:13:00,processing,web,7.50
+2971,353,2026-11-26 17:18:00,cancelled,web,7.50
+2972,233,2026-11-27 07:36:00,shipped,mobile app,0.00
+2973,145,2026-11-27 20:04:00,processing,mobile app,0.00
+2974,147,2026-11-27 12:20:00,processing,web,7.50
+2975,135,2026-11-27 17:23:00,processing,mobile app,7.50
+2976,358,2026-11-27 22:23:00,processing,mobile app,0.00
+2977,283,2026-11-27 07:42:00,processing,web,0.00
+2978,144,2026-11-27 17:13:00,shipped,web,0.00
+2979,373,2026-11-27 20:50:00,processing,web,7.50
+2980,216,2026-11-27 11:54:00,shipped,mobile app,0.00
+2981,117,2026-11-27 22:42:00,processing,web,7.50
+2982,388,2026-11-28 20:42:00,processing,mobile app,7.50
+2983,178,2026-11-28 16:25:00,processing,marketplace,7.50
+2984,315,2026-11-28 18:14:00,processing,web,0.00
+2985,104,2026-11-28 20:51:00,processing,mobile app,7.50
+2986,16,2026-11-29 17:23:00,shipped,web,7.50
+2987,133,2026-11-29 18:45:00,processing,web,7.50
+2988,66,2026-11-29 21:45:00,processing,web,7.50
+2989,205,2026-11-29 08:46:00,shipped,mobile app,0.00
+2990,100,2026-11-29 13:09:00,processing,web,7.50
+2991,249,2026-11-29 14:22:00,processing,mobile app,0.00
+2992,59,2026-11-29 10:57:00,shipped,web,0.00
+2993,22,2026-11-29 19:59:00,shipped,mobile app,7.50
+2994,119,2026-11-29 17:32:00,shipped,marketplace,7.50
+2995,325,2026-11-30 08:37:00,shipped,web,0.00
+2996,133,2026-11-30 10:08:00,shipped,mobile app,7.50
+2997,268,2026-11-30 12:14:00,processing,web,0.00
+2998,10,2026-11-30 14:18:00,shipped,web,0.00
+2999,28,2026-11-30 08:52:00,shipped,web,7.50
+3000,98,2026-11-30 20:56:00,processing,web,0.00
