@@ -5,7 +5,7 @@ import pytest
 
 from ask_db.database import Database
 
-URL = os.environ.get("DATABASE_URL", "postgresql://store_reader:store_reader@localhost:5432/store")
+URL = os.environ.get("DATABASE_URL", "postgresql://store_reader:store_reader@127.0.0.1:5432/store")
 
 
 @pytest.fixture(scope="session")

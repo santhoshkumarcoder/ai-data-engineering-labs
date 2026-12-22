@@ -39,23 +39,55 @@ Table definitions, questions and up to 50 result rows per question are sent to O
 
 ## Run it
 
-You need Python 3.11 or newer, Docker and an [OpenAI API key](https://platform.openai.com/api-keys).
+You need Git, Python 3.11 or newer, [Docker Desktop](https://www.docker.com/products/docker-desktop/) (running) and an [OpenAI API key](https://platform.openai.com/api-keys).
+
+**1. Get the code**
 
 ```bash
 git clone https://github.com/santhoshkumarcoder/ai-data-engineering-labs.git
 cd ai-data-engineering-labs/01-ask-your-database
+```
 
-python -m venv .venv && source .venv/bin/activate   # Windows: .venv\Scripts\activate
+**2. Create a virtual environment**
+
+Windows (PowerShell):
+
+```powershell
+python -m venv .venv
+Set-ExecutionPolicy -Scope Process Bypass   # allows activation in this window only
+.venv\Scripts\Activate.ps1
+```
+
+macOS or Linux:
+
+```bash
+python3 -m venv .venv
+source .venv/bin/activate
+```
+
+**3. Install, start PostgreSQL and load the sample store** (same on every system)
+
+```bash
 pip install -r requirements.txt
+docker compose up -d --wait
+python ../shared/online-store/load.py
+```
 
-docker compose up -d --wait                 # start PostgreSQL
-python ../shared/online-store/load.py       # load the sample store
+**4. Add your key**
 
-cp .env.example .env                        # then put your OpenAI key in .env
+```bash
+cp .env.example .env
+```
+
+Open `.env` and put your key after `OPENAI_API_KEY=`. Git ignores this file, so the key stays on your machine.
+
+**5. Start the app**
+
+```bash
 streamlit run app.py
 ```
 
-Or from the command line:
+Or ask from the command line:
 
 ```bash
 python -m ask_db "Which product category earned the most revenue in 2026?"

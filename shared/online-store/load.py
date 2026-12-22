@@ -13,7 +13,7 @@ from psycopg import sql
 
 HERE = Path(__file__).parent
 TABLES = ["customers", "products", "orders", "order_items", "returns"]  # parents first
-DEFAULT_URL = "postgresql://postgres:postgres@localhost:5432/store"
+DEFAULT_URL = "postgresql://postgres:postgres@127.0.0.1:5432/store"
 
 # The reader can see everything except customer email addresses.
 READER_SETUP = """
